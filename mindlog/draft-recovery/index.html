@@ -25,7 +25,7 @@
   <p class="eyebrow">임시저장 · 복원 순서</p>
   <h1>쓰던 일기를 다시 이어 쓰게 하기</h1>
   <p class="lede">제출하기 전에 쓰던 글도 남아 있어야 했습니다. 초안을 보관하는 시점부터 재실행 후 복원, 사진과 삭제 처리까지 설명합니다.</p>
-  <p class="reading-meta"><span>MINDLOG-001</span><span>근거 대조 범위: 본문 참조</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-08 15:23 KST</span></p>
+  <p class="reading-meta"><span>MINDLOG-001</span><span>근거 대조 범위: 본문 참조</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-08 15:32 KST</span></p>
 </header></div>
   <div class="layout">
     <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category"><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-event" href="/career-explained/pllilab/batch-resume/">많은 인쇄 작업을 차례로 처리하고 중단 뒤 이어 가기</a><a class="menu-event" href="/career-explained/pllilab/automatic-rendering/">인쇄 작업의 자동 시작과 중복 실행 관리하기</a><a class="menu-event" href="/career-explained/pllilab/print-validation/">실제 인쇄 누락과 검사기의 잘못된 판정 구분하기</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-event" href="/career-explained/hidden-catch/server-decisions/">이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</a><a class="menu-event" href="/career-explained/hidden-catch/reserve-before-charge/">게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</a><a class="menu-event" href="/career-explained/hidden-catch/mobile-round-check/">그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a><a class="menu-event" href="/career-explained/calendar-qa/coverage-gate/">읽지 못한 문서를 정상으로 보고하지 않기</a><a class="menu-event" href="/career-explained/calendar-qa/designer-report/">오류를 디자이너가 찾을 수 있는 위치로 전달하기</a><a class="menu-event" href="/career-explained/calendar-qa/printed-error-comparison/">검출한 오류를 실제 인쇄물·수정본과 대조하기</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a><a class="menu-event" href="/career-explained/wallet/response-order/">지갑 승인 뒤 멈추는 연결과 남는 QR 창 다루기</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a><a class="menu-event" href="/career-explained/disaster-safety/flutter-state/">앱 화면 전환과 데이터 갱신을 함께 정리하기</a><a class="menu-event" href="/career-explained/disaster-safety/safekorea-accessibility/">재난 정보를 읽고 조작하는 접근성 보완하기</a><a class="menu-event" href="/career-explained/disaster-safety/emergency-ready-accessibility/">탭의 이름·선택·동작을 접근성 안내로 연결하기</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a><a class="menu-event" href="/career-explained/pointtour/async-flow/">서버를 기다리는 작업과 화면 갱신을 나누기</a><a class="menu-event" href="/career-explained/pointtour/ios-handover/">iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</a></details><details class="menu-category" open><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-event" href="/career-explained/linknote/share-recovery/">공유한 링크를 저장 화면까지 이어 주기</a><a class="menu-event" href="/career-explained/linknote/collection-picker/">있는데도 비어 보이는 목록 바로잡기</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a><a class="menu-event" href="/career-explained/mindlog/draft-recovery/" aria-current="page">쓰던 일기를 다시 이어 쓰게 하기</a></details></nav>
@@ -36,122 +36,186 @@
       <div class="reading-grid"><div class="reading">
   <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>기술 설명의 기준은 <a href="https://github.com/kaywalker91/MindLog/commit/3b536bbc2833dae9507b9e86575cec1c45e08ccd">MindLog 커밋 <code>3b536bb</code></a>, 저장소 버전 <code>1.4.64+72</code>입니다. 이 사건은 2026-08-27~28의 후속 변경입니다. 이번에는 기준 버전의 명세·코드·테스트 정의·보관 기록을 다시 읽었습니다. 앱·Flutter 시험·스토어를 재실행한 결과는 아니며, 사용자 확인과 현재 공개 빌드의 세부 조건을 구분합니다.</p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인 기여와 Claude 공동 작성, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">MindLog에서 일기를 쓰고 분석하는 과정</a></li><li><a href="#section-01">제출 뒤 저장으로는 작성 중인 글을 지킬 수 없었다</a></li><li><a href="#section-02">입력 중에는 잠시 기다리고 떠날 때는 바로 저장하기</a></li><li><a href="#section-03">다시 들어올 때 빈 화면이 기존 초안을 덮지 않게 하기</a></li><li><a href="#section-04">저장과 삭제가 엇갈려 지운 초안이 되살아나지 않게 하기</a></li><li><a href="#section-05">사진은 경로와 파일을 함께 보관해야 했다</a></li><li><a href="#section-06">분석 결과와 사용자 동작에 따라 유지·폐기를 나누기</a></li><li><a href="#section-07">본인이 맡은 범위와 AI 협업</a></li><li><a href="#section-08">확인된 결과와 검증의 범위</a></li><li><a href="#section-09">이해 확인</a></li></ol></details>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">MindLog에서 일기를 쓰고 분석하는 과정</a></li><li><a href="#section-01">쓰던 일기가 사라질 수 있었다</a></li><li><a href="#section-02">어디에 둘까: 초안 한 건만 가볍게</a></li><li><a href="#section-03">언제 저장할까: 멈추면 0.8초 뒤, 떠나면 바로</a></li><li><a href="#section-04">다시 열 때: 빈 화면이 초안을 덮지 않게</a></li><li><a href="#section-05">저장과 삭제가 엇갈리지 않게</a></li><li><a href="#section-06">사진은 파일째 옮겨 두기</a></li><li><a href="#section-07">언제 지울까</a></li><li><a href="#section-08">결과</a></li><li><a href="#section-09">이 일에서 배운 것</a></li><li><a href="#section-10">개발 용어로 다시 보기</a></li><li><a href="#section-11">근거</a></li></ol></details>
   <h2 id="context">MindLog에서 일기를 쓰고 분석하는 과정</h2>
 <p>MindLog는 일기를 쓰면 AI가 감정 상태와 위로 메시지·행동 제안을 돌려주는 모바일 앱입니다. 사용자는 글을 쓰고 날짜·사진을 고른 뒤 분석을 요청하고, 저장된 일기와 감정 기록을 다시 볼 수 있습니다. 그런데 분석을 요청한 일기를 보관하는 것만으로는 그전에 쓰던 글까지 지킬 수 없었습니다. 이 해설은 <strong>작성 중 화면을 떠나더라도 다음에 글을 이어 쓸 수 있게 한 작업</strong>을 설명합니다. <span class="record-ref">서비스·기술의 근거</span></p>
 <p>입력란에 글이 보이는 것과 앱을 다시 열어도 그 글이 남는 것은 다릅니다. 화면에만 있던 글은 앱이 종료되면 사라질 수 있어, 기기에 따로 기록해야 다시 불러올 수 있습니다. 제출 전 글·날짜·사진 선택을 이렇게 보관한 것이 초안이며, 이를 다시 작성 화면에 넣는 것이 복원입니다.</p>
-<h2 id="section-01">제출 뒤 저장으로는 작성 중인 글을 지킬 수 없었다</h2>
-<p>일기를 쓰다가 다른 앱을 보거나 뒤로가기를 눌렀다고 생각해 봅시다. 이 상황은 문제를 이해하기 위한 사용 예시입니다. 변경 전에는 분석을 위해 제출한 뒤에야 일기를 분석 대기 상태인 <code>pending</code>으로 저장했습니다. 그전에 작성 화면을 나가거나 운영체제가 앱을 종료하면 쓰던 글과 사진 선택을 잃을 수 있었습니다. 제출 이후의 저장이 있어도 사용자가 글을 쓰는 동안은 보호하지 못했던 것입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/CHANGELOG.md#L10-L36">당시 문제와 변경 기록</a></p>
-<p>저는 이 임시저장·복원의 기획·설계·구현을 맡았습니다. 이 담당 범위는 2026-10-08 사용자 확인이며, 관련 구현 커밋에는 Claude 공동 작성도 표기돼 있습니다. 본인 담당과 AI 협업을 함께 밝히되, 코드·시험을 누가 각각 작성했는지까지 임의로 나누지는 않습니다. <span class="record-ref">본인 담당 확인</span> · <span class="record-ref">AI 분업 확인 범위</span></p>
-<p>보관할 대상은 작성 중인 초안 한 건이었습니다. 저는 작은 데이터를 기기에 저장하는 SharedPreferences에 본문·작성 날짜·마지막 저장 시각·사진 경로를 한 묶음으로 넣었습니다. 이 묶음을 하나의 문자열로 표현하는 형식이 JSON입니다. 완성된 일기는 기기 안의 데이터베이스인 SQLite에 저장하지만, 초안 한 건 때문에 새 표를 추가하고 기존 저장 구조를 바꾸는 부담은 들이지 않았습니다. 이 선택 이유는 <a href="https://github.com/kaywalker91/MindLog/commit/ab0f6f47bb841eafed2f3154243a4b1096c3e363">저장 구현 커밋</a>에 남아 있습니다. 초안은 한 건만 남으므로 새 저장은 앞선 내용을 바꿉니다. 여러 초안의 이력을 쌓는 기능까지 만든 것은 아닙니다. <span class="record-ref">선택 근거와 범위</span></p>
-<p>제출할 때의 최소 10자 조건도 초안에는 적용하지 않았습니다. 예를 들어 9자만 쓰고 떠나도 그 글은 보관할 필요가 있기 때문입니다. 본문 앞뒤의 공백을 정리한 뒤 글과 사진이 모두 비면 기존 초안을 지우고, 사진만 있으면 사진 경로를 포함해 보관합니다. 날짜만 고른 빈 폼은 초안으로 남기지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/domain/usecases/save_diary_draft_usecase.dart">초안 저장 조건</a></p>
-<h2 id="section-02">입력 중에는 잠시 기다리고 떠날 때는 바로 저장하기</h2>
-<p>초안을 어디에 보관할지 정한 다음에는 언제 저장할지가 필요했습니다. 글자 하나를 칠 때마다 기기에 쓰는 대신, 입력이 <strong>800ms, 즉 0.8초 동안 멈추면</strong> 저장하게 했습니다. 기다리는 동안 새 글자가 들어오면 앞선 대기를 취소하고 다시 기다립니다. 이를 디바운스라고 하며, 연속 입력 중의 저장 요청을 줄이는 방법입니다. 0.8초는 설정한 대기시간입니다. 실제 쓰기 횟수나 성능이 얼마나 개선됐는지 측정한 수치는 아닙니다.</p>
-<p>다만 마지막 글자를 친 직후 화면을 나가면 0.8초가 지나기 전에 작성이 끝납니다. 그래서 저는 입력 중의 대기와 떠날 때의 저장을 나눴습니다. 화면을 나가거나 앱이 뒤로 가는 시점에는 타이머를 취소하고 현재 값을 곧바로 저장 요청합니다. 코드의 <code>flush</code>가 이 처리입니다.</p>
+<h2 id="section-01">쓰던 일기가 사라질 수 있었다</h2>
+<p>일기를 한참 쓰다가 메시지가 와서 다른 앱을 잠깐 봤다고 해 보겠습니다. 휴대폰은 메모리가 부족하면 뒤로 밀린 앱을 스스로 꺼 버리기도 합니다. 다시 MindLog를 열면 쓰던 글이 사라져 있을 수 있었습니다.</p>
+<p>이유는 간단했습니다. 예전 MindLog는 사용자가 <strong>[분석 요청]을 누른 뒤에야</strong> 일기를 저장했습니다. 그 전까지 글은 화면에만 떠 있었습니다. 제출한 일기는 지켜 주지만, 쓰는 동안의 글은 지켜 주지 못한 것입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/CHANGELOG.md#L10-L36">당시 문제와 변경 기록</a></p>
+<p>그래서 2026년 8월 27~28일, 쓰는 중인 글을 기기에 임시로 보관했다가 다시 열면 되살려 주는 기능(임시저장·복원)을 만들었습니다.</p>
+<h2 id="section-02">어디에 둘까: 초안 한 건만 가볍게</h2>
+<p>완성된 일기는 앱 안의 데이터베이스에 저장합니다. 하지만 초안 한 건을 위해 데이터베이스 구조를 바꾸는 것은 부담이 컸습니다. 그래서 설정값처럼 작은 데이터를 저장하는 공간(SharedPreferences)에 <strong>본문·날짜·마지막 저장 시각·사진 위치를 한 묶음으로</strong> 넣었습니다. 이 선택 이유는 <a href="https://github.com/kaywalker91/MindLog/commit/ab0f6f47bb841eafed2f3154243a4b1096c3e363">저장 구현 커밋</a>에 남아 있습니다.</p>
+<p>초안은 늘 한 건만 남습니다. 새로 저장하면 앞의 초안을 덮어씁니다. 여러 초안의 이력을 쌓는 기능은 아닙니다.</p>
+<p>제출할 때 필요한 '최소 10자' 조건은 초안에는 적용하지 않았습니다. 9자만 쓰고 나가도 그 9자는 지켜야 하기 때문입니다. 반대로 글도 사진도 없으면 초안을 지우고, 날짜만 고른 빈 화면은 초안으로 남기지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/domain/usecases/save_diary_draft_usecase.dart">초안 저장 조건</a></p>
+<h2 id="section-03">언제 저장할까: 멈추면 0.8초 뒤, 떠나면 바로</h2>
+<p>글자 하나 칠 때마다 저장하면 기기가 쓸데없이 바빠집니다. 그래서 <strong>입력이 0.8초 동안 멈추면</strong> 저장하게 했습니다. 기다리는 사이에 또 글자를 치면 다시 0.8초를 기다립니다. 0.8초는 제가 정한 대기시간이며, 이것으로 성능이 얼마나 나아졌는지 잰 값은 아닙니다.</p>
+<p>그런데 마지막 글자를 치자마자 화면을 나가면 0.8초가 지나기 전에 끝나 버립니다. 그래서 <strong>떠나는 순간에는 기다리지 않고 바로 저장</strong>하게 나눴습니다.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
 <thead>
 <tr>
   <th>사용자 동작</th>
-  <th>저장 처리와 이유</th>
+  <th>저장 방식</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td>본문을 계속 입력</td>
-  <td>마지막 입력 뒤 0.8초를 기다려 저장. 입력할 때마다 기기에 쓰는 부담을 줄임</td>
+  <td>마지막 입력 뒤 0.8초를 기다려 저장</td>
 </tr>
 <tr>
-  <td>날짜 변경·사진 추가 또는 제거</td>
-  <td>바뀐 본문·날짜·사진 경로를 바로 저장 요청</td>
+  <td>날짜를 바꾸거나 사진을 넣고 뺌</td>
+  <td>바로 저장</td>
 </tr>
 <tr>
   <td>뒤로가기</td>
-  <td><code>PopScope</code>로 나가는 동작을 받아 저장 처리가 끝난 뒤 화면을 닫음. 처리 중 중복 뒤로가기를 막음</td>
+  <td>저장이 끝난 뒤 화면을 닫음. 처리 중에 뒤로가기를 또 눌러도 한 번만 처리</td>
 </tr>
 <tr>
-  <td>앱을 뒤로 보내거나 숨김</td>
-  <td><code>AppLifecycleListener</code>의 <code>onPause</code>·<code>onHide</code>에서 대기 없이 저장 요청</td>
+  <td>다른 앱으로 넘어가거나 앱을 숨김</td>
+  <td>기다리지 않고 바로 저장</td>
 </tr>
 </tbody>
 </table></div>
-<p>모바일 화면을 만드는 Flutter의 <code>PopScope</code>로 뒤로가기를 받고, <code>AppLifecycleListener</code>로 앱이 뒤로 가거나 숨겨지는 전환을 받았습니다. 두 장치가 사용자의 이탈과 초안 저장을 이어 줍니다. 다만 <strong>저장을 요청하는 것과 운영체제가 강제로 종료하기 전에 저장이 완료되는 것은 다릅니다.</strong> 기준 컨트롤러는 저장 실패를 호출자에게 다시 던지지 않고 디버그 로그로 남기므로, 뒤로가기에서 처리를 기다렸다는 사실도 저장 성공과 같지는 않습니다. 이 처리는 모든 종료 조건의 무손실 보장을 뜻하지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L59-L85">저장 시점 명세</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L73-L286">화면 연결 코드</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/providers/diary_draft_controller.dart#L155-L185">저장 실패 처리</a></p>
-<h2 id="section-03">다시 들어올 때 빈 화면이 기존 초안을 덮지 않게 하기</h2>
-<p>다시 작성 화면을 열면 입력란은 처음에 비어 있고, 기기에 보관한 초안을 읽어 오는 일은 아직 끝나지 않았을 수 있습니다. 이때 빈 입력란을 먼저 저장하면 앞서 보관한 글을 지우게 됩니다. 그래서 저는 <strong>초안 조회가 끝날 때까지 자동저장 요청을 막고, 조회가 끝난 뒤 새 변경을 저장</strong>하게 했습니다. <code>DiaryDraftController</code>는 이 복원 상태와 저장 순서를 관리하는 코드입니다. 잠금은 입력란을 못 쓰게 막는 기능이 아니라 저장 요청을 막는 처리입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/providers/diary_draft_controller.dart#L32-L174">복원과 저장 잠금 구현</a></p>
-<p>조회한 초안이 있으면 본문·날짜·사진 경로를 화면에 넣고 ‘이전에 작성하던 내용을 불러왔어요’ 배너를 보여 줍니다. 날짜가 화면에 들어온 날보다 미래이면 그날로 조정합니다. Riverpod은 이처럼 조회 결과가 도착한 것을 화면에 전달하는 역할을 합니다. 조회가 실패하면 디버그 로그를 남기고 ‘초안 없음’ 상태로 전환합니다. 기존 글을 복원하지는 못했어도 이후 새 글의 저장까지 계속 잠기지 않도록 한 처리입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L238-L286">화면 반영</a></p>
-<p>아래는 이 기본 흐름입니다. 저장 실패·강제 종료까지 성공을 보장하는 그림은 아닙니다.</p>
+<p>다만 <strong>&quot;저장해 줘&quot;라고 요청하는 것과 휴대폰이 앱을 끄기 전에 저장이 실제로 끝나는 것은 다릅니다.</strong> 저장이 실패해도 앱은 개발용 기록만 남기고 넘어갑니다. 그래서 이 처리는 모든 종료 조건의 무손실 보장을 뜻하지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L59-L85">저장 시점 명세</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L73-L286">화면 연결 코드</a></p>
+<h2 id="section-04">다시 열 때: 빈 화면이 초안을 덮지 않게</h2>
+<p>여기서 함정이 하나 있었습니다. 작성 화면을 다시 열면 입력란은 처음에 비어 있고, 보관해 둔 초안을 읽어 오는 데는 잠깐 시간이 걸립니다. 그 사이에 자동저장이 돌면 <strong>빈 입력란이 초안을 덮어써 버립니다.</strong> 지키려던 글을 우리 손으로 지우게 되는 셈입니다.</p>
+<p>그래서 <strong>초안을 다 읽어 올 때까지는 자동저장을 잠가 두었습니다.</strong> 다 읽어 오면 본문·날짜·사진을 화면에 채우고 &quot;이전에 작성하던 내용을 불러왔어요&quot; 안내를 띄운 뒤, 그다음 변경부터 다시 저장합니다. 초안을 읽다가 실패하면 &quot;초안 없음&quot;으로 보고 잠금을 풉니다. 옛 글은 못 살렸더라도 새 글까지 저장이 막히면 안 되기 때문입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/providers/diary_draft_controller.dart#L32-L174">복원과 저장 잠금 구현</a></p>
+<p>아래는 이 기본 흐름입니다. 저장 실패나 강제 종료까지 성공을 보장하는 그림은 아닙니다.</p>
 <figure class="diagram"><div class="diagram-scroll" tabindex="0" role="region" aria-label="가로로 넘겨 읽는 처리 흐름도"><img src="/career-explained/assets/diagrams/mindlog-001.svg" alt="작성 중 초안을 보관하고, 재실행 시 초안 조회 중 저장을 잠근 뒤 입력을 복원하는 처리 흐름" style="min-width:354px" loading="lazy" decoding="async"></div><figcaption>작성 중 초안을 보관하고, 재실행 시 초안 조회 중 저장을 잠근 뒤 입력을 복원하는 처리 흐름입니다. 구체적인 조건과 한계는 본문을 함께 읽어 주세요.<span class="diagram-help">옆으로 넘겨 읽거나 <a href="/career-explained/assets/diagrams/mindlog-001.svg">도식 크게 보기 ↗</a></span></figcaption></figure>
-<p>여기에는 남은 결함도 있습니다. <strong>기존 초안을 지키는 잠금만으로 복원 중 새로 친 글까지 보호되지는 않습니다.</strong> 기준 코드에서는 조회 중에도 입력란에 글을 쓸 수 있고, 뒤늦게 도착한 기존 초안을 입력란에 통째로 반영하므로 그 사이의 새 글이 덮일 수 있습니다. ‘기기에 있던 초안은 남는다’와 ‘사용자의 새 입력이 보존된다’를 구분해야 합니다. 당시 문서의 <code>&lt;50ms</code>는 이번에 측정한 값이 아니며, 현재 공개 빌드의 재현 결과로도 사용하지 않습니다. <span class="record-ref">남은 입력 경합의 근거</span></p>
-<h2 id="section-04">저장과 삭제가 엇갈려 지운 초안이 되살아나지 않게 하기</h2>
-<p>입력과 이탈에서 모두 저장을 요청하면 여러 요청의 완료 순서도 다뤄야 합니다. 예를 들어 앞서 시작한 저장이 끝나기 전에 사용자가 초안을 지울 수 있습니다. 삭제를 먼저 끝내고 오래 걸린 저장이 뒤늦게 끝나면 지운 글이 다시 남을 위험이 있습니다. 이 예시는 처리 순서를 설명하기 위한 것이며, 새로운 사용자 사고 사례를 뜻하지 않습니다.</p>
-<p>저는 저장과 폐기를 한 줄로 이어, 먼저 시작한 작업이 끝나야 다음 작업을 실행하게 했습니다. 코드의 <code>_operationTail</code>이 앞선 작업의 완료를 기다리는 연결입니다. 이미 저장이 진행 중이라면 그 뒤에 폐기를 실행하므로 오래 걸린 저장 뒤에도 삭제가 마지막에 남습니다.</p>
-<p>아직 시작하지 않은 오래된 저장은 실행할 필요가 없습니다. 그래서 변경마다 순번인 <code>_revision</code>을 붙이고, 실행할 차례가 왔을 때 최신 순번과 다르면 건너뜁니다. 폐기할 때는 입력 타이머를 취소하고 순번을 바꾸며, 폐기 중에는 새 저장도 받지 않습니다. <strong>이미 시작한 작업의 순서를 지키는 일과 대기 중인 옛 요청을 버리는 일</strong>을 함께 처리한 것입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/providers/diary_draft_controller.dart#L66-L190">저장·폐기 순서 구현</a></p>
-<p>이 순번은 복원 중 입력 덮임까지 해결하는 장치는 아닙니다. 복원 중에는 새 입력의 저장 요청 자체를 받지 않으므로 앞 절의 한계가 남습니다. 서로 다른 문제를 같은 ‘입력 보호 완료’로 묶지 않습니다.</p>
-<h2 id="section-05">사진은 경로와 파일을 함께 보관해야 했다</h2>
-<p>본문을 다시 불러와도 사진이 사라지면 작성하던 일기를 그대로 이어 쓸 수 없습니다. 초안에 사진 위치인 경로를 적는 것만으로는 부족했습니다. 사진 선택기가 돌려준 파일은 운영체제의 임시 보관 공간에 있어 다음 실행 때 사라질 수 있기 때문입니다. 저는 사진을 고르면 앱의 <code>__draft__</code> 폴더로 복사하고 그 복사본의 경로를 초안에 넣었습니다. 사진 파일은 폴더에, 그 위치는 SharedPreferences의 초안에 남겨 두 부분이 이어지게 했습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L165-L222">사진 복사·제거 코드</a></p>
-<p>사진을 지웠다가 다시 넣는 과정에서도 파일을 지켜야 했습니다. 사진 두 장의 파일 번호가 0·1일 때 첫 장을 지우면 목록 길이는 1이 됩니다. 이 길이를 새 파일 번호로 쓰면 다음 사진도 1번으로 저장돼 남아 있던 사진을 덮을 수 있습니다. 이 숫자는 구현 원리를 설명하는 예시입니다. 후속 수정에서는 파일 번호를 계속 증가시키고, 복원 뒤에도 기존의 가장 큰 번호 다음부터 이어 쓰게 했습니다. 초안 사진을 제거할 때는 앱의 초안 복사본 중 목록에서 더 쓰지 않는 파일을 정리하고, 복사 실패 때 대신 사용한 원래 경로의 파일은 지우지 않도록 구분했습니다. <a href="https://github.com/kaywalker91/MindLog/commit/ecbef5750098b2907eced9df0d931d5ea9ea62c8">이미지 후속 수정</a></p>
-<p>복사가 실패하면 원래 경로로 계속 진행하므로 그 경우까지 장기 보관을 보장하지는 않습니다. 복사 직후 화면이 닫히면 초안에서 참조하지 않는 파일이 남을 가능성도 기준 명세에 남아 있습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L70-L85">사진 보관·정리의 범위</a></p>
-<h2 id="section-06">분석 결과와 사용자 동작에 따라 유지·폐기를 나누기</h2>
-<p>초안을 저장하는 일은 언제 지울지와 이어집니다. 분석을 시작하자마자 지우면 처리에 실패했을 때 다시 쓸 내용이 사라지고, 끝난 뒤에도 남겨 두면 다음 작성 때 이미 마친 글이 나타납니다. 저는 분석 결과와 사용자 동작에 따라 다음처럼 나눴습니다.</p>
+<p>남은 구멍도 있습니다. 잠금은 <strong>보관해 둔 초안</strong>을 지켜 주지만, 읽어 오는 그 짧은 사이에 사용자가 <strong>새로 친 글</strong>까지 지켜 주지는 못합니다. 그 사이에도 입력은 되는데, 뒤늦게 도착한 초안이 입력란을 통째로 바꾸기 때문입니다. <span class="record-ref">남은 입력 경합의 근거</span></p>
+<h2 id="section-05">저장과 삭제가 엇갈리지 않게</h2>
+<p>저장 요청이 여기저기서 들어오다 보니 순서 문제도 생깁니다. 예를 들어 시간이 오래 걸리는 저장이 진행 중일 때 사용자가 초안을 지웠다고 해 보겠습니다. 삭제가 먼저 끝나고 저장이 뒤늦게 끝나면, <strong>지운 글이 되살아납니다.</strong></p>
+<p>그래서 저장과 삭제를 한 줄로 세웠습니다. 은행 창구처럼 앞사람 일이 끝나야 다음 사람 차례가 옵니다. 그러면 오래 걸린 저장 뒤에도 삭제가 마지막에 실행됩니다.</p>
+<p>또 줄을 서 있는 동안 내용이 바뀌어 쓸모없어진 옛 저장 요청은, 차례가 와도 건너뜁니다. 요청마다 번호표를 붙이고 최신 번호가 아니면 실행하지 않는 방식입니다. 삭제하는 동안에는 새 저장도 받지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/providers/diary_draft_controller.dart#L66-L190">저장·삭제 순서 구현</a></p>
+<p>이 번호표는 앞에서 말한 &quot;읽어 오는 사이에 친 새 글&quot; 문제까지 풀지는 않습니다. 서로 다른 문제입니다.</p>
+<h2 id="section-06">사진은 파일째 옮겨 두기</h2>
+<p>글을 되살려도 사진이 사라지면 이어 쓸 수 없습니다. 그런데 사진을 고를 때 받는 파일은 휴대폰의 임시 공간에 있어서, 다음에 앱을 열 때는 지워져 있을 수 있었습니다. 위치만 적어 두면 빈 주소만 남는 셈입니다.</p>
+<p>그래서 사진을 고르면 <strong>앱 전용 초안 폴더로 복사</strong>하고, 그 복사본의 위치를 초안에 적었습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L165-L222">사진 복사·제거 코드</a></p>
+<p>후속 수정에서 하나를 더 고쳤습니다. 사진 0번·1번 중 0번을 지우면 남은 장수는 1장입니다. 이 장수를 다음 파일 번호로 쓰면 새 사진도 1번이 되어 <strong>남아 있던 사진을 덮어쓸 수 있었습니다.</strong> 그래서 파일 번호는 지워도 줄지 않고 계속 늘어나게 바꿨습니다. <a href="https://github.com/kaywalker91/MindLog/commit/ecbef5750098b2907eced9df0d931d5ea9ea62c8">이미지 후속 수정</a></p>
+<p>복사 자체가 실패하면 원래 위치를 그대로 쓰므로, 그때는 오래 보관된다고 장담할 수 없습니다. 복사 직후 화면이 닫히면 쓰이지 않는 사진 파일이 남을 수도 있습니다.</p>
+<h2 id="section-07">언제 지울까</h2>
+<p>초안은 언제 지우느냐도 중요했습니다. 분석을 시작하자마자 지우면 분석이 실패했을 때 다시 쓸 글이 없고, 다 끝난 뒤에도 남겨 두면 다음에 이미 낸 글이 또 나타납니다.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
 <thead>
 <tr>
   <th>상황</th>
-  <th>기준 코드·명세의 처리</th>
+  <th>초안 처리</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td>AI 분석 오류</td>
-  <td>초안을 유지해 같은 입력으로 재시도</td>
+  <td>남겨 둠. 같은 글로 다시 시도 가능</td>
 </tr>
 <tr>
   <td>분석 성공</td>
-  <td>초안과 초안용 사진 복사본 정리</td>
+  <td>초안과 초안용 사진을 정리</td>
 </tr>
 <tr>
-  <td>안전차단(<code>SafetyBlocked</code>)</td>
-  <td>초안과 초안용 사진 정리. 명세상 본문을 일기 DB에 저장한 뒤 도달하는 상태이며 일반 분석 오류와 구분</td>
+  <td>안전 차단(위험한 내용 감지)</td>
+  <td>일기는 저장된 뒤이므로 초안과 사진을 정리</td>
 </tr>
 <tr>
-  <td>복원 배너의 닫기</td>
-  <td>안내만 숨기고 초안과 입력은 유지</td>
+  <td>안내 배너의 [닫기]</td>
+  <td>안내만 숨기고 글은 그대로</td>
 </tr>
 <tr>
-  <td>복원 배너의 삭제</td>
-  <td>초안·초안용 사진을 폐기하고 폼 초기화</td>
+  <td>안내 배너의 [삭제]</td>
+  <td>초안과 사진을 지우고 빈 화면으로</td>
 </tr>
 <tr>
   <td>마지막 저장 뒤 7일 경과</td>
-  <td>다음 초안 조회 때 만료를 판정해 초안 데이터를 지우고 복원하지 않음</td>
+  <td>다음에 열 때 만료로 보고 지움</td>
 </tr>
 </tbody>
 </table></div>
-<p>닫기와 삭제는 화면에서 비슷해 보여도 사용자의 뜻이 다릅니다. 안내를 치우는 동작이 쓰던 글까지 지우지 않도록 나눴습니다. 또한 분석 성공·안전차단 뒤에는 이탈 저장이 초안을 다시 만들지 않게 화면에서도 저장 요청을 막습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/presentation/screens/diary_screen.dart#L219-L235">분석 종료 뒤 저장 방지</a></p>
-<p>7일은 보관 기한(TTL) 설정이며 매일 파일을 청소하는 작업이 아닙니다. 다음에 초안을 조회할 때 만료를 확인하므로 앱에서 조회하지 않으면 데이터가 남을 수 있습니다. 기준 구현은 이때 초안 데이터만 지우고 사진 파일은 즉시 정리하지 않습니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L59-L85">유지·폐기 명세</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/lib/domain/usecases/get_diary_draft_usecase.dart">만료 조회 코드</a></p>
-<p>초안은 암호화되지 않은 SharedPreferences의 한 항목에 저장되며 PIN, 즉 잠금번호 보호 대상도 아닙니다. 완성된 비밀 일기의 잠금 기능과 같은 보호를 제공한다고 설명하지 않습니다. <span class="record-ref">초안 보호의 한계</span></p>
-<h2 id="section-07">본인이 맡은 범위와 AI 협업</h2>
-<p>기획·설계·구현 모두 본인이 담당했다는 사용자 확인은 초안 한 건의 보관 방법, 입력·이탈 때의 저장, 복원·저장·폐기 순서와 사진 처리에 연결됩니다. 저장소에서 확인한 변경도 데이터 보관 코드부터 작성 화면·배너·관련 시험 정의까지 이어집니다. 사용자 확인의 담당 범위와 이 구현을 함께 설명하며, 모든 코드를 혼자 손으로 작성했다는 뜻으로 바꾸지 않습니다. <span class="record-ref">본인 담당 확인</span> · <span class="record-ref">관련 커밋</span></p>
-<p>구현 커밋의 Claude 공동 작성 표기도 유지합니다. 사용자는 AI 세부 분업을 미확인으로 답했으므로 코드·시험을 누가 각각 작성했는지 임의로 나누지 않습니다. 테스트 실행·실기기 확인·업로드의 개별 담당도 추가 확인입니다. <span class="record-ref">U-MINDLOG-002</span></p>
-<h2 id="section-08">확인된 결과와 검증의 범위</h2>
-<p>이 변경으로 제출한 뒤에만 보관하던 흐름에 <strong>작성 중 본문·날짜·사진을 저장하고 다음 진입 때 복원하는 경로</strong>를 더했습니다. 2026-10-16 사용자는 <strong>작성→이탈→재실행→복원이 잘 동작한다</strong>고 확인했습니다. 같은 날 현재 어머니도 앱을 잘 사용 중이라는 전언이 있어 본인 외 실제 사용 사례도 남깁니다. 이 전언이 어머니가 복원 동선을 직접 시험했다는 뜻은 아닙니다. <span class="record-ref">기본 동선·사용 확인</span></p>
-<p>출시와 사용 상태도 사용자 확인입니다. 2026-10-08 기준 Play 스토어 출시 완료, 개발·유지보수 진행과 본인 사용을 확인했습니다. 이력서에 적힌 2025.12~2026.03은 해당 문서의 기간으로 유지하고, 이번 사례의 2026-08-27~28 후속 변경을 별도로 설명합니다. 이력서 기간을 개발 종료일로 삼지 않습니다. <span class="record-ref">출시 확인</span> · <span class="record-ref">유지보수·본인 사용 확인</span></p>
-<p>당시 v1.4.64 변경 기록에는 <strong>전체 Flutter 테스트 1,814건 통과·에뮬레이터 검증 7종</strong>, 보관 인계에는 <strong>Play Internal 업로드 성공</strong>이 적혀 있습니다. 전체 앱의 시험 수를 초안 기능만의 시험 수로 쓰거나, 내부테스트 업로드를 현재 공개 빌드의 검증으로 바꾸지 않습니다. <span class="record-ref">당시 실행·배포 기록</span></p>
-<p>이번에는 기준 코드·명세·시험 정의와 관련 커밋을 다시 읽었습니다. 컨트롤러 시험은 799ms에는 저장하지 않고 800ms에 저장하는 경계, 복원 중 저장 잠금, 진행 중 저장 뒤 폐기, 복원 실패 후 새 입력의 저장을 검사합니다. 화면 시험은 과거 날짜와 실제 임시 이미지의 복원, 입력 뒤 총 200ms만 지난 상태에서 앱을 뒤로 보내도 저장을 요청하는지 확인하도록 돼 있습니다. 저장·조회 시험에는 10자 미만 초안과 7일 만료 경계가 있습니다. <strong>시험 정의를 읽은 결과이며 이번에 앱이나 Flutter 시험을 실행한 결과는 아닙니다.</strong></p>
-<p>시험 정의는 <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/presentation/providers/diary_draft_controller_test.dart">컨트롤러 테스트</a>, <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/presentation/screens/diary_draft_flow_test.dart#L195-L381">화면 흐름 테스트</a>, <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/domain/usecases/get_diary_draft_usecase_test.dart">만료 테스트</a>와 대조했습니다. 후속 <a href="https://github.com/kaywalker91/MindLog/commit/62affc49c0aa1cd0817c5d01213e9ec02f60deee">시험 보강 커밋</a>은 기본 날짜가 이미 오늘이라 날짜 복원 코드를 지워도 통과하던 공백을 과거 날짜 시험으로 보완하고, 실제 이미지 복원·대기시간 전 백그라운드 전환 등의 검사를 추가한 기록입니다. 해당 변경과 시험 정의를 확인한 것이며, 구현 일부를 제거해 시험이 실패하는지 이번에 재현하지 않았습니다. 당시 실행·업로드는 <span class="record-ref">MLOG-D06</span>, 실제 사용은 <span class="record-ref">U-MINDLOG-001</span>·<span class="record-ref">002</span>·<span class="record-ref">003</span>이 근거입니다.</p>
-<p>기준 코드에는 복원 중 새 입력 덮임, 만료·복사 직후 이탈 때 남을 수 있는 사진, 초안의 PIN 보호 제외가 남아 있습니다. 이 한계의 현재 공개 빌드 적용 여부, 사용 빌드·기기와 날짜·사진·강제 종료 등 개별 조건의 결과, 사용자 유실률·정량 효과는 추가 확인입니다. 기본 복원 정상 동작과 어머니 사용의 사용자 확인을 이 세부 정보 부족 때문에 취소하지 않습니다. 이번 앱 재실행·실제 독자 이해도·면접 효과는 확인하지 않았습니다. <span class="record-ref">결과와 남은 한계</span></p>
-<h2 id="section-09">이해 확인</h2>
+<p>[닫기]와 [삭제]는 화면에서 비슷해 보여도 뜻이 전혀 다릅니다. &quot;안내 그만 보여 줘&quot;가 &quot;글 지워 줘&quot;로 처리되면 안 되므로 나눴습니다. 7일 만료는 매일 청소하는 기능이 아니라, 다음에 초안을 열 때 확인하는 방식입니다. <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L59-L85">유지·폐기 명세</a></p>
+<p>초안은 암호화되지 않은 공간에 저장되고, 일기의 잠금번호(PIN) 보호도 받지 않습니다. 완성된 비밀 일기와 같은 보호를 한다고 말할 수는 없습니다.</p>
+<h2 id="section-08">결과</h2>
+<ul>
+<li>이제 MindLog는 쓰는 중인 글·날짜·사진을 기기에 보관하고, 다시 열면 되살립니다.</li>
+<li>2026-10-16에 제가 직접 &quot;쓰다가 나가기 → 앱 다시 열기 → 글 복원&quot;이 잘 동작하는 것을 확인했습니다. 같은 날 현재 어머니도 앱을 잘 사용 중이라는 이야기도 들었습니다. 다만 어머니가 복원 기능을 따로 시험해 본 것은 아닙니다.</li>
+<li>당시 기록에는 앱 전체 자동 시험 1,814건 통과, 에뮬레이터 확인 7종, Play 내부 테스트 업로드 성공이 남아 있습니다. 이 숫자는 앱 전체의 시험이며, 초안 기능만의 시험 수는 아닙니다.</li>
+<li>MindLog는 2026-10-08 기준 Play 스토어에 출시돼 있고, 저는 지금도 개발·유지보수하며 직접 쓰고 있습니다.</li>
+</ul>
+<p>이 기능의 기획·설계·구현 모두 본인이 담당했다는 점은 2026-10-08 본인 확인 내용입니다. 코드 작성에는 Claude가 함께 참여했고, 구현 커밋에도 Claude 공동 작성이 표기돼 있습니다. 어떤 코드·시험을 AI가 썼는지 같은 세부 분업은 따로 확인하지 않았습니다.</p>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>복원 중 새 입력 덮임: 초안을 읽어 오는 짧은 사이에 친 글은 덮일 수 있습니다.</li>
+<li>저장 요청이 강제 종료 전에 끝난다는 보장은 없습니다.</li>
+<li>만료되거나 복사 직후 나간 경우 사진 파일이 남을 수 있고, 초안은 잠금번호 보호를 받지 않습니다.</li>
+<li>글이 실제로 얼마나 덜 사라지게 됐는지 같은 효과 수치는 재지 않았습니다.</li>
+</ul>
+<h2 id="section-09">이 일에서 배운 것</h2>
 <ol>
-<li>제출한 일기를 저장하고 있었는데도 작성 중 임시저장이 필요했던 이유는 무엇인가요? 입력을 잠시 기다렸다 저장하는 방법만으로 부족한 이유도 연결해 보세요. <a href="#section-01">문제와 보관 선택</a> · <a href="#section-02">저장 시점</a></li>
-<li>복원 중 저장 잠금과 저장·폐기 순서 관리는 각각 무엇을 지키나요? 그 두 처리가 있어도 복원 중 새 글이 덮일 수 있는 이유는 무엇인가요? <a href="#section-03">복원과 입력의 차이</a> · <a href="#section-04">저장·폐기 순서</a></li>
-<li>사진 경로만 저장하면 왜 부족하고, 분석 실패·배너 닫기·초안 삭제는 왜 다르게 처리하나요? <a href="#section-05">사진 보관</a> · <a href="#section-06">유지·폐기 조건</a></li>
+<li><strong>&quot;보인다&quot;와 &quot;남는다&quot;는 다르다.</strong> 화면에 떠 있는 글은 언제든 사라질 수 있습니다. 사용자가 공들인 입력은 완성 전에도 기기에 남겨야 합니다.</li>
+<li><strong>되살리는 순간이 가장 위험하다.</strong> 복원 기능이 빈 화면을 먼저 저장해 버리면 오히려 데이터를 지웁니다. 다 읽어 오기 전에는 쓰지 않게 막아야 합니다.</li>
+<li><strong>요청이 여러 개면 순서를 정해 줘야 한다.</strong> 저장과 삭제가 경주하게 두면 지운 글이 살아납니다. 한 줄로 세우고 옛 요청은 버려야 합니다.</li>
+<li><strong>&quot;닫기&quot;와 &quot;삭제&quot;처럼 비슷해 보이는 동작의 뜻을 구분하라.</strong> 사용자의 의도가 다르면 처리도 달라야 합니다.</li>
 </ol>
+<h2 id="section-10">개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>작은 데이터 저장 공간에 한 묶음으로</td>
+  <td>SharedPreferences에 JSON 문자열로 저장</td>
+</tr>
+<tr>
+  <td>0.8초 멈추면 저장</td>
+  <td>디바운스(800ms)</td>
+</tr>
+<tr>
+  <td>떠날 때 바로 저장</td>
+  <td><code>flush</code>, <code>PopScope</code>, <code>AppLifecycleListener</code>의 <code>onPause</code>·<code>onHide</code></td>
+</tr>
+<tr>
+  <td>다 읽어 올 때까지 자동저장 잠금</td>
+  <td><code>DiaryDraftController</code>의 복원 중 저장 잠금</td>
+</tr>
+<tr>
+  <td>은행 창구처럼 한 줄로 세우기</td>
+  <td><code>_operationTail</code>로 작업 직렬화</td>
+</tr>
+<tr>
+  <td>번호표로 옛 요청 건너뛰기</td>
+  <td><code>_revision</code> 비교</td>
+</tr>
+<tr>
+  <td>앱 전용 초안 폴더로 복사</td>
+  <td><code>__draft__</code> 폴더</td>
+</tr>
+<tr>
+  <td>7일 지나면 만료</td>
+  <td>TTL 7일, 조회 시점 판정</td>
+</tr>
+<tr>
+  <td>안전 차단</td>
+  <td><code>SafetyBlocked</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-11">근거</h2>
+<ul>
+<li>담당 범위·출시·사용 확인: 본인 확인 (<span class="record-ref">U-MINDLOG-001</span> · <span class="record-ref">U-MINDLOG-002</span> · <span class="record-ref">U-MINDLOG-003</span>)</li>
+<li>저장 시점·유지·폐기 규칙: <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/docs/spec.md#L59-L85">명세</a></li>
+<li>시험 정의: <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/presentation/providers/diary_draft_controller_test.dart">컨트롤러 테스트</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/presentation/screens/diary_draft_flow_test.dart#L195-L381">화면 흐름 테스트</a> · <a href="https://github.com/kaywalker91/MindLog/blob/3b536bbc2833dae9507b9e86575cec1c45e08ccd/test/domain/usecases/get_diary_draft_usecase_test.dart">만료 테스트</a> · <a href="https://github.com/kaywalker91/MindLog/commit/62affc49c0aa1cd0817c5d01213e9ec02f60deee">시험 보강 커밋</a></li>
+<li>당시 실행·배포 기록과 남은 한계: <span class="record-ref">저장소 근거표</span> · <span class="record-ref">결과와 남은 한계</span></li>
+<li>이 글은 앱과 시험을 다시 실행하지 않고, 당시 코드·기록과 본인 확인을 대조해 썼습니다.</li>
+</ul>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/linknote/collection-picker/"><span>← 이전 해설</span><strong>있는데도 비어 보이는 목록 바로잡기</strong></a><a href="/career-explained/"><span>다음 해설 →</span><strong>모든 해설로 돌아가기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">MindLog에서 일기를 쓰고 분석하는 과정</a></li><li><a href="#section-01">제출 뒤 저장으로는 작성 중인 글을 지킬 수 없었다</a></li><li><a href="#section-02">입력 중에는 잠시 기다리고 떠날 때는 바로 저장하기</a></li><li><a href="#section-03">다시 들어올 때 빈 화면이 기존 초안을 덮지 않게 하기</a></li><li><a href="#section-04">저장과 삭제가 엇갈려 지운 초안이 되살아나지 않게 하기</a></li><li><a href="#section-05">사진은 경로와 파일을 함께 보관해야 했다</a></li><li><a href="#section-06">분석 결과와 사용자 동작에 따라 유지·폐기를 나누기</a></li><li><a href="#section-07">본인이 맡은 범위와 AI 협업</a></li><li><a href="#section-08">확인된 결과와 검증의 범위</a></li><li><a href="#section-09">이해 확인</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">MindLog에서 일기를 쓰고 분석하는 과정</a></li><li><a href="#section-01">쓰던 일기가 사라질 수 있었다</a></li><li><a href="#section-02">어디에 둘까: 초안 한 건만 가볍게</a></li><li><a href="#section-03">언제 저장할까: 멈추면 0.8초 뒤, 떠나면 바로</a></li><li><a href="#section-04">다시 열 때: 빈 화면이 초안을 덮지 않게</a></li><li><a href="#section-05">저장과 삭제가 엇갈리지 않게</a></li><li><a href="#section-06">사진은 파일째 옮겨 두기</a></li><li><a href="#section-07">언제 지울까</a></li><li><a href="#section-08">결과</a></li><li><a href="#section-09">이 일에서 배운 것</a></li><li><a href="#section-10">개발 용어로 다시 보기</a></li><li><a href="#section-11">근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-08 15:23 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-08 15:32 KST</span></footer>
 </body>
 </html>
