@@ -29,7 +29,7 @@
   <p class="eyebrow">사용 흐름 검증 · 기록 대조</p>
   <h1>그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</h1>
   <p class="lede">관리자와 게임이 각각 열리는 것만으로는 충분하지 않았습니다. 같은 그림·같은 판의 보상과 횟수를 모바일과 관리자 화면에서 대조했습니다.</p>
-  <p class="reading-meta"><span>GAME-003</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 15:35 KST</span></p>
+  <p class="reading-meta"><span>GAME-003</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 16:01 KST</span></p>
 </header></div>
   <div class="layout">
     <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-event" href="/career-explained/hidden-catch/server-decisions/">이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</a><a class="menu-event" href="/career-explained/hidden-catch/reserve-before-charge/">게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</a><a class="menu-event" href="/career-explained/hidden-catch/mobile-round-check/" aria-current="page">그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
@@ -38,36 +38,113 @@
     <div class="page-content">
       <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-event" href="/career-explained/hidden-catch/server-decisions/">이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</a><a class="menu-event" href="/career-explained/hidden-catch/reserve-before-charge/">게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</a><a class="menu-event" href="/career-explained/hidden-catch/mobile-round-check/" aria-current="page">그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
       <div class="reading-grid"><div class="reading">
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">방금 올린 그림으로 플레이하고 보상까지 맞는지 확인하기</a></li><li><a href="#section-02">발행한 파일에서 실제 판의 그림까지 따라가기</a></li><li><a href="#section-03">한 판의 결과를 휴대폰과 관리자 화면에서 맞춰 보기</a></li><li><a href="#section-04">정상 한 판에서 확인한 연결과 남은 범위</a></li></ol></details>
-  <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>사실·기여·결과의 원본은 <span class="record-ref">프로젝트 기록</span>, <span class="record-ref">서버·상품 운영 근거</span>, <span class="record-ref">실제 업무 결과와 기여 근거</span>입니다. 이번에는 이 기록과 해당 업무일지·계획·인계·모바일 검증 원문, 아래에 명시한 당시 코드 일부를 읽어 대조했습니다. 당시 시험·dev 배포·기기 확인은 그 시점의 기록이며 이번 제품 재실행·현재 운영 조회 결과와 구분합니다. 본인 확인과 당시 기록을 바탕으로 작성했으며, 내부 식별자는 일반 표현으로 바꿨습니다. <a href="/career-explained/">해설 색인</a></p>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">방금 올린 그림이 정말 게임에 나올까?</a></li><li><a href="#section-02">한 판을 따라간 날</a></li><li><a href="#section-03">한 판을 맞춰 본 결과</a></li><li><a href="#section-04">한 판 검증에서 배운 것</a></li><li><a href="#section-05">한 판 검증을 개발 용어로 다시 보기</a></li><li><a href="#section-06">한 판 검증의 근거</a></li></ol></details>
+  <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>사실·기여·결과의 원본은 <span class="record-ref">프로젝트 기록</span>, <span class="record-ref">서버·상품 운영 근거</span>, <span class="record-ref">실제 업무 결과와 기여 근거</span>입니다. 이 기록과 해당 업무일지·계획·인계·모바일 검증 원문, 당시 코드 일부를 대조했습니다. 당시 시험·dev 배포·기기 확인은 그 시점의 기록이며 이번 제품 재실행·현재 운영 조회 결과와 구분합니다. 본인 확인과 당시 기록을 바탕으로 작성했으며, 내부 식별자는 일반 표현으로 바꿨습니다. <a href="/career-explained/">해설 색인</a></p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인·AI·협업자의 기여, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
   <h2 id="context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</h2>
 <p>이 서비스는 원본과 바뀐 그림을 보고 다른 부분을 찾는 웹 게임입니다. 이용자는 NFC 카드를 휴대폰에 가까이 대 게임으로 들어가고, 로그인한 뒤 판을 선택해 플레이합니다. <strong>NFC</strong>는 가까이 댄 카드의 정보를 읽는 통신 방식입니다. 이 프로젝트에서는 카드 발급·접속과 플레이할 수 있는 횟수를 연결하는 데 쓰였습니다. <strong>도전권</strong>은 한 판을 시작할 수 있는 기회이고, <strong>포인트</strong>는 플레이 결과에 따라 받는 보상입니다. <span class="record-ref">서비스·역할 근거</span></p>
 <p>휴대폰 브라우저는 그림을 보여 주고 터치를 받는 <strong>클라이언트</strong>입니다. 서버는 로그인한 사람이 누구인지, 그 사람이 해당 판을 할 수 있는지, 횟수와 포인트를 어떻게 반영할지 판단합니다. 관리자는 웹 화면에서 그림을 발행하고 상품·카드를 관리하며 플레이 기록을 확인합니다. 따라서 관리자 발행 → 휴대폰의 그림 수신 → 판 시작·플레이 → 서버 정산 → 관리자 기록의 흐름을 함께 봐야 합니다. 서버·관리자 기능에는 JavaScript와 Node.js를 사용하고, 데이터 보관에는 Firestore와 파일 저장소를 사용하는 경로가 있습니다.</p>
-<h2 id="section-01">방금 올린 그림으로 플레이하고 보상까지 맞는지 확인하기</h2>
-<p>관리자가 새 게임 그림을 올리면 휴대폰에도 그 그림이 보여야 합니다. 이용자가 한 판을 끝내면 포인트와 남은 도전 횟수가 바뀌고, 관리자가 보는 기록에도 같은 결과가 남아야 합니다. 발행 화면과 게임 화면이 각각 열리는지만 확인해서는 이 연결이 맞는지 알기 어렵습니다. <strong>방금 올린 그림이 휴대폰에 도착했는지, 실제 플레이한 판과 보상·관리자 기록이 맞는지</strong>를 한 흐름으로 확인해야 했습니다.</p>
-<p>저는 서버·관리자 웹을 중심으로 담당했고, 이 점검에 입회해 <strong>NFC 카드를 찍은 뒤 제 구글 계정으로 로그인했습니다.</strong> 원문에는 이 행동이 <strong>Kay 직접 수행</strong>, 점검 기록의 작성은 <strong>Claude, Kay 입회</strong>로 남아 있습니다. 발행 버튼을 누른 사람, PC로 휴대폰 터치를 보낸 사람, 상세 값을 대조한 사람은 개별적으로 확정돼 있지 않습니다. 따라서 아래 결과는 당시 협업 검증 기록으로 설명합니다. <span class="record-ref">담당·수행자 근거</span></p>
-<p>점검은 <strong>2026년 10월 2일 정오 12:14~12:23 KST, dev의 갤럭시 A34·삼성 인터넷에서 쉬움 정상 1판</strong>으로 진행됐습니다. 관리자 쪽은 PC 크롬의 기존 로그인 세션과 이미 승인된 그림 후보를 사용했습니다. 여러 기능을 실제 사용 순서로 이어 결과를 확인하는 <strong>E2E 검증</strong>의 한 사례이며, 후보 승인·관리자 로그인부터 모든 업무를 시험한 것은 아닙니다. <span class="record-ref">당시 환경과 출발 조건</span></p>
-<h2 id="section-02">발행한 파일에서 실제 판의 그림까지 따라가기</h2>
-<p>먼저 관리자가 원본 #1의 그림을 발행했습니다. 발행은 준비한 그림을 게임에서 쓸 수 있게 올리는 작업입니다. 당시 확인 창에는 <strong>교체 3개·추가 0개·유지 296개</strong>가 표시됐고, 발행 뒤에도 전체 299개가 유지됐습니다. 이어 휴대폰 목록이 받은 합성 그림 파일을 발행 파일과 대조해, 방금 올린 파일이 반영됐음을 확인한 기록이 있습니다. <span class="record-ref">발행·모바일 반영 기록</span></p>
-<p>목록에서 같은 파일을 봤더라도, 시작한 판에서 무엇이 바뀌었는지는 다시 맞춰 봐야 했습니다. 서버 응답의 이번 판 조합은 소품 A + 소품 B였습니다. 휴대폰 화면에서도 왼쪽 가로등과 오른쪽 화분이 그 조합에 맞게 바뀌어 있었습니다. 발행본의 대표 조합과 실제 판의 조합이 달랐기 때문에, 대표 그림의 이름만으로 플레이 기록을 판단하면 안 되는 장면이었습니다.</p>
-<p>이 대조에는 서버가 한 판의 응답에 <strong>실제 사용한 합성 그림의 식별자</strong>를 담도록 한 선행 변경도 연결됩니다. 식별자는 어떤 그림인지를 구별하는 값입니다. 스테이지 번호가 같다는 데서 멈추지 않고, 서버가 고른 그림·휴대폰 화면·관리자 이력을 맞춰 볼 단서가 됩니다. 이번 Git 대조에서도 그 변경이 당시 점검의 배포 참조에 포함됨을 확인했습니다. 개별 변경의 작성자를 제 단독 기여로 확정하는 근거는 아닙니다. <span class="record-ref">서버 변경과 점검 버전의 대응</span></p>
-<h2 id="section-03">한 판의 결과를 휴대폰과 관리자 화면에서 맞춰 보기</h2>
-<p>휴대폰 조작에는 USB 디버깅, 즉 PC에서 기기에 명령을 보내는 개발용 연결을 사용했습니다. 게임 탭 하나에 실제 터치 이벤트를 보냈고, 정답은 서버가 내려준 위치를 화면 좌표로 바꿔 두 번 눌렀습니다. 따라서 이 점검은 그림과 정답·정산의 연결을 확인한 것이며, 사람이 직접 다른 곳을 찾는 자연스러운 플레이의 난이도나 사용 편의성을 평가한 결과는 아닙니다.</p>
-<p>두 위치를 맞힌 뒤에는 <strong>CLEAR·별 3개</strong>, 포인트 <strong>520→550</strong>, 일일 도전권 <strong>6→5</strong>, 보내지 못한 정산 <strong>0건</strong>이 기록됐습니다. 이어 관리자 사용자 상세에서도 포인트 550·도전권 5를 확인했습니다. 최근 플레이 이력의 원본 1·쉬움·실제 조합과 <strong>12:22:24 KST</strong> 시각까지 같은 판으로 맞았습니다. 휴대폰의 성공 화면에서 끝내지 않고, 서버가 남긴 계정 값과 플레이 이력을 함께 대조한 결과입니다. 이 숫자는 위 dev·기기·시간창의 한 판에 대한 당시 기록이며 여러 판의 성공률이나 장기 정산 무손실 수치는 아닙니다. <span class="record-ref">한 판의 결과</span> · <span class="record-ref">관측 시각</span></p>
-<p>원문은 대표 조합과 실제 조합이 다른 이유를 “판마다 새로 조합을 뽑기 때문”으로 추정했고, 이번 판은 별 3개인데 목록에는 기존 별 5개가 남은 이유도 “최고 기록을 유지하기 때문”이라는 <strong>가설</strong>로 남겼습니다. 이 점검에서 확정할 수 있는 것은 실제 플레이 조합과 관리자 기록이 맞았다는 범위입니다. 두 설명을 코드로 입증한 기능처럼 바꾸지는 않습니다. <span class="record-ref">관측과 가설의 구분</span></p>
-<h2 id="section-04">정상 한 판에서 확인한 연결과 남은 범위</h2>
-<p>이 사례는 <strong>당시 dev에서 새 발행 파일의 모바일 반영부터 쉬움 정상 한 판의 보상·횟수·관리자 기록까지 연결해 확인한 기록</strong>입니다. 보통·어려움·아이템·실패 판·시간 초과·컬렉션·룰렛·배송 신청·아이폰·운영 환경은 확인 범위 밖입니다. 점검 도중 도구를 휴대폰 브라우저 전체에 연결했을 때 게임 탭이 종료돼 단일 탭 연결로 바꾼 경과도 남아 있으며, 이번에는 그 원인을 재현하지 않았습니다. <span class="record-ref">원문과 미검증 범위</span></p>
-<p>이날 <strong>정오의 정상 판 → 16:50 그림 실패·선차감 → 18시대 예약·시작 분리 변경</strong>은 시간순으로 구분해야 합니다. 정상 판의 6→5는 저녁 변경 이전의 값이므로, 변경 후 그림 실패 때 차감하지 않았다는 증거가 될 수 없습니다. 그 확인은 <a href="/career-explained/hidden-catch/reserve-before-charge/#section-06">GAME-002의 변경 후 수동 검증 미수행</a>으로 남습니다. 별도 전체 시험 기록도 시점·환경·실패·중복이 달라 한 번의 전체 통과로 합산하지 않습니다. <span class="record-ref">전체 시험 기록의 해석</span></p>
-<p>세부 근거는 <span class="record-ref">사건 원본</span>과 <span class="record-ref">업무 결과 기록</span>에 모았습니다. 배포 참조로 기록된 캐시 변경 커밋의 시각은 11:53:15, 점검은 12:14~12:23, 점검 문서의 기록 시각은 13:21:42 KST입니다. 커밋 시각을 배포 시각으로 바꾸지 않습니다. 선행 서버 변경의 세션 응답에는 실제 그림 식별자가 추가돼 있고 점검 배포 참조에 포함됩니다. 19:12의 분석 스크립트 변경는 점검 이후라 이 판의 검증 대상에 합치지 않습니다.</p>
-<p>이번에는 당시 원문과 고정 코드·Git 관계를 대조했습니다. 게임·실기기·제품 전체 시험·회사 서비스 배포를 새로 실행하거나, 현재 운영·실제 독자 이해도·면접 효과를 확인한 결과는 아닙니다. 다음 해설은 <a href="/career-explained/calendar-qa/coverage-gate/">검사 영역이 비어 있을 때의 거짓 성공 방지</a>입니다.</p>
+<h2 id="section-01">방금 올린 그림이 정말 게임에 나올까?</h2>
+<p>관리자가 새 그림을 올립니다. 이용자가 휴대폰으로 그 그림을 풀고 포인트를 받습니다. 관리자가 기록을 열면 같은 결과가 보여야 합니다.</p>
+<p>각 화면이 잘 열린다고 이 이야기가 이어진다는 보장은 없습니다. 기차역마다 불이 켜져 있다고 기차가 끝까지 가는 것은 아니듯 말입니다. 그래서 <strong>한 판을 처음부터 끝까지 실제로 따라가 봤습니다.</strong></p>
+<h2 id="section-02">한 판을 따라간 날</h2>
+<p>2026년 10월 2일 <strong>정오</strong>, 12시 14분부터 23분까지였습니다. 개발용 서버에서 갤럭시 A34와 삼성 인터넷으로 '쉬움' 한 판을 했습니다.</p>
+<p>저는 서버·관리자 웹을 중심으로 담당했고, 이 점검에 함께했습니다. 원문에는 NFC 카드를 찍고 제 구글 계정으로 로그인한 일이 <strong>Kay 직접 수행</strong>으로, 점검 기록 작성은 <strong>Claude, Kay 입회</strong>로 남아 있습니다.</p>
+<p><strong>1. 그림을 올렸습니다.</strong> 관리자 화면에는 교체 3개·추가 0개·유지 296개가 표시됐고, 전체는 299개 그대로였습니다.</p>
+<p><strong>2. 같은 그림이 왔는지 봤습니다.</strong> 휴대폰 목록이 받은 그림 파일을 올린 파일과 대조했습니다.</p>
+<p><strong>3. 이번 판의 그림을 확인했습니다.</strong> 여기서 예상과 다른 점이 있었습니다. 대표 그림과 실제 판에 나온 그림의 <strong>바뀐 부분 조합이 달랐습니다.</strong> 서버는 이번 판이 소품 A + 소품 B라고 답했고, 휴대폰 화면에서도 왼쪽 가로등과 오른쪽 화분이 바뀌어 있었습니다. 대표 그림의 이름만 봤다면 기록이 틀렸다고 착각했을 장면입니다.</p>
+<p><strong>4. 한 판을 풀었습니다.</strong> PC에서 휴대폰으로 터치를 보내, 서버가 알려 준 정답 위치 두 곳을 눌렀습니다.</p>
+<p><strong>5. 관리자 기록과 맞춰 봤습니다.</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>확인한 것</th>
+  <th>휴대폰</th>
+  <th>관리자 화면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>결과</td>
+  <td>CLEAR, 별 3개</td>
+  <td>같은 판의 플레이 이력</td>
+</tr>
+<tr>
+  <td>포인트</td>
+  <td>520→550</td>
+  <td>550</td>
+</tr>
+<tr>
+  <td>도전권</td>
+  <td>6→5</td>
+  <td>5</td>
+</tr>
+<tr>
+  <td>플레이한 그림</td>
+  <td>원본 1·쉬움·실제 조합</td>
+  <td>같은 조합, 12시 22분 24초</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-03">한 판을 맞춰 본 결과</h2>
+<p><strong>당시 개발용 서버에서 새로 올린 그림이 휴대폰에 나오고, 정상 한 판의 보상과 횟수가 관리자 기록까지 이어지는 것</strong>을 확인한 기록입니다. 보내지 못한 정산은 0건이었습니다.</p>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>확인한 것은 쉬움 정상 한 판입니다. 보통·어려움, 실패한 판, 시간 초과, 룰렛·배송 신청, 아이폰, 운영 서버는 확인하지 않았습니다.</li>
+<li>정답 위치를 알고 눌렀습니다. 사람이 직접 찾을 때의 난이도나 편리함을 시험한 것은 아닙니다.</li>
+<li>대표 그림과 실제 조합이 다른 이유를 원문은 &quot;판마다 새로 뽑기 때문&quot;으로, 목록에 예전 별 5개가 남은 이유를 &quot;최고 기록을 유지하기 때문&quot;으로 적었습니다. 둘 다 확인하지 않은 <strong>가설</strong>입니다.</li>
+<li>이날 정오의 정상 판 → 오후 4시 50분의 그림 실패 → 저녁의 예약·시작 분리 순서로 일이 이어졌습니다. 정오의 6→5는 변경 전 값이라 <a href="/career-explained/hidden-catch/reserve-before-charge/#section-06">앞 글의 남은 확인</a>을 대신하지 못합니다.</li>
+</ul>
+<p>발행 버튼을 누른 사람, 터치를 보낸 사람, 값을 대조한 사람은 개별로 확정돼 있지 않습니다. 그래서 이 결과는 함께 한 검증의 기록으로 설명합니다.</p>
+<h2 id="section-04">한 판 검증에서 배운 것</h2>
+<ol>
+<li><strong>화면마다 따로 되는 것과 끝까지 이어지는 것은 다르다.</strong> 실제 순서대로 한 번 따라가 봐야 보이는 것이 있습니다.</li>
+<li><strong>맞춰 볼 단서를 시스템에 남겨 두자.</strong> 서버가 '실제로 쓴 그림'을 함께 알려 줬기 때문에 세 화면을 같은 판으로 맞출 수 있었습니다.</li>
+<li><strong>한 판의 성공은 한 판의 성공이다.</strong> 언제, 어떤 기기로, 무엇을 확인했는지 함께 적어야 나중에 부풀려지지 않습니다.</li>
+</ol>
+<h2 id="section-05">한 판 검증을 개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>처음부터 끝까지 따라가 보기</td>
+  <td>E2E(End-to-End) 검증</td>
+</tr>
+<tr>
+  <td>개발용 서버</td>
+  <td>dev 환경</td>
+</tr>
+<tr>
+  <td>PC에서 휴대폰으로 터치 보내기</td>
+  <td>USB 디버깅을 통한 터치 이벤트</td>
+</tr>
+<tr>
+  <td>실제로 쓴 그림의 번호표</td>
+  <td>합성 그림 식별자</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-06">한 판 검증의 근거</h2>
+<ul>
+<li>한 판의 결과와 수행자: <span class="record-ref">GAME-003 결과 기록</span> · <span class="record-ref">당시 환경과 원문</span></li>
+<li>관측과 가설: <span class="record-ref">가설과 검증 범위</span></li>
+<li>시각: 배포 참조로 기록된 캐시 변경 커밋는 11:53:15, 점검은 12:14~12:23, 점검 문서의 기록 시각은 13:21:42 KST입니다. 커밋 시각을 배포 시각으로 바꾸지 않습니다. <span class="record-ref">관측 시각과 Git 시각</span></li>
+<li>코드: 선행 서버 변경의 세션 응답에는 실제 그림 식별자가 추가돼 있고 점검한 버전에 포함됩니다. <span class="record-ref">서버 변경과 점검 버전의 대응</span></li>
+<li>전체 시험: 시점과 환경이 달라 한 번의 전체 통과로 합치지 않습니다. <span class="record-ref">전체 시험 기록의 해석</span></li>
+<li>이 글은 게임과 기기 점검을 다시 실행하지 않고 당시 기록과 코드를 대조해 썼습니다. 다음 글은 <a href="/career-explained/calendar-qa/coverage-gate/">검사 영역이 비어 있을 때의 거짓 성공 방지</a>입니다.</li>
+</ul>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/hidden-catch/reserve-before-charge/"><span>← 이전 해설</span><strong>게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</strong></a><a href="/career-explained/calendar-qa/coverage-gate/"><span>다음 해설 →</span><strong>읽지 못한 문서를 정상으로 보고하지 않기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">방금 올린 그림으로 플레이하고 보상까지 맞는지 확인하기</a></li><li><a href="#section-02">발행한 파일에서 실제 판의 그림까지 따라가기</a></li><li><a href="#section-03">한 판의 결과를 휴대폰과 관리자 화면에서 맞춰 보기</a></li><li><a href="#section-04">정상 한 판에서 확인한 연결과 남은 범위</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">방금 올린 그림이 정말 게임에 나올까?</a></li><li><a href="#section-02">한 판을 따라간 날</a></li><li><a href="#section-03">한 판을 맞춰 본 결과</a></li><li><a href="#section-04">한 판 검증에서 배운 것</a></li><li><a href="#section-05">한 판 검증을 개발 용어로 다시 보기</a></li><li><a href="#section-06">한 판 검증의 근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 15:35 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:01 KST</span></footer>
 </body>
 </html>

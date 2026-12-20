@@ -29,7 +29,7 @@
   <p class="eyebrow">실물 대조 · 결과의 근거</p>
   <h1>검출한 오류를 실제 인쇄물·수정본과 대조하기</h1>
   <p class="lede">날짜 오식과 기념일 배치 오류 세 사례를 위치·인쇄값·예상값·수정본으로 연결하고, 검출과 수정 인과관계를 구분합니다.</p>
-  <p class="reading-meta"><span>QA-004</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 15:35 KST</span></p>
+  <p class="reading-meta"><span>QA-004</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 16:01 KST</span></p>
 </header></div>
   <div class="layout">
     <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a><a class="menu-event" href="/career-explained/calendar-qa/coverage-gate/">읽지 못한 문서를 정상으로 보고하지 않기</a><a class="menu-event" href="/career-explained/calendar-qa/designer-report/">오류를 디자이너가 찾을 수 있는 위치로 전달하기</a><a class="menu-event" href="/career-explained/calendar-qa/printed-error-comparison/" aria-current="page">검출한 오류를 실제 인쇄물·수정본과 대조하기</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
@@ -38,66 +38,101 @@
     <div class="page-content">
       <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a><a class="menu-event" href="/career-explained/calendar-qa/coverage-gate/">읽지 못한 문서를 정상으로 보고하지 않기</a><a class="menu-event" href="/career-explained/calendar-qa/designer-report/">오류를 디자이너가 찾을 수 있는 위치로 전달하기</a><a class="menu-event" href="/career-explained/calendar-qa/printed-error-comparison/" aria-current="page">검출한 오류를 실제 인쇄물·수정본과 대조하기</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
       <div class="reading-grid"><div class="reading">
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">11월 29일 자리에 인쇄된 20</a></li><li><a href="#section-02">위치·인쇄값·예상값·수정본을 연결한 세 사례</a></li><li><a href="#section-03">본인 기여와 수정 인과관계의 경계</a></li><li><a href="#section-04">대조한 자료와 다음 글</a></li></ol></details>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">11월 29일 자리에 적힌 숫자 20</a></li><li><a href="#section-02">숫자는 맞는데 자리가 틀린 오류도 있었다</a></li><li><a href="#section-03">보고서·인쇄본·수정본을 나란히 놓다</a></li><li><a href="#section-04">대조로 확인한 결과</a></li><li><a href="#section-05">수정본 대조에서 배운 것</a></li><li><a href="#section-06">수정본 대조를 개발 용어로 다시 보기</a></li><li><a href="#section-07">수정본 대조의 근거</a></li></ol></details>
   <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>이번에는 08-24·09-22 업무요약과 범위 게이트 계획, 당시 판정·연결 코드, 보관 리포트를 읽었습니다. QA-004의 수정 전후 PDF 네 개는 해당 쪽의 글자와 행 위치를 다시 읽고 파일 해시도 대조했습니다. 이 직접 관측과 당시 검사·시험·콘솔 반영 기록을 구분합니다. 검사기 재실행·원본 PDF 수정·메일 발송·현재 팀원 사용 확인은 수행하지 않았습니다. 비공개 근거는 제목으로 표시하며 내부 식별자·제품명은 설명에 필요한 일반 표현으로 바꿨습니다.</p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인·AI·협업자의 기여, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
   <h2 id="context">인쇄 전에 날짜와 일정을 확인하는 도구</h2>
 <p>디자이너는 달력과 다이어리에 날짜·요일·기념일·학사일정을 배치합니다. 한 자리 숫자가 틀리거나 기념일이 옆 날짜 칸에 놓이면, 화면상으로는 자연스러워 보여도 실제 날짜와 맞지 않는 제품이 됩니다. 캘린더 QA는 인쇄할 <strong>PDF의 오류 위치·인쇄값·예상값을 찾아 보고</strong>하는 도구입니다. 인디자인 원고나 PDF를 자동으로 고치는 도구로 설명하지 않습니다.</p>
 <p>처리는 PDF에서 글자와 위치 읽기 → 어느 날짜·어느 지면의 내용인지 묶기 → 정답 달력·고객사 요청·제품별 인쇄 규격과 비교 → 디자이너가 읽는 보고의 순서입니다. TypeScript는 이 읽기·비교·보고 처리를 작성한 언어입니다. <strong>추출</strong>은 PDF 안의 글자와 위치를 검사에 쓸 데이터로 바꾸는 일이고, <strong>판형</strong>은 날짜·요일·그림이 배치된 지면 구성입니다. PDF를 열 수 있어도 새로운 판형의 날짜 칸까지 알아볼 수 있다는 뜻은 아닙니다.</p>
 <p>비교 기준도 하나로 뭉치지 않습니다. 날짜와 요일은 정답 달력을, 고객사 기념일은 요청 목록을, 제품 고유의 색은 확정 인쇄 규격을 따릅니다. 예를 들어 대학 다이어리는 <strong>파랑=휴일, 진회색=본달 평일·토요일, 연한 회색=이웃달</strong>이 정상입니다. 일반 달력의 관습보다 이 제품 계약을 우선합니다. 실제 인쇄와 확정 규격이 맞는데 보고가 충돌하면 검사기의 판정을 조사합니다. <span class="record-ref">확정 제품 계약</span></p>
-<h2 id="section-01">11월 29일 자리에 인쇄된 20</h2>
-<p>다이어리의 하루 기록란에서 날짜 숫자가 틀리면 사용하는 사람이 다른 날로 받아들일 수 있습니다. 보관된 데일리 다이어리의 인쇄용 PDF 181쪽에는 월요일을 뜻하는 <code>Monday</code>, 11월을 뜻하는 <code>November</code>와 함께 날짜 숫자 <code>20</code>이 적혀 있었습니다. 오른쪽 날짜는 <code>30</code>·<code>Tuesday</code>였습니다. 2027년 11월 29일은 월요일이므로, 왼쪽에 들어갈 숫자는 <code>29</code>입니다.</p>
-<p>저는 <strong>이 검수 도구의 기획·설계를 처음부터 담당했습니다.</strong> 날짜 숫자나 기념일이 잘못 놓인 자리를 찾아 디자이너에게 알리는 도구입니다. 초기 역할은 사용자 확인이며, 개별 검사 코드·시험·리포트 검수의 본인/AI 세부 분담은 추가 확인입니다. 여기서는 보관된 검출 기록과 인쇄용 PDF를 대조해 실제로 어떤 오류가 있었고 수정본에서 무엇이 바뀌었는지 설명합니다.</p>
-<p>당시 리포트는 181쪽의 예상 숫자를 <code>29</code>, 실제 숫자를 <code>20</code>으로 보고했습니다. PDF의 해당 쪽에서도 그 값을 읽을 수 있었습니다. 수정본에서는 같은 자리의 숫자가 <code>29</code>로 바뀌었고, <code>Monday</code>·<code>November</code>·오른쪽 <code>30</code>은 유지됐습니다. <strong>리포트가 가리킨 날짜 오식과 같은 자리의 정정이 대응하는 사례</strong>입니다. <span class="record-ref">사건 원본</span> · <span class="record-ref">전후 대조 근거</span></p>
-<h2 id="section-02">위치·인쇄값·예상값·수정본을 연결한 세 사례</h2>
-<p>기념일은 숫자 하나를 바로잡는 것과 확인 방법이 조금 다릅니다. 이름이 정확해도 다른 날짜 칸에 들어가면 달력이 잘못된 정보를 전합니다. 캐릭터 탁상달력 11쪽에는 ‘세계 책의 날’이라는 글자가 있었지만 4월 22일 오른쪽에 놓여 있었습니다. 고객사 요청 목록의 날짜는 4월 23일이었습니다. 13쪽의 ‘5.18 민주화운동 기념일’도 요청한 5월 18일보다 하루 앞선 5월 17일 오른쪽에 있었습니다.</p>
-<p>따라서 문구를 검색하는 데서 멈추지 않고 <strong>문구와 날짜 숫자가 같은 행의 어느 자리에 놓였는지</strong> 함께 읽었습니다. 이번 대조에 사용한 PyMuPDF는 PDF에서 글자와 위치를 읽는 도구입니다. 두 기념일의 수정 전후를 비교하니 날짜 숫자의 자리는 그대로였고, 문구가 각각 옆 날짜인 23일·18일 오른쪽으로 옮겨져 있었습니다. 날짜 숫자를 바꾼 것이 아니라 기념일의 배치를 바로잡은 변화였습니다.</p>
-<p>리포트에서는 지적한 쪽과 요청 날짜·실제 날짜를 읽고, PDF에서는 그 숫자와 문구의 위치를 확인했습니다. 세 사례를 같은 방식으로 정리하면 다음과 같습니다.</p>
+<h2 id="section-01">11월 29일 자리에 적힌 숫자 20</h2>
+<p>하루에 한 쪽씩 쓰는 다이어리의 181쪽입니다. 왼쪽에는 <code>Monday</code>, <code>November</code>, 그리고 숫자 <code>20</code>이 있습니다. 오른쪽은 <code>Tuesday</code>, <code>30</code>입니다.</p>
+<p>이상한 점을 찾으셨나요? 화요일이 30일이면 그 전날 월요일은 <strong>29일</strong>이어야 합니다. 글자 모양도 자리도 자연스러워서 무심코 넘기기 쉬운 오류입니다.</p>
+<p>저는 <strong>이 검수 도구의 기획·설계를 처음부터 담당했습니다.</strong> 이 글은 도구가 남긴 보고서와 실제 인쇄용 PDF, 나중에 나온 수정본을 나란히 놓고 확인한 이야기입니다.</p>
+<h2 id="section-02">숫자는 맞는데 자리가 틀린 오류도 있었다</h2>
+<p>캐릭터 탁상달력에는 다른 종류의 오류가 있었습니다. '세계 책의 날'이라는 글자는 정확했습니다. 그런데 4월 23일이 아니라 <strong>22일 옆</strong>에 놓여 있었습니다. 5.18 민주화운동 기념일도 하루 앞인 <strong>17일 옆</strong>에 있었습니다.</p>
+<p>이런 오류는 글자만 검색해서는 찾을 수 없습니다. &quot;세계 책의 날이 있나?&quot;라고 물으면 &quot;있다&quot;고 나오기 때문입니다. <strong>그 글자가 어느 날짜 옆에 있는지</strong>까지 봐야 합니다.</p>
+<h2 id="section-03">보고서·인쇄본·수정본을 나란히 놓다</h2>
 <div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
 <thead>
 <tr>
-  <th>제품·위치</th>
-  <th>수정 전 인쇄와 보관 리포트</th>
-  <th>비교 기준</th>
-  <th>수정본의 같은 위치</th>
+  <th>어디</th>
+  <th>보고서가 말한 것</th>
+  <th>수정본에서 본 것</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>데일리 다이어리 181쪽, 11월 29일 자리</td>
-  <td>숫자 <code>20</code>. 리포트도 예상 29·실제 20을 보고</td>
-  <td>왼쪽 Monday·November와 오른쪽 30일로 이어지는 날짜 흐름</td>
-  <td><code>29</code>로 바뀌고 Monday·November·오른쪽 <code>30</code> 유지</td>
+  <td>데일리 다이어리 181쪽</td>
+  <td>예상 29, 실제 20</td>
+  <td>같은 자리가 <code>29</code>로 바뀜. <code>Monday</code>·<code>November</code>·<code>30</code>은 그대로</td>
 </tr>
 <tr>
   <td>캐릭터 탁상달력 11쪽, 세계 책의 날</td>
-  <td>4월 22일 숫자 오른쪽에 문구 배치. 리포트는 요청 4/23·실제 4/22를 보고</td>
-  <td>고객사 요청 목록의 4월 23일</td>
-  <td>문구가 4월 23일 숫자 오른쪽으로 이동</td>
+  <td>요청 4/23, 실제 4/22</td>
+  <td>글자가 23일 옆으로 옮겨짐</td>
 </tr>
 <tr>
-  <td>같은 제품 13쪽, 5.18 민주화운동 기념일</td>
-  <td>5월 17일 숫자 오른쪽에 문구 배치. 리포트는 요청 5/18·실제 5/17을 보고</td>
-  <td>고객사 요청 목록의 5월 18일</td>
-  <td>문구가 5월 18일 숫자 오른쪽으로 이동</td>
+  <td>같은 달력 13쪽, 5.18 민주화운동 기념일</td>
+  <td>요청 5/18, 실제 5/17</td>
+  <td>글자가 18일 옆으로 옮겨짐</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-03">본인 기여와 수정 인과관계의 경계</h2>
-<p>초기 기획·설계를 담당한 도구에 실제 날짜·기념일 오류의 검출 기록이 남았고, 보관 수정본에서 같은 세 자리의 정정을 확인했습니다. 이 사례로 설명할 수 있는 결과는 <strong>오류 위치·인쇄값·예상값을 담은 보고가 있었고, 그 내용이 실제 PDF의 오류와 수정 전후 변화에 대응한다는 것</strong>입니다.</p>
-<p>원고 수정 담당자·수정 시각·이 도구의 보고를 보고 수정했는지는 미확정입니다. 그래서 이 정정을 본인이 원고를 직접 고친 성과나 도구 사용의 직접 효과로 계산하지 않습니다. 세 사례만으로 전체 검수 정확도·인쇄 사고 예방률·비용 절감·모든 제품의 정상을 판단할 수도 없습니다. 도구는 오류를 탐지·보고하고, 원고 수정과 출고 판단은 각각의 담당 업무로 남습니다.</p>
-<p>앞 글 QA-003의 보고 개선은 09-22 기록이고, 여기의 검출 리포트는 더 이른 08-31 기록입니다. 글을 읽는 순서와 개발 순서는 다릅니다. <strong>QA-003에서 보고를 개선한 뒤 이 세 오류를 처음 찾았다는 이야기로 연결하지 않습니다.</strong></p>
-<h2 id="section-04">대조한 자료와 다음 글</h2>
-<p>2026-10-07·10-20의 대조에 이어 10-21에도 두 제품의 수정 전후 PDF 네 개에서 해당 쪽의 글자와 행 위치를 다시 읽었습니다. 파일 내용의 식별값인 SHA-256도 읽기 전후와 기존 기록에서 모두 일치했습니다. 이번에 확인한 것은 보관 파일의 내용이며 검사기를 재실행하거나 원고를 수정한 결과는 아닙니다. <span class="record-ref">파일 식별값·관측 범위</span> · <span class="record-ref">이번 대조 기록</span></p>
-<p>파일을 연결할 때 남는 한계도 있습니다. 수정본 이름의 날짜 표식은 실제 수정 시각의 증거로 쓰지 않습니다. 데일리 리포트의 입력 파일명은 대조 PDF와 이름이 다릅니다. 따라서 당시 검사기에 넣은 파일이 이번 PDF와 완전히 같은 내용의 파일, 즉 동일 바이트 입력이었다고 단정하지 않습니다. 캐릭터 달력도 파일명과 내용의 대응을 확인한 것이며 당시 실행 입력의 해시를 확보한 것은 아닙니다.</p>
-<p>다음 해설은 <a href="/career-explained/disaster-safety/flutter-state/">안전디딤돌의 Flutter 전환·상태 동기화</a>입니다. 실제 독자 이해도·자기 설명·면접 효과는 확인하지 않았습니다.</p>
+<p>기념일 두 건은 날짜 숫자의 자리는 그대로이고 기념일 글자만 옮겨졌습니다. 숫자를 고친 것이 아니라 배치를 바로잡은 변화입니다.</p>
+<h2 id="section-04">대조로 확인한 결과</h2>
+<p><strong>도구의 보고서가 가리킨 세 자리에 실제로 오류가 있었고, 수정본에서는 같은 자리가 바로잡혀 있었습니다.</strong></p>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>원고의 수정 담당자와 수정 시각, 이 보고서를 보고 고쳤는지는 미확정입니다. 그래서 &quot;도구 덕분에 고쳐졌다&quot;거나 &quot;제가 고쳤다&quot;고 쓰지 않습니다.</li>
+<li>수정본 파일 이름에 있는 날짜 표식은 실제 수정 시각의 증거가 아닙니다. 데일리 보고서에 적힌 파일 이름은 대조한 PDF와 다릅니다. 당시 검사기에 넣은 파일이 이 PDF와 똑같은 파일, 즉 동일 바이트 입력이었다고 단정하지 않습니다.</li>
+<li>세 건으로 전체 정확도나 막아 낸 사고 수, 아낀 비용을 말할 수는 없습니다.</li>
+<li>이 보고서는 8월 31일, 앞 글의 보고 방식 개선은 9월 22일입니다. 보고 방식을 고친 덕분에 이 오류를 찾은 것이 아닙니다.</li>
+</ul>
+<p>기획·설계 담당은 본인 확인 내용입니다. 개별 검사 코드·시험·보고서 검수를 AI와 어떻게 나눴는지는 추가 확인입니다.</p>
+<h2 id="section-05">수정본 대조에서 배운 것</h2>
+<ol>
+<li><strong>자연스러워 보이는 오류가 가장 무섭다.</strong> 눈에 띄는 오류는 사람이 찾지만, 그럴듯한 오류는 기준과 비교해야 보입니다.</li>
+<li><strong>무엇이 적혔는지와 어디에 적혔는지는 따로 확인한다.</strong> 맞는 말도 틀린 자리에 있으면 틀린 정보입니다.</li>
+<li><strong>먼저 일어났다고 원인은 아니다.</strong> 보고서 뒤에 수정이 있었어도, 그 사이를 이어 주는 증거가 없으면 원인이라고 말하지 않습니다.</li>
+</ol>
+<h2 id="section-06">수정본 대조를 개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PDF에서 글자와 자리 읽기</td>
+  <td>텍스트·좌표 추출(PyMuPDF)</td>
+</tr>
+<tr>
+  <td>파일이 똑같은지 확인하는 지문</td>
+  <td>SHA-256 해시</td>
+</tr>
+<tr>
+  <td>먼저 일어난 것과 원인의 구분</td>
+  <td>선후관계와 인과관계</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-07">수정본 대조의 근거</h2>
+<ul>
+<li>세 사례의 전후: <span class="record-ref">실제 인쇄 오류와 수정본의 대응</span></li>
+<li>파일 확인: 2026-10-07·10-20에 이어 10-21에도 네 PDF의 해당 쪽을 다시 읽었고, 읽기 전후 SHA-256이 기존 기록과 일치했습니다. <span class="record-ref">파일 식별값·관측 범위</span> · <span class="record-ref">이번 대조 기록</span></li>
+<li>사건 기록: <span class="record-ref">QA-004 원본</span></li>
+<li>이 글은 검사기를 다시 실행하거나 원고를 고치지 않고 보관 파일과 기록을 대조해 썼습니다. 다음 글은 <a href="/career-explained/disaster-safety/flutter-state/">안전디딤돌의 Flutter 전환·상태 동기화</a>입니다.</li>
+</ul>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/calendar-qa/designer-report/"><span>← 이전 해설</span><strong>오류를 디자이너가 찾을 수 있는 위치로 전달하기</strong></a><a href="/career-explained/wallet/response-order/"><span>다음 해설 →</span><strong>지갑 승인 뒤 멈추는 연결과 남는 QR 창 다루기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">11월 29일 자리에 인쇄된 20</a></li><li><a href="#section-02">위치·인쇄값·예상값·수정본을 연결한 세 사례</a></li><li><a href="#section-03">본인 기여와 수정 인과관계의 경계</a></li><li><a href="#section-04">대조한 자료와 다음 글</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">11월 29일 자리에 적힌 숫자 20</a></li><li><a href="#section-02">숫자는 맞는데 자리가 틀린 오류도 있었다</a></li><li><a href="#section-03">보고서·인쇄본·수정본을 나란히 놓다</a></li><li><a href="#section-04">대조로 확인한 결과</a></li><li><a href="#section-05">수정본 대조에서 배운 것</a></li><li><a href="#section-06">수정본 대조를 개발 용어로 다시 보기</a></li><li><a href="#section-07">수정본 대조의 근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 15:35 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:01 KST</span></footer>
 </body>
 </html>

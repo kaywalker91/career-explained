@@ -29,7 +29,7 @@
   <p class="eyebrow">인증 · 정산 · 상품 운영</p>
   <h1>이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</h1>
   <p class="lede">로그인·게임 정산·카드 발급에는 서로 다른 기준이 필요했습니다. 서버의 확인과 상품 기본값, 이미 발급한 카드의 보존을 설명합니다.</p>
-  <p class="reading-meta"><span>GAME-004</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 15:35 KST</span></p>
+  <p class="reading-meta"><span>GAME-004</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 16:01 KST</span></p>
 </header></div>
   <div class="layout">
     <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-event" href="/career-explained/hidden-catch/server-decisions/" aria-current="page">이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</a><a class="menu-event" href="/career-explained/hidden-catch/reserve-before-charge/">게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</a><a class="menu-event" href="/career-explained/hidden-catch/mobile-round-check/">그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
@@ -38,41 +38,101 @@
     <div class="page-content">
       <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-event" href="/career-explained/hidden-catch/server-decisions/" aria-current="page">이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</a><a class="menu-event" href="/career-explained/hidden-catch/reserve-before-charge/">게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</a><a class="menu-event" href="/career-explained/hidden-catch/mobile-round-check/">그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
       <div class="reading-grid"><div class="reading">
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">기기를 바꿔도 이어지는 게임, 발급할 때 정한 횟수를 지키는 카드</a></li><li><a href="#section-02">이용자를 확인한 뒤, 그 사람의 판을 서버에서 계산하기</a></li><li><a href="#section-03">상품을 골라 발급하되, 이미 준 카드의 횟수는 보존하기</a></li><li><a href="#section-04">방금 로그인했는데 만료됐다고 판단하던 조건 고치기</a></li><li><a href="#section-05">바뀐 기준과 확인이 남은 부분</a></li><li><a href="#section-06">당시 근거와 이번 글의 확인 범위</a></li></ol></details>
-  <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>사실·기여·결과의 원본은 <span class="record-ref">프로젝트 기록</span>, <span class="record-ref">서버·상품 운영 근거</span>, <span class="record-ref">실제 업무 결과와 기여 근거</span>입니다. 이번에는 이 기록과 해당 업무일지·계획·인계·모바일 검증 원문, 아래에 명시한 당시 코드 일부를 읽어 대조했습니다. 당시 시험·dev 배포·기기 확인은 그 시점의 기록이며 이번 제품 재실행·현재 운영 조회 결과와 구분합니다. 본인 확인과 당시 기록을 바탕으로 작성했으며, 내부 식별자는 일반 표현으로 바꿨습니다. <a href="/career-explained/">해설 색인</a></p>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">채점을 선수에게 맡기고 있었다</a></li><li><a href="#section-02">고친 방법 1: 심판은 서버가 맡는다</a></li><li><a href="#section-03">고친 방법 2: 이미 준 카드의 약속은 바꾸지 않는다</a></li><li><a href="#section-04">원인이 뜻밖이었던 로그아웃: 시계가 달랐다</a></li><li><a href="#section-05">서버 판정과 카드 보존의 결과</a></li><li><a href="#section-06">서버 판정에서 배운 것</a></li><li><a href="#section-07">서버 판정을 개발 용어로 다시 보기</a></li><li><a href="#section-08">서버 판정의 근거</a></li></ol></details>
+  <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>사실·기여·결과의 원본은 <span class="record-ref">프로젝트 기록</span>, <span class="record-ref">서버·상품 운영 근거</span>, <span class="record-ref">실제 업무 결과와 기여 근거</span>입니다. 이 기록과 해당 업무일지·계획·인계·모바일 검증 원문, 당시 코드 일부를 대조했습니다. 당시 시험·dev 배포·기기 확인은 그 시점의 기록이며 이번 제품 재실행·현재 운영 조회 결과와 구분합니다. 본인 확인과 당시 기록을 바탕으로 작성했으며, 내부 식별자는 일반 표현으로 바꿨습니다. <a href="/career-explained/">해설 색인</a></p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인·AI·협업자의 기여, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
   <h2 id="context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</h2>
 <p>이 서비스는 원본과 바뀐 그림을 보고 다른 부분을 찾는 웹 게임입니다. 이용자는 NFC 카드를 휴대폰에 가까이 대 게임으로 들어가고, 로그인한 뒤 판을 선택해 플레이합니다. <strong>NFC</strong>는 가까이 댄 카드의 정보를 읽는 통신 방식입니다. 이 프로젝트에서는 카드 발급·접속과 플레이할 수 있는 횟수를 연결하는 데 쓰였습니다. <strong>도전권</strong>은 한 판을 시작할 수 있는 기회이고, <strong>포인트</strong>는 플레이 결과에 따라 받는 보상입니다. <span class="record-ref">서비스·역할 근거</span></p>
 <p>휴대폰 브라우저는 그림을 보여 주고 터치를 받는 <strong>클라이언트</strong>입니다. 서버는 로그인한 사람이 누구인지, 그 사람이 해당 판을 할 수 있는지, 횟수와 포인트를 어떻게 반영할지 판단합니다. 관리자는 웹 화면에서 그림을 발행하고 상품·카드를 관리하며 플레이 기록을 확인합니다. 따라서 관리자 발행 → 휴대폰의 그림 수신 → 판 시작·플레이 → 서버 정산 → 관리자 기록의 흐름을 함께 봐야 합니다. 서버·관리자 기능에는 JavaScript와 Node.js를 사용하고, 데이터 보관에는 Firestore와 파일 저장소를 사용하는 경로가 있습니다.</p>
-<h2 id="section-01">기기를 바꿔도 이어지는 게임, 발급할 때 정한 횟수를 지키는 카드</h2>
-<p>이 게임의 도전 횟수는 실물 NFC 카드와 연결돼 있었습니다. 이용자는 카드를 연결해 얻은 횟수로 게임을 하고, 결과에 따라 포인트를 받았습니다. 그런데 로그인하면서 남은 도전 횟수가 사라지는 문제가 기록돼 있었습니다. 별점과 다음 판을 열 수 있는지도 휴대폰 안에만 저장해, 기기를 바꾸거나 브라우저의 저장 정보를 지우면 진행 상황을 잃을 수 있었습니다. 점수·포인트는 브라우저가 계산한 값을 서버에 보내던 상태였습니다. 이용자의 계정·진행도·보상을 서버에서 일관되게 다룰 필요가 있었습니다. <span class="record-ref">당시 문제와 요구사항</span></p>
-<p>저는 <strong>서버·관리자 웹을 중심으로 담당했습니다</strong>. 이 범위는 사용자 확인으로 확정돼 있습니다. 아래에서는 그 담당 업무 중 로그인·보상 계산·카드 발급을 설명합니다. 협업자가 만든 회원·인증 기능과 화면 변경, AI의 통합·구현·시험·배포·휴대폰 조작 기록이 함께 있으므로, 개별 코드 작성과 검증을 모두 제가 단독으로 했다고 설명하지는 않습니다. 제 승인 시안이 코드에 참조된 점과 오류 제보·보완 지시는 해당 장면에서 구분합니다. <span class="record-ref">담당 범위와 협업 근거</span></p>
-<h2 id="section-02">이용자를 확인한 뒤, 그 사람의 판을 서버에서 계산하기</h2>
-<p>계정에 진행도와 보상을 남기려면 먼저 요청한 사람이 누구인지 확인해야 합니다. 이것이 <strong>인증</strong>입니다. 카카오 로그인에서는 서버가 카카오와 직접 통신해 로그인 과정에서 받은 인증 코드를 교환하고 이용자 정보를 조회하도록 했습니다. 그 결과를 Firebase라는 인증 서비스의 계정 자격으로 연결했습니다. 브라우저가 보낸 사용자 정보만으로 계정을 정하지 않고, 로그인 제공자의 확인을 거치는 흐름입니다. 당시 8월 11~12일 일지에는 네이버 로그인부터 회원 생성·게임 데이터 조회, 개발용 서버 분리·배포와 미로그인 관리자 접근 차단이, 8월 18일 일지에는 실제 기기의 카카오 로그인·재로그인 확인이 보고돼 있습니다. <span class="record-ref">로그인 변경과 당시 결과</span></p>
-<p>누구인지 확인한 다음에는 <strong>그 사람이 플레이한 판인지, 어떤 결과를 받을지</strong> 판단해야 합니다. 서버가 요청자의 판인지 확인하고, 서버 시계·그 판의 정답 위치·클릭 기록을 바탕으로 승패·별점·포인트를 계산하는 구조로 옮겼습니다. 결과를 계정의 보상과 기록에 반영하는 처리가 <strong>정산</strong>입니다. 브라우저가 계산한 최종 숫자를 받아들이던 방식에서, 서버가 계산에 필요한 기록을 받아 같은 규칙을 적용하는 방식으로 바꾼 것입니다.</p>
-<p>이때 별점·포인트를 주는 기존 규칙은 유지했습니다. 계산 장소를 옮기면서 이용자가 받는 보상까지 달라지지 않도록 한 변경입니다. 별점과 다음 스테이지의 해금 정보도 서버에서 조회하고, 다음 판을 열 조건을 서버가 확인하도록 바꾼 기록이 있습니다. 기기 안의 저장 정보에만 의존하던 진행도 관리를 계정 기준으로 옮긴 과정입니다. 이 구조를 확인한 것만으로 모든 부정 사용이나 저장 실패가 차단됐다고 판단하지는 않습니다. <span class="record-ref">서버 계산·진행도 변경</span></p>
-<h2 id="section-03">상품을 골라 발급하되, 이미 준 카드의 횟수는 보존하기</h2>
-<p>관리자에게는 카드마다 상품 코드와 도전 횟수를 입력하는 일이 있었습니다. 상품별 기본 횟수를 미리 등록하고 발급 화면에서 상품을 고르면 그 횟수가 표시되도록 바꿨습니다. 사용할 상품이 없으면 발급 버튼을 잠그도록 했습니다. 9월 23일 화면 코드에는 제가 승인한 시안을 참조했다는 기록이 있습니다. 당시 일지는 상품의 엑셀 대량 등록과 상품 선택 발급, 게임 화면의 상품명·카드 잔여 횟수 표시까지 보고합니다. 이는 입력 절차가 달라졌다는 근거이며, 오발급이 0건이 됐거나 일정 비율로 줄었다는 측정은 아닙니다. <span class="record-ref">상품 관리와 본인 승인 기록</span> · <span class="record-ref">당시 상품 운영 결과</span></p>
-<p>상품을 골랐다고 화면의 숫자를 그대로 발급에 쓰지는 않았습니다. 서버가 상품 목록에서 기본 횟수를 읽어 카드에 복사했습니다. 그 사이 상품 설정이 바뀌어 화면에서 본 횟수와 서버의 현재 횟수가 다르면 발급을 중단했습니다. 관리자가 확인한 조건과 다른 조건으로 카드가 나오는 일을 막기 위한 처리입니다. 다만 이 비교가 모든 동시 변경을 한꺼번에 차단한다는 보장은 아닙니다. <span class="record-ref">발급 시 서버 확인</span></p>
-<p>발급한 뒤에는 <strong>상품의 현재 기본값</strong>과 <strong>그 카드에 부여한 값</strong>을 나눠야 했습니다. 상품 설정은 다음에 발급할 카드의 기준입니다. 기존 카드를 다시 저장했다는 이유로 새 기본값을 복사하면, 이미 부여한 횟수까지 달라질 수 있습니다. 후속 수정에서는 같은 상품을 다시 보낸 경우 상품 변경 처리를 건너뛰어 카드의 횟수를 덮어쓰지 않도록 했습니다. 발급 당시 값을 카드에 따로 두고, 이후 상품 수정·비활성화와 구분해 보존하는 방식입니다. 그만큼 상품 목록과 카드 값을 나눠 관리하고 설정이 바뀐 상황도 안내해야 합니다. <span class="record-ref">기존 카드 보존 변경</span></p>
-<p>카드 접속에 쓰는 코드도 보강했습니다. 기존 코드는 발급 시각을 바탕으로 만들어 일부를 추측할 수 있었습니다. 이를 <strong>암호학적 난수</strong>, 즉 예측하기 어렵게 생성한 무작위 값으로 바꾸되, 카드에 기록할 주소 길이와 관리자 화면의 표시 폭은 유지하도록 코드 형식은 보존했습니다. 8월 18일에는 기존 태그를 폐기·재발급하고 실물 카드로 확인했다는 보고가 있습니다. 해당 코드 생성 방식과 카드의 확인 결과이며 전체 접근 경로의 보안을 입증한 것은 아닙니다. <span class="record-ref">난수 변경과 실물 확인</span></p>
-<h2 id="section-04">방금 로그인했는데 만료됐다고 판단하던 조건 고치기</h2>
-<p>10월에는 로그인 유지 조건에서도 문제가 확인됐습니다. 로그인 시각은 인증 서비스의 시계로 찍히는데, 서버는 자기 시계보다 미래인 시각을 받으면 거부했습니다. 서버 시계가 조금만 늦어도 방금 로그인한 사람이 거부되고, 브라우저는 이를 로그인 만료로 받아들여 로그아웃시킬 수 있었습니다.</p>
-<p>10월 14일 변경은 서버보다 <strong>5분 이내로 앞선 로그인 시각을 허용</strong>했습니다. 서로 다른 시스템의 시계 차이를 받아들이기 위한 여유입니다. 팀이 정한 <strong>로그인 후 72시간 유지 기한은 그대로</strong> 두었습니다. 코드의 시험 정의에는 2초·5분 차이는 받고 5분 1초 차이는 거부하는 경계가 있습니다. 이 해설에서는 당시 코드와 시험 정의를 읽었으며 시험을 새로 실행하지 않았습니다. <span class="record-ref">시각 조건과 시험 범위</span></p>
-<p>당시 Fold5·삼성 인터넷에서는 심의 게스트로 로그인해 계정 조회 응답 200, 판 시작, <strong>점검을 위한 강제 실패 종료 뒤에도 로그인 유지</strong>가 보고됐습니다. 이때 휴대폰과 서버 시계는 맞았습니다. 따라서 이 기기 확인은 서버 시계가 늦은 상황을 재현한 결과가 아니며, 자연 시간 종료나 72시간 실제 경과·SNS 로그인 4종을 모두 확인한 결과도 아닙니다. 시계 차이에 대한 대응은 당시 코드·시험 기록, 휴대폰 동작은 해당 게스트 조건의 결과로 나눠 읽어야 합니다. <span class="record-ref">Fold5 확인과 남은 범위</span></p>
-<h2 id="section-05">바뀐 기준과 확인이 남은 부분</h2>
-<p>이 작업에서는 이용자 확인과 게임 결과 계산을 서버에서 다루고, 상품을 골라 발급하면서 이미 발급한 카드의 횟수는 보존하는 기준을 마련했습니다. 8~10월의 선별 작업을 묶어 설명한 것이며 한 번에 모두 구현·배포했다는 뜻은 아닙니다. 당시 로그인·실물 카드·상품 발급·Fold5 확인은 각각 위에 적은 시점과 조건의 기록입니다. 아래 GAME-003의 정상 한 판과 GAME-002의 실패 경로는 별도 사건으로 이어집니다.</p>
-<p>10월 14일 저는 관리자 발행 오류를 제보하고 폴드 화면 보완을 지시했습니다. 일부 푸시 보류는 제가 선택한 사항이며, 실제 아이폰 점검도 제외하도록 했습니다. <strong>오류를 제보한 기록은 해결 완료의 근거가 아닙니다.</strong> 그날 앞선 타이머·연출 반영 보고도 목차 시험을 고친 뒤에는 전체 시험을 다시 실행하지 않았다고 명시합니다. 후속 로그인 확인으로 이 제한이나 GAME-002의 변경 후 수동 미검증·전체 3,353건 중 실패 21건을 해소한 것으로 보지 않습니다. <span class="record-ref">본인 지시·보류와 전체 시험 한계</span></p>
-<h2 id="section-06">당시 근거와 이번 글의 확인 범위</h2>
-<p>문제·역할·결과는 <span class="record-ref">사건 원본</span>과 <span class="record-ref">서버·상품 운영 근거</span>의 업무일지 위치를 대조했습니다. 8월 18일 파일에 다시 적힌 8월 14일 진행도 작업은 새 성과로 세지 않습니다. 이번에는 당시 서버 점수 계산 코드의 기존 점수 규칙과 서버 이관, 당시 서버 변경에서 같은 상품의 카드 값 보존, 로그인 시각의 허용 오차 코드·시험 정의 등을 다시 읽었습니다. <span class="record-ref">코드 대조 범위</span></p>
-<p>기존 8개 커밋은 로컬 개발 작업 브랜치 포함 검사 exit 0·<code>main</code> 포함 검사 exit 1이며, 로컬 브랜치 포함·당시 dev 배포 보고·현재 원격과 운영 상태를 구분합니다. 본인·협업자·AI의 개별 설계·작성·검토·병합·시험·배포 분담은 추가 확인입니다. 이번 작업은 근거를 대조한 해설 재작성이며 제품·실기기·전체 시험·배포를 다시 실행하거나 현재 운영·독자 이해도·면접 효과를 확인한 결과가 아닙니다. 보류 중인 면접 답변은 유지합니다. 다음 해설은 <a href="/career-explained/hidden-catch/reserve-before-charge/">GAME-002 이미지 적재 후 게임 시작·재화 차감</a>입니다.</p>
+<h2 id="section-01">채점을 선수에게 맡기고 있었다</h2>
+<p>운동 경기에서 선수가 자기 점수를 적어 내면 어떻게 될까요? 대부분 정직하게 적더라도, 그 점수를 믿고 상품을 주기는 어렵습니다.</p>
+<p>이 게임이 그런 상태였습니다. 점수와 포인트를 휴대폰 브라우저가 계산해 서버에 보냈고, 서버는 그 숫자를 받았습니다. 별점과 다음 판을 열 수 있는지도 휴대폰 안에만 적혀 있어서, 기기를 바꾸거나 저장 정보를 지우면 진행 상황을 잃을 수 있었습니다. 로그인하면서 남은 도전 횟수가 사라지는 문제도 기록돼 있었습니다.</p>
+<p>저는 <strong>서버·관리자 웹을 중심으로 담당했습니다.</strong> 이 글은 그중 로그인·보상 계산·카드 발급을 다룹니다.</p>
+<h2 id="section-02">고친 방법 1: 심판은 서버가 맡는다</h2>
+<p>먼저 <strong>누가 왔는지</strong> 확인해야 합니다. 카카오 로그인에서는 서버가 카카오와 직접 통신해 이용자를 확인하게 했습니다. 브라우저가 &quot;저는 누구입니다&quot;라고 보낸 말만 믿지 않고, 신분증을 발급한 곳에 직접 물어보는 방식입니다.</p>
+<p>다음은 <strong>결과를 계산하는 일</strong>입니다. 서버가 그 판의 주인이 맞는지 확인하고, 서버의 시계·정답 위치·클릭 기록으로 승패와 별점, 포인트를 직접 계산하게 했습니다. 브라우저는 최종 점수 대신 계산에 필요한 기록을 보냅니다.</p>
+<p>점수를 주는 규칙은 그대로 두었습니다. 계산하는 곳을 옮겼다고 이용자가 받는 보상까지 달라지면 안 되기 때문입니다. 별점과 다음 판을 열 조건도 서버에서 확인하게 해, 진행 상황이 기기가 아닌 계정을 따라가게 했습니다.</p>
+<h2 id="section-03">고친 방법 2: 이미 준 카드의 약속은 바꾸지 않는다</h2>
+<p>관리자는 카드를 발급할 때마다 상품 코드와 도전 횟수를 직접 적어 넣었습니다. 상품마다 기본 횟수를 미리 등록해 두고, 발급할 때 상품만 고르면 횟수가 나오게 바꿨습니다. 이 화면에는 제가 승인한 시안을 참고했다는 기록이 있습니다.</p>
+<p>여기서 두 가지를 조심했습니다.</p>
+<p><strong>발급하는 순간의 어긋남.</strong> 관리자가 화면을 보는 사이 상품 설정이 바뀔 수 있습니다. 서버는 발급 직전에 횟수를 다시 읽고, 화면에서 본 값과 다르면 발급을 멈춥니다.</p>
+<p><strong>발급한 뒤의 약속.</strong> 10회짜리 상품권을 이미 나눠 줬다고 해 보겠습니다. 나중에 상품을 5회로 바꿨다고 먼저 받은 사람의 상품권까지 5회가 되면 안 됩니다. 횟수는 이해를 돕기 위한 예시입니다. 그래서 횟수를 카드마다 따로 적어 두고, 같은 상품으로 카드를 다시 저장해도 <strong>이미 발급한 카드</strong>의 횟수는 덮어쓰지 않게 했습니다.</p>
+<p>카드 주소에 들어가는 코드도 바꿨습니다. 예전 코드는 발급 시각으로 만들어 일부를 짐작할 수 있었습니다. 예측하기 어려운 무작위 값으로 바꾸고, 코드의 길이와 모양은 유지했습니다.</p>
+<h2 id="section-04">원인이 뜻밖이었던 로그아웃: 시계가 달랐다</h2>
+<p>10월에는 이상한 문제가 있었습니다. 방금 로그인한 사람이 &quot;로그인이 만료됐다&quot;며 쫓겨날 수 있었습니다.</p>
+<p>로그인 시각은 인증 서비스의 시계로 찍히고, 확인은 우리 서버의 시계로 합니다. 우리 서버 시계가 조금 늦으면 방금 찍힌 시각이 <strong>미래</strong>로 보입니다. 서버는 미래에서 온 로그인을 거부했습니다.</p>
+<p>시계 두 개가 완벽하게 같을 수는 없으므로, <strong>5분 이내로 앞선 시각은 받아 주도록</strong> 했습니다. 로그인한 뒤 72시간 동안 유지된다는 팀의 약속은 그대로 두었습니다.</p>
+<h2 id="section-05">서버 판정과 카드 보존의 결과</h2>
+<ul>
+<li>당시 기록에는 네이버·카카오 로그인, 기존 카드 태그의 폐기와 재발급, 실물 카드 확인, 상품 대량 등록과 선택 발급이 각각의 날짜에 보고돼 있습니다.</li>
+<li>10월 14일 Fold5 휴대폰에서는 심의용 게스트로 로그인해 판을 시작하고, 점검용으로 강제 실패시킨 뒤에도 로그인이 유지되는 것을 확인한 기록이 있습니다.</li>
+</ul>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>Fold5를 확인할 때 휴대폰과 서버 시계는 맞아 있었습니다. 서버 시계가 늦은 상황을 재현한 것은 아닙니다. 72시간이 실제로 지난 경우나 로그인 4종 전체도 확인하지 않았습니다.</li>
+<li>10월 14일에 저는 관리자 발행 오류를 제보하고 폴드 화면 보완을 지시했습니다. 제보했다는 기록은 해결됐다는 근거가 아닙니다. 일부 푸시 보류와 아이폰 점검 제외도 제가 정한 사항입니다.</li>
+<li>그날 앞선 작업은 시험 하나를 고친 뒤 전체 시험을 다시 돌리지 않았습니다.</li>
+<li>발급 직전 비교가 모든 동시 변경을 막는다는 보장은 없습니다. 잘못 발급한 카드가 얼마나 줄었는지는 재지 않았고, 전체 보안을 입증한 것도 아닙니다.</li>
+</ul>
+<p>담당 범위는 본인 확인 내용입니다. 협업자가 만든 회원·인증 기능과 화면, AI의 구현·시험·배포 기록이 함께 있습니다. 개별 코드 작성과 검증을 모두 혼자 했다고 설명하지 않습니다. 8~10월의 여러 작업을 묶은 글이며 한 번에 배포한 것도 아닙니다.</p>
+<h2 id="section-06">서버 판정에서 배운 것</h2>
+<ol>
+<li><strong>보상이 걸린 계산은 보상을 받는 쪽에 맡기지 않는다.</strong> 기록은 받되 판정은 서버가 합니다.</li>
+<li><strong>설정값과 약속한 값은 따로 보관한다.</strong> 설정은 앞으로의 기준이고, 이미 준 것은 지켜야 할 약속입니다.</li>
+<li><strong>시계는 서로 다르다고 생각하자.</strong> 여러 시스템의 시각을 비교할 때는 여유가 필요합니다.</li>
+</ol>
+<h2 id="section-07">서버 판정을 개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>누가 왔는지 확인하기</td>
+  <td>인증(authentication), 인증 코드 교환, Firebase 계정 자격</td>
+</tr>
+<tr>
+  <td>그 사람의 판인지 확인하기</td>
+  <td>소유자 검사</td>
+</tr>
+<tr>
+  <td>결과를 계정에 반영하기</td>
+  <td>정산</td>
+</tr>
+<tr>
+  <td>카드마다 횟수를 따로 적어 두기</td>
+  <td>발급 시점 값 복사(스냅샷)</td>
+</tr>
+<tr>
+  <td>짐작하기 어려운 무작위 값</td>
+  <td>암호학적 난수</td>
+</tr>
+<tr>
+  <td>앞선 시각을 5분까지 받아 주기</td>
+  <td>clock skew(시계 오차) 허용</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-08">서버 판정의 근거</h2>
+<ul>
+<li>문제와 요구사항: <span class="record-ref">당시 문제와 요구사항</span></li>
+<li>담당 범위와 협업: <span class="record-ref">본인 역할과 협업</span></li>
+<li>서버 계산·카드 보존·난수·시각 조건: <span class="record-ref">선택 이유와 해결 과정</span></li>
+<li>결과와 한계: <span class="record-ref">당시 결과와 후속 한계</span></li>
+<li>코드 대조: 당시 서버 점수 계산 코드의 점수 규칙과 서버 이관, 당시 서버 변경에서 카드 값 보존, 시각 허용 오차의 코드와 시험 정의를 읽었습니다. 시험 정의에는 5분 차이는 받고 5분 1초는 거부하는 경계가 있습니다. <span class="record-ref">코드 대조 범위</span></li>
+<li>포함 범위: 관련 커밋 8개는 로컬 개발 작업 브랜치에 들어 있고 <code>main</code>에는 들어 있지 않은 것으로 조회됐습니다. 현재 원격·운영 상태와 구분합니다.</li>
+<li>이 글은 게임과 시험을 다시 실행하지 않고 당시 코드·기록과 본인 확인을 대조해 썼습니다. 다음 글은 <a href="/career-explained/hidden-catch/reserve-before-charge/">이미지 적재 후 게임 시작·재화 차감</a>입니다.</li>
+</ul>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/pllilab/print-validation/"><span>← 이전 해설</span><strong>실제 인쇄 누락과 검사기의 잘못된 판정 구분하기</strong></a><a href="/career-explained/hidden-catch/reserve-before-charge/"><span>다음 해설 →</span><strong>게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">기기를 바꿔도 이어지는 게임, 발급할 때 정한 횟수를 지키는 카드</a></li><li><a href="#section-02">이용자를 확인한 뒤, 그 사람의 판을 서버에서 계산하기</a></li><li><a href="#section-03">상품을 골라 발급하되, 이미 준 카드의 횟수는 보존하기</a></li><li><a href="#section-04">방금 로그인했는데 만료됐다고 판단하던 조건 고치기</a></li><li><a href="#section-05">바뀐 기준과 확인이 남은 부분</a></li><li><a href="#section-06">당시 근거와 이번 글의 확인 범위</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">카드로 접속한 사용자의 한 판이 관리자 기록이 되기까지</a></li><li><a href="#section-01">채점을 선수에게 맡기고 있었다</a></li><li><a href="#section-02">고친 방법 1: 심판은 서버가 맡는다</a></li><li><a href="#section-03">고친 방법 2: 이미 준 카드의 약속은 바꾸지 않는다</a></li><li><a href="#section-04">원인이 뜻밖이었던 로그아웃: 시계가 달랐다</a></li><li><a href="#section-05">서버 판정과 카드 보존의 결과</a></li><li><a href="#section-06">서버 판정에서 배운 것</a></li><li><a href="#section-07">서버 판정을 개발 용어로 다시 보기</a></li><li><a href="#section-08">서버 판정의 근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 15:35 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:01 KST</span></footer>
 </body>
 </html>

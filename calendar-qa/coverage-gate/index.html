@@ -29,7 +29,7 @@
   <p class="eyebrow">검사 범위 · 판정 순서</p>
   <h1>읽지 못한 문서를 정상으로 보고하지 않기</h1>
   <p class="lede">날짜를 하나도 읽지 못했는데 오류는 0건이었습니다. 검사할 입력을 확보했는지 먼저 확인하도록 만든 과정을 설명합니다.</p>
-  <p class="reading-meta"><span>QA-001</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 15:35 KST</span></p>
+  <p class="reading-meta"><span>QA-001</span><span>해설 기준 2026-10-20</span><span>최신 업데이트 일시 2026-12-20 16:01 KST</span></p>
 </header></div>
   <div class="layout">
     <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a><a class="menu-event" href="/career-explained/calendar-qa/coverage-gate/" aria-current="page">읽지 못한 문서를 정상으로 보고하지 않기</a><a class="menu-event" href="/career-explained/calendar-qa/designer-report/">오류를 디자이너가 찾을 수 있는 위치로 전달하기</a><a class="menu-event" href="/career-explained/calendar-qa/printed-error-comparison/">검출한 오류를 실제 인쇄물·수정본과 대조하기</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
@@ -38,38 +38,96 @@
     <div class="page-content">
       <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category" open><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a><a class="menu-event" href="/career-explained/calendar-qa/coverage-gate/" aria-current="page">읽지 못한 문서를 정상으로 보고하지 않기</a><a class="menu-event" href="/career-explained/calendar-qa/designer-report/">오류를 디자이너가 찾을 수 있는 위치로 전달하기</a><a class="menu-event" href="/career-explained/calendar-qa/printed-error-comparison/">검출한 오류를 실제 인쇄물·수정본과 대조하기</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category"><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
       <div class="reading-grid"><div class="reading">
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">날짜를 읽지 못한 문서가 정상으로 표시되던 문제</a></li><li><a href="#section-02">오류를 세기 전에 검사할 입력이 있는지 확인하기</a></li><li><a href="#section-03">경고 한 줄을 더하는 대신 보고 생성 전에 멈추기</a></li><li><a href="#section-04">바뀐 결과와 95% 기준으로도 남은 누락</a></li></ol></details>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">하나도 못 읽었는데 &quot;오류 0건&quot;</a></li><li><a href="#section-02">원인: 종이를 놓는 방법이 바뀌자 날짜를 못 찾았다</a></li><li><a href="#section-03">고친 방법: 채점하기 전에 답안지부터 확인하기</a></li><li><a href="#section-04">경고 한 줄로는 부족했다</a></li><li><a href="#section-05">범위 관문의 결과</a></li><li><a href="#section-06">범위 관문에서 배운 것</a></li><li><a href="#section-07">범위 관문을 개발 용어로 다시 보기</a></li><li><a href="#section-08">범위 관문의 근거</a></li></ol></details>
   <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>이번에는 08-24·09-22 업무요약과 범위 게이트 계획, 당시 판정·연결 코드, 보관 리포트를 읽었습니다. QA-004의 수정 전후 PDF 네 개는 해당 쪽의 글자와 행 위치를 다시 읽고 파일 해시도 대조했습니다. 이 직접 관측과 당시 검사·시험·콘솔 반영 기록을 구분합니다. 검사기 재실행·원본 PDF 수정·메일 발송·현재 팀원 사용 확인은 수행하지 않았습니다. 비공개 근거는 제목으로 표시하며 내부 식별자·제품명은 설명에 필요한 일반 표현으로 바꿨습니다.</p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인·AI·협업자의 기여, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
   <h2 id="context">인쇄 전에 날짜와 일정을 확인하는 도구</h2>
 <p>디자이너는 달력과 다이어리에 날짜·요일·기념일·학사일정을 배치합니다. 한 자리 숫자가 틀리거나 기념일이 옆 날짜 칸에 놓이면, 화면상으로는 자연스러워 보여도 실제 날짜와 맞지 않는 제품이 됩니다. 캘린더 QA는 인쇄할 <strong>PDF의 오류 위치·인쇄값·예상값을 찾아 보고</strong>하는 도구입니다. 인디자인 원고나 PDF를 자동으로 고치는 도구로 설명하지 않습니다.</p>
 <p>처리는 PDF에서 글자와 위치 읽기 → 어느 날짜·어느 지면의 내용인지 묶기 → 정답 달력·고객사 요청·제품별 인쇄 규격과 비교 → 디자이너가 읽는 보고의 순서입니다. TypeScript는 이 읽기·비교·보고 처리를 작성한 언어입니다. <strong>추출</strong>은 PDF 안의 글자와 위치를 검사에 쓸 데이터로 바꾸는 일이고, <strong>판형</strong>은 날짜·요일·그림이 배치된 지면 구성입니다. PDF를 열 수 있어도 새로운 판형의 날짜 칸까지 알아볼 수 있다는 뜻은 아닙니다.</p>
 <p>비교 기준도 하나로 뭉치지 않습니다. 날짜와 요일은 정답 달력을, 고객사 기념일은 요청 목록을, 제품 고유의 색은 확정 인쇄 규격을 따릅니다. 예를 들어 대학 다이어리는 <strong>파랑=휴일, 진회색=본달 평일·토요일, 연한 회색=이웃달</strong>이 정상입니다. 일반 달력의 관습보다 이 제품 계약을 우선합니다. 실제 인쇄와 확정 규격이 맞는데 보고가 충돌하면 검사기의 판정을 조사합니다. <span class="record-ref">확정 제품 계약</span></p>
-<h2 id="section-01">날짜를 읽지 못한 문서가 정상으로 표시되던 문제</h2>
-<p>디자이너가 검사 결과에서 오류 0건을 보면, 인쇄할 날짜를 확인했고 틀린 곳을 찾지 못했다고 받아들일 수 있습니다. 그런데 이 도구는 PDF의 날짜 칸을 하나도 읽지 못한 경우에도 오류 0건으로 통과시키고 있었습니다. 비교할 내용을 얻지 못했으니 발견한 오류도 없었던 것입니다. <strong>인쇄 내용이 맞는지 판단하기 전에, 검사할 내용을 읽었는지부터 확인해야 하는 문제</strong>였습니다.</p>
-<p>저는 <strong>이 검수 도구의 기획·설계를 처음부터 담당했습니다.</strong> 이 범위는 사용자 확인이며, 아래의 검사 가능 여부를 구분한 구조는 당시 계획·코드·진행 기록을 대조해 설명합니다. 개별 판정 함수·화면 연결·시험을 모두 제가 직접 작성했다고 확정하지 않으며, AI의 구현·검토와 개인의 세부 분담은 추가 확인입니다. <span class="record-ref">담당 범위와 근거 수준</span></p>
-<p>8월 24일 계획에는 새 형식 네 파일 중 세 파일이 날짜 칸 0개인데 <code>PASS</code>를 받았다고 기록돼 있습니다. 같은 위클리 문서도 두 쪽을 펼친 배치에서는 <strong>737칸을 읽어 오류 8건</strong>을 보고했지만, 한 쪽씩 나눈 배치에서는 <strong>0칸을 읽고 통과</strong>했습니다. 배치가 달라지면서 검사기가 날짜를 못 찾은 것이지, 인쇄 오류가 사라진 것은 아니었습니다. 이 수치는 당시 사고 기록이며 이번에 해당 파일을 다시 검사한 결과는 아닙니다. <span class="record-ref">사건 원본</span> · <span class="record-ref">범위 게이트 계획</span>, 사고 기록</p>
-<h2 id="section-02">오류를 세기 전에 검사할 입력이 있는지 확인하기</h2>
-<p>당시 구현은 날짜 오류를 비교하기 앞에 <strong>Coverage Gate</strong>, 즉 검수 범위를 확인하는 관문을 뒀습니다. PDF에서 글자를 읽었는지, 그 글자를 날짜 칸으로 묶었는지, 그중 검사할 연도에 속한 날짜가 있는지를 먼저 확인합니다. 글자가 있어도 낯선 지면 배치에서 날짜 칸을 못 찾을 수 있고, 칸을 찾았어도 전부 다른 연도라면 실제 비교 대상은 없기 때문입니다.</p>
-<p>날짜 칸이 한 개라도 있다고 충분하지는 않습니다. 긴 다이어리에서 일부 쪽만 읽고 나머지를 놓친 경우, 날짜 칸이 0개인지만 살피면 이 문제를 놓칩니다. 그래서 <strong>해당 연도의 정답 달력에 있는 날짜 중 몇 일을 읽었는지</strong>를 계산했습니다. 같은 날짜가 월간·주간에 반복돼도 한 날짜로 셉니다. 한 날짜를 여러 번 읽은 수가 많다는 이유로, 읽지 못한 다른 날짜까지 확인한 것으로 보이지 않게 한 것입니다. 쪽수는 판형과 빈 쪽에 따라 달라지므로 이 비율의 분모로 쓰지 않았습니다.</p>
-<p>칸 안에서 무엇을 읽었는지도 확인했습니다. 날짜 칸을 찾았더라도 요일이나 날짜색을 읽지 못하면, 해당 값을 비교하는 검사가 실행되지 않은 채 지나갈 수 있었습니다. 당시 관문은 <strong>요일·날짜색을 실제로 읽은 칸의 비율</strong>도 검사했습니다. 이 비율은 검사 연도 안의 칸을 기준으로 계산해, 앞뒤 해의 날짜가 함께 인쇄된 정상 지면 때문에 비율이 낮아지는 일을 피했습니다.</p>
-<p>당시 기준은 날짜 범위 <strong>95% 이상</strong>, 요일·날짜색 판독 비율 <strong>80% 이상</strong>이었습니다. 계획과 코드 주석에는 날짜 칸을 읽을 수 있었던 세 파일의 범위가 100.0%·98.9%·100.0%, 요일·색 판독은 모두 100.0%였다고 적혀 있습니다. 이 표본에 여유를 두고 정한 기준이며, 모든 판형에 최적인 값이나 오류 검출 정확도를 뜻하지는 않습니다. <span class="record-ref">당시 측정값과 기준</span>, 실측값</p>
-<h2 id="section-03">경고 한 줄을 더하는 대신 보고 생성 전에 멈추기</h2>
-<p>읽은 범위가 부족하다는 설명을 결과에 덧붙여도, 마지막 판정이 계속 <code>PASS</code>라면 같은 오해가 남습니다. 실제로 당시 판정 코드는 오류와 경고만 세고 참고 수준의 항목은 세지 않았습니다. 읽지 못했다는 사실을 참고 항목으로 넣는 것만으로는 다시 정상 판정이 나올 수 있었습니다.</p>
-<p>그래서 관문에서 기준을 충족하지 못하면 <strong>오류 보고를 만드는 단계에 들어가기 전에 멈추고, 검수하지 못한 이유를 반환</strong>하도록 연결했습니다. 코드의 <code>ok: false</code>가 이 실행 불가 상태입니다. 반대로 관문이 <code>ok: true</code>를 반환해도 뜻은 “비교에 쓸 입력이 기준을 충족했다”까지입니다. 인쇄 오류가 없다는 <code>PASS</code>는 그 뒤의 날짜·요일 등 비교 결과로 정해집니다. 기존 성공·실패·사람 확인 판정 옆에 새 판정 종류를 더하지 않고, 검사 가능 여부를 앞에서 나눈 구조입니다.</p>
-<p>당시 코드는 글자를 못 읽은 경우, 날짜 칸을 찾지 못한 경우, 검사할 연도가 다른 경우 등을 나눠 안내했습니다. 범위가 낮을 때도 “원고에 날짜가 빠졌는지, 검사기가 그 배치를 못 읽었는지”를 관문만으로 단정하지 않고 못 찾은 날짜 예시를 함께 돌려줬습니다. 검사 도구의 입력 부족을 곧바로 인쇄 원고의 결함으로 취급하지 않기 위한 구분입니다.</p>
-<h2 id="section-04">바뀐 결과와 95% 기준으로도 남은 누락</h2>
-<p>8월 25일 진행 메모에는 관문 함수·추출 통계·실행 연결이 완료·병합됐고, 당시 캐릭터 달력 파일이 <code>PASS</code> 대신 **“한 칸도 읽지 못해 검수하지 못했습니다”**라는 안내로 중단됐다고 적혀 있습니다. 이 사례에서 확인되는 변화는 읽지 못한 파일을 정상처럼 보고하던 상태를 검수 불가로 구분한 것입니다. 같은 메모의 진단 스크립트는 미완으로 남아 있어, 관문 병합을 계획 전체 완료로 넓히지 않습니다. <span class="record-ref">당시 진행·회귀 기록</span>, 08-25 진행 상태</p>
-<p>남은 한계도 구체적입니다. 계획에는 미니 다이어리의 압축 표기 **8일을 놓쳐도 읽은 범위가 97.8%**여서 95% 기준을 통과한다고 기록돼 있습니다. 관문은 전혀 읽지 못했거나 범위가 크게 부족한 상태를 걸러내는 장치입니다. 통과한 뒤에도 개별 날짜의 누락·색·기념일을 비교해야 하며, 모든 날짜를 빠짐없이 검사했다는 보장은 아닙니다.</p>
-<p>이 글의 처리 순서는 8월 24~25일 버전을 기준으로 설명했습니다. 현재 작업 트리에서는 날짜 범위가 낮은 경우의 연결이 달라져 있어 당시 구조를 현재 모든 분기의 동작으로 일반화하지 않습니다. 제품별 적용 범위·현재 운영·인쇄 사고 감소율은 추가 확인입니다.</p>
-<p>근거는 <span class="record-ref">08-24 업무요약</span>, §1과 위 계획, 당시 검수 범위 판정 코드의 조건·안내 문구, 검사 실행 연결 코드의 보고 생성 전 반환 연결입니다. 요일·날짜색 비율의 분모와 날짜 중복 제거는 같은 연결 버전의 범위 계산 코드도 대조했습니다. 업무요약의 파일명·필드 설명이 다른 부분은 당시 코드의 실제 처리로 확인했습니다. 이번 작업은 해설과 근거의 재대조이며 검사기·제품 시험을 재실행하거나 원본 PDF를 수정한 결과가 아닙니다. 다음은 <a href="/career-explained/calendar-qa/designer-report/">디자이너가 찾을 수 있는 오류 보고</a>입니다.</p>
+<h2 id="section-01">하나도 못 읽었는데 &quot;오류 0건&quot;</h2>
+<p>시험지를 채점했더니 틀린 문제가 0개입니다. 만점일까요? 답안지가 백지라서 채점할 것이 없었다면 이야기가 다릅니다.</p>
+<p>달력 검사기가 바로 그런 실수를 하고 있었습니다. PDF에서 날짜 칸을 <strong>하나도 읽지 못했는데</strong> &quot;오류 0건, 통과&quot;라고 했습니다. 비교한 것이 없으니 틀린 것도 없었던 셈입니다. 이 결과를 본 디자이너는 날짜를 모두 확인했다고 믿을 수 있습니다.</p>
+<p>저는 <strong>이 검수 도구의 기획·설계를 처음부터 담당했습니다.</strong></p>
+<h2 id="section-02">원인: 종이를 놓는 방법이 바뀌자 날짜를 못 찾았다</h2>
+<p>8월 24일 기록에는 새 형식 파일 네 개 중 세 개가 날짜 칸 0개인데도 통과했다고 적혀 있습니다.</p>
+<p>같은 위클리 다이어리도 결과가 달랐습니다. 두 쪽을 펼친 배치에서는 <strong>737칸을 읽어 오류 8건</strong>을 찾았습니다. 한 쪽씩 나눈 배치에서는 <strong>0칸을 읽고 통과</strong>했습니다. 오류가 사라진 것이 아니라 검사기가 날짜를 못 찾은 것이었습니다.</p>
+<h2 id="section-03">고친 방법: 채점하기 전에 답안지부터 확인하기</h2>
+<p>오류를 세기 전에 <strong>검사할 내용을 제대로 읽었는지</strong> 확인하는 관문을 세웠습니다. 관문은 차례로 묻습니다.</p>
+<ol>
+<li><strong>글자를 읽었나?</strong> PDF에서 글자가 나왔는지 봅니다.</li>
+<li><strong>날짜 칸을 찾았나?</strong> 글자가 있어도 낯선 배치에서는 날짜 칸을 못 알아볼 수 있습니다.</li>
+<li><strong>우리가 검사할 연도인가?</strong> 칸을 찾았어도 전부 다른 해라면 비교할 것이 없습니다.</li>
+<li><strong>충분히 읽었나?</strong> 한 해의 날짜 중 며칠을 읽었는지 셉니다. <strong>95% 이상</strong>이어야 합니다.</li>
+<li><strong>칸 안의 내용도 읽었나?</strong> 요일과 날짜색을 읽은 칸이 <strong>80% 이상</strong>이어야 합니다.</li>
+</ol>
+<p>네 번째에서는 같은 날짜가 여러 번 나와도 하루로 셉니다. 1월 1일을 열 번 읽었다고 다른 아홉 날을 읽은 것은 아니기 때문입니다.</p>
+<p>95%와 80%는 당시 읽을 수 있던 파일 세 개의 값에 여유를 두고 정한 기준입니다. 그 파일들의 날짜 범위는 100.0%·98.9%·100.0%였습니다. 모든 제품에 가장 알맞은 값이라는 뜻은 아닙니다.</p>
+<h2 id="section-04">경고 한 줄로는 부족했다</h2>
+<p>&quot;다 읽지 못했습니다&quot;라는 말을 결과에 덧붙이면 되지 않을까요? 당시 판정은 오류와 경고만 세었습니다. 참고 사항으로 적어 넣으면 마지막 판정은 여전히 '통과'일 수 있었습니다.</p>
+<p>그래서 관문을 넘지 못하면 <strong>결과지를 만들기 전에 멈추고, 검사하지 못한 이유를 돌려주게</strong> 했습니다. 이때 &quot;원고에 날짜가 빠졌다&quot;고 단정하지도 않습니다. 원고가 틀렸을 수도, 검사기가 못 읽었을 수도 있으므로 못 찾은 날짜의 예를 함께 보여 줍니다.</p>
+<h2 id="section-05">범위 관문의 결과</h2>
+<p>8월 25일 기록에는 이 관문이 병합됐고, 전에 통과하던 캐릭터 달력 파일이 &quot;<strong>한 칸도 읽지 못해 검수하지 못했습니다</strong>&quot;라는 안내와 함께 멈췄다고 적혀 있습니다. 못 읽은 파일이 더는 정상으로 보이지 않게 된 것입니다.</p>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>미니 다이어리에서 줄여 쓴 날짜 <strong>8일을 놓쳐도 97.8%라서</strong> 95% 관문을 통과합니다. 관문은 크게 못 읽은 경우를 거르는 장치이며, 모든 날짜를 빠짐없이 읽었다는 보장이 아닙니다.</li>
+<li>계획에 있던 진단 도구는 미완으로 남아 있었습니다.</li>
+<li>이 글은 8월 24~25일 버전 기준입니다. 이후 코드에서는 범위가 낮을 때의 처리가 달라졌습니다.</li>
+<li>제품별 적용 범위, 현재 운영, 인쇄 사고가 얼마나 줄었는지는 추가 확인이 필요합니다.</li>
+</ul>
+<p>기획·설계 담당은 본인 확인 내용입니다. 개별 판정 함수·화면 연결·시험을 모두 직접 작성했다고 확정하지 않으며, AI와의 세부 분담은 추가 확인입니다.</p>
+<h2 id="section-06">범위 관문에서 배운 것</h2>
+<ol>
+<li><strong>&quot;문제없음&quot;과 &quot;확인 못 함&quot;은 다르다.</strong> 둘을 같은 말로 보고하면 확인하지 못한 것이 안전해 보입니다.</li>
+<li><strong>검사 결과를 믿기 전에 무엇을 검사했는지 묻자.</strong> 0건이라는 숫자에는 몇 개를 봤는지가 함께 있어야 합니다.</li>
+<li><strong>기준을 세워도 빈틈은 남는다.</strong> 어디까지 못 막는지 적어 두면 다음 사람이 방심하지 않습니다.</li>
+</ol>
+<h2 id="section-07">범위 관문을 개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>채점 전에 답안지 확인하기</td>
+  <td>Coverage Gate(검사 범위 관문)</td>
+</tr>
+<tr>
+  <td>못 읽었는데 통과라고 함</td>
+  <td>거짓 성공(false pass)</td>
+</tr>
+<tr>
+  <td>한 해의 날짜 중 읽은 비율</td>
+  <td>날짜 커버리지</td>
+</tr>
+<tr>
+  <td>관문을 넘지 못함 / 넘음</td>
+  <td><code>ok: false</code> / <code>ok: true</code></td>
+</tr>
+<tr>
+  <td>통과 판정</td>
+  <td><code>PASS</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-08">범위 관문의 근거</h2>
+<ul>
+<li>담당 범위: <span class="record-ref">개인 역할과 확인 수준</span></li>
+<li>사고 기록·측정값·진행 상태: <span class="record-ref">범위 게이트 계획</span> · <span class="record-ref">08-24 업무요약</span></li>
+<li>코드: 당시 검수 범위 판정 코드의 조건·안내 문구와 검사 실행 연결 코드의 보고 생성 전 반환을 읽었습니다.</li>
+<li>사건 기록: <span class="record-ref">QA-001 원본</span></li>
+<li>이 글은 검사기를 다시 실행하지 않고 당시 코드와 기록을 대조해 썼습니다. 다음 글은 <a href="/career-explained/calendar-qa/designer-report/">디자이너가 찾을 수 있는 오류 보고</a>입니다.</li>
+</ul>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/hidden-catch/mobile-round-check/"><span>← 이전 해설</span><strong>그림 발행부터 모바일 한 판과 관리자 기록까지 맞춰 보기</strong></a><a href="/career-explained/calendar-qa/designer-report/"><span>다음 해설 →</span><strong>오류를 디자이너가 찾을 수 있는 위치로 전달하기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">날짜를 읽지 못한 문서가 정상으로 표시되던 문제</a></li><li><a href="#section-02">오류를 세기 전에 검사할 입력이 있는지 확인하기</a></li><li><a href="#section-03">경고 한 줄을 더하는 대신 보고 생성 전에 멈추기</a></li><li><a href="#section-04">바뀐 결과와 95% 기준으로도 남은 누락</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">인쇄 전에 날짜와 일정을 확인하는 도구</a></li><li><a href="#section-01">하나도 못 읽었는데 &quot;오류 0건&quot;</a></li><li><a href="#section-02">원인: 종이를 놓는 방법이 바뀌자 날짜를 못 찾았다</a></li><li><a href="#section-03">고친 방법: 채점하기 전에 답안지부터 확인하기</a></li><li><a href="#section-04">경고 한 줄로는 부족했다</a></li><li><a href="#section-05">범위 관문의 결과</a></li><li><a href="#section-06">범위 관문에서 배운 것</a></li><li><a href="#section-07">범위 관문을 개발 용어로 다시 보기</a></li><li><a href="#section-08">범위 관문의 근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 15:35 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:01 KST</span></footer>
 </body>
 </html>
