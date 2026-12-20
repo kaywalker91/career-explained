@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0d0a07">
-  <meta name="description" content="FAQ와 축제 매장 상세의 일부 RxJava 전환을 따라가며, 요청·응답 해석과 화면 표시를 분리한 변화와 확인 한계를 설명합니다.">
+  <meta name="description" content="빈 화면만 보이던 자주 묻는 질문 화면에서 작업 순서를 정리하고 꺼져 있던 오류 기록을 켠 변화와, 이용자에게는 아직 알리지 못한 구멍을 설명합니다.">
   <title>김대각(kaywalker) - 경력해설집</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,50 +27,168 @@
   <div class="reading-cover"><header class="reading-header">
   <p class="breadcrumb"><a href="/career-explained/">모든 해설</a> / <a href="/career-explained/#category-placelink">플레이스링크</a> / <a href="/career-explained/#pointtour">포인트투어</a></p>
   <p class="eyebrow">Android · 비동기 처리 · 오류 대응</p>
-  <h1>서버를 기다리는 작업과 화면 갱신을 나누기</h1>
-  <p class="lede">FAQ와 축제 매장 상세의 일부 RxJava 전환을 따라가며, 요청·응답 해석과 화면 표시를 분리한 변화와 확인 한계를 설명합니다.</p>
-  <p class="reading-meta"><span>PLACELINK-001</span><span>해설 기준 2026-10-22</span><span>최신 업데이트 일시 2026-12-20 16:01 KST</span></p>
+  <h1>오류를 적어 두는 것과 알리는 것은 다르다</h1>
+  <p class="lede">빈 화면만 보이던 자주 묻는 질문 화면에서 작업 순서를 정리하고 꺼져 있던 오류 기록을 켠 변화와, 이용자에게는 아직 알리지 못한 구멍을 설명합니다.</p>
+  <p class="reading-meta"><span>PLACELINK-001</span><span>해설 기준 2026-10-22</span><span>최신 업데이트 일시 2026-12-20 16:44 KST</span></p>
 </header></div>
   <div class="layout">
-    <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category"><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category" open><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a><a class="menu-event" href="/career-explained/pointtour/async-flow/" aria-current="page">서버를 기다리는 작업과 화면 갱신을 나누기</a><a class="menu-event" href="/career-explained/pointtour/ios-handover/">iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
+    <aside class="sidebar"><p class="eyebrow">CAREER NOTES</p><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category"><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category" open><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a><a class="menu-event" href="/career-explained/pointtour/async-flow/" aria-current="page">오류를 적어 두는 것과 알리는 것은 다르다</a><a class="menu-event" href="/career-explained/pointtour/ios-handover/">iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav>
       
     </aside>
     <div class="page-content">
-      <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category"><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category" open><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a><a class="menu-event" href="/career-explained/pointtour/async-flow/" aria-current="page">서버를 기다리는 작업과 화면 갱신을 나누기</a><a class="menu-event" href="/career-explained/pointtour/ios-handover/">iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
+      <details class="mobile-navigation"><summary>해설 목록 보기</summary><nav class="project-menu" aria-label="해설 탐색"><a href="/career-explained/">모든 해설</a><details class="menu-category"><summary>로운컴퍼니<span>9편</span></summary><a class="menu-overview" href="/career-explained/#category-rowoon-company">카테고리 목록</a><a class="menu-project" href="/career-explained/#pllilab">PLLI LAB</a><a class="menu-project" href="/career-explained/#hidden-catch">틀린그림찾기</a><a class="menu-project" href="/career-explained/#calendar-qa">캘린더·다이어리 QA</a></details><details class="menu-category"><summary>포롱<span>1편</span></summary><a class="menu-overview" href="/career-explained/#category-forlong">카테고리 목록</a><a class="menu-project" href="/career-explained/#wallet">외부 지갑 연결</a></details><details class="menu-category"><summary>시선아이티<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-seesun-it">카테고리 목록</a><a class="menu-project" href="/career-explained/#disaster-safety">안전디딤돌·이머전시레디</a></details><details class="menu-category" open><summary>플레이스링크<span>2편</span></summary><a class="menu-overview" href="/career-explained/#category-placelink">카테고리 목록</a><a class="menu-project" href="/career-explained/#pointtour">포인트투어</a><a class="menu-event" href="/career-explained/pointtour/async-flow/" aria-current="page">오류를 적어 두는 것과 알리는 것은 다르다</a><a class="menu-event" href="/career-explained/pointtour/ios-handover/">iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</a></details><details class="menu-category"><summary>개인프로젝트<span>3편</span></summary><a class="menu-overview" href="/career-explained/#category-personal-projects">카테고리 목록</a><a class="menu-project" href="/career-explained/#linknote">LinkNote</a><a class="menu-project" href="/career-explained/#mindlog">MindLog</a></details></nav></details>
       <div class="reading-grid"><div class="reading">
-  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">포인트투어에서 방문과 매장 이용을 연결하는 과정</a></li><li><a href="#section-01">사용자가 목록을 기다리는 동안 앱은 무엇을 해야 하나</a></li><li><a href="#section-02">요청을 보내는 곳과 받은 목록을 보여 주는 곳을 나눈다</a></li><li><a href="#section-03">구조를 바꿨다는 것과 모든 오류를 해결했다는 것은 다르다</a></li><li><a href="#section-04">확인한 결과와 성과 수치의 범위</a></li></ol></details>
+  <details class="mobile-toc"><summary>이 글의 목차</summary><ol><li><a href="#context">포인트투어에서 방문과 매장 이용을 연결하는 과정</a></li><li><a href="#section-01">빈 화면만 보이고, 이유는 아무도 모른다</a></li><li><a href="#section-02">먼저 알아 둘 것: 계산대 직원은 주방에 들어가지 않는다</a></li><li><a href="#section-03">바꾼 것 1: 흩어진 쪽지를 한 장의 주문서로</a></li><li><a href="#section-04">바꾼 것 2: 꺼져 있던 기록을 켰다</a></li><li><a href="#section-05">그런데 손님에게는 아직 말하지 않았다</a></li><li><a href="#section-06">작업 처리 방식을 바꾼 결과</a></li><li><a href="#section-07">작업 처리 방식을 바꾸며 배운 것</a></li><li><a href="#section-08">작업 처리 방식을 개발 용어로 다시 보기</a></li><li><a href="#section-09">작업 처리 방식 변경의 근거</a></li></ol></details>
   <details class="source-note"><summary>이 글의 기준과 확인 범위</summary><p>이 공개 해설의 기준은 Android 일부의 재직 중 코드·Git과, iOS 담당의 본인 확인 및 기존 인수인계·Swift 대조 기록입니다. Android 코드 2파일·전환 커밋 2개는 2026-10-22에 다시 읽었고, iOS 원본 ZIP·TXT는 이번에 재열람하지 못했습니다. 앱 빌드·실기기·서버·스토어 재시험과 실제 독자 이해도·면접 효과는 이번에 확인하지 않았습니다.</p>
 <p>공개 코드·기록은 링크로 연결하고, 비공개 근거 기록은 제목만 표시했습니다. 본인·AI·협업자의 기여, 확인된 결과와 남은 한계를 함께 읽어 주세요.</p></details>
   <h2 id="context">포인트투어에서 방문과 매장 이용을 연결하는 과정</h2>
 <p>포인트투어는 장소를 방문하거나 매장을 이용하는 활동을 포인트·혜택에 연결하는 서비스입니다. 이용자가 쓰는 앱과 매장 운영자가 쓰는 앱이 있고, Android·iOS의 화면·서버 응답·현장 운영이 이어져야 합니다. 아래 두 사례는 통신 처리의 일부 전환과 iOS 유지보수 인수인계를 설명합니다. 같은 서비스의 모든 기능을 한 사람이 처음부터 구현했다는 설명은 아닙니다.</p>
-<h2 id="section-01">사용자가 목록을 기다리는 동안 앱은 무엇을 해야 하나</h2>
-<p>앱에서 자주 묻는 질문(FAQ)을 열면 서버에서 질문과 답을 받아 목록으로 보여 줍니다. 서버 응답은 바로 오지 않을 수 있지만, 그동안 화면을 그리는 일까지 기다리게 해서는 안 됩니다. 서버를 기다리는 일과 화면에 결과를 표시하는 일을 나눠 처리해야 합니다. 이렇게 완료 시점이 다른 작업을 이어 다루는 방식을 비동기 처리라고 합니다.</p>
-<p>기존 이력서는 Android의 오래된 작업 처리 방식인 <strong>AsyncTask</strong>를 쓰는 구조에서 사용하지 않는 메모리가 남고 네트워크 오류가 자주 발생했다고 설명합니다. 이를 <strong>RxJava 2</strong>로 바꾸며 작업·응답·오류의 흐름을 정리한 것이 이력서에 기재된 개인 경험입니다. RxJava는 시간이 걸리는 작업과 그 결과를 받는 처리를 연결하는 도구입니다. <span class="record-ref">문제·역할의 원문 범위</span></p>
-<p>이 사례의 개인 역할은 이력서의 자기 서술입니다. 이번에 직접 수행·협업·시험 범위를 사용자에게 새로 확정받은 것은 아닙니다. 아래 코드 변화와 개인 기여의 근거 수준을 따로 유지합니다.</p>
-<h2 id="section-02">요청을 보내는 곳과 받은 목록을 보여 주는 곳을 나눈다</h2>
-<p>2023-10-27의 FAQ 변경에서는 이전 AsyncTask 실행 호출을 RxJava 작업 호출로 바꿨습니다. 2024-07-05 보관 코드에서 읽은 흐름은 다음과 같습니다.</p>
+<h2 id="section-01">빈 화면만 보이고, 이유는 아무도 모른다</h2>
+<p>앱에서 '자주 묻는 질문'을 눌렀습니다. 그런데 질문이 하나도 나오지 않습니다. 인터넷이 잠깐 끊긴 걸까요, 서버가 고장 난 걸까요, 원래 질문이 없는 걸까요? 화면은 아무 말도 하지 않습니다.</p>
+<p>개발자가 기록을 열어 봐도 마찬가지입니다. 예전 코드에는 오류를 적는 줄이 있었지만, 대부분 <strong>꺼져 있었습니다.</strong> 지우지는 않고 실행만 안 되게 막아 둔 상태였습니다.</p>
+<p>포인트투어는 장소를 방문하면 포인트를 주는 앱입니다. 당시 이력서에는 이 앱의 오래된 작업 처리 구조 때문에 네트워크 오류가 잦고 쓰지 않는 메모리가 남았으며, 제가 그 구조를 바꾸고 오류 처리를 정리했다고 적혀 있습니다. 이 글은 그중 자주 묻는 질문 화면에서 무엇이 바뀌었는지 코드로 따라가 봅니다.</p>
+<h2 id="section-02">먼저 알아 둘 것: 계산대 직원은 주방에 들어가지 않는다</h2>
+<p>작은 식당을 떠올려 보겠습니다. 계산대 직원이 주문을 받고 직접 주방에 들어가 음식이 나올 때까지 서 있으면, 그동안 다른 손님은 아무도 응대받지 못합니다.</p>
+<p>앱도 같습니다. 화면을 그리고 손가락 터치에 답하는 <strong>계산대 직원</strong>이 한 명 있습니다. 이 직원이 서버의 답까지 기다리면 앱이 멈춘 것처럼 보입니다. 그래서 기다리는 일은 <strong>주방 직원</strong>에게 맡기고, 음식이 나오면 계산대 직원이 손님에게 내줍니다.</p>
+<p>예전 코드도 이 정도는 하고 있었습니다. 바꾼 이유가 &quot;화면이 멈춰서&quot;였다고 말하면 틀린 이야기가 됩니다.</p>
+<h2 id="section-03">바꾼 것 1: 흩어진 쪽지를 한 장의 주문서로</h2>
+<p>예전 방식은 쪽지 여러 장과 비슷했습니다. '주방에서 할 일'과 '음식이 나온 뒤 할 일'을 정해진 칸에 따로 적어야 했습니다. 새 방식은 한 장에 순서대로 적습니다.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>주문서에 적힌 순서</th>
+  <th>자주 묻는 질문 화면에서 하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. 할 일</td>
+  <td>서버에 질문 목록을 요청하고, 온 글자를 질문과 답으로 나눔</td>
+</tr>
+<tr>
+  <td>2. 누가</td>
+  <td>주방 직원이 함</td>
+</tr>
+<tr>
+  <td>3. 다 되면 누구에게</td>
+  <td>계산대 직원에게 넘김</td>
+</tr>
+<tr>
+  <td>4. 마지막</td>
+  <td>화면에 목록을 보여 주고, 주문서를 정리함</td>
+</tr>
+</tbody>
+</table></div>
+<p>하는 일은 예전과 같습니다. 달라진 것은 <strong>누가 하고 누구에게 넘기는지가 한 줄기로 읽힌다</strong>는 점입니다.</p>
+<h2 id="section-04">바꾼 것 2: 꺼져 있던 기록을 켰다</h2>
+<p>같은 날의 변경에서 꺼져 있던 오류 기록도 켰습니다. 서버와 통신하다 생긴 문제, 받은 글자를 나누다 생긴 문제, 목록을 화면에 올리다 생긴 문제가 이제 각각 남습니다.</p>
+<p>손님에게 당장 보이는 변화는 아닙니다. 하지만 &quot;질문이 안 나와요&quot;라는 말을 들었을 때, 개발자가 <strong>어느 단계에서 멈췄는지</strong> 찾아볼 곳이 생겼습니다.</p>
+<h2 id="section-05">그런데 손님에게는 아직 말하지 않았다</h2>
+<p>여기서 코드를 끝까지 따라가면 남은 구멍이 보입니다. 주방에서 불이 꺼져 음식을 못 만들었다고 해 보겠습니다.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>순서</th>
+  <th>일어나는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>주방 직원이 수첩에 &quot;실패&quot;라고 적음</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>그런데 계산대에는 성공했을 때와 <strong>똑같은 신호</strong>를 보냄</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>계산대 직원은 음식을 내주려 하지만 쟁반이 비어 있음</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>계산대 직원도 수첩에 &quot;실패&quot;라고 적고 끝냄</td>
+</tr>
+</tbody>
+</table></div>
+<p>앱은 꺼지지 않습니다. 하지만 손님은 빈 화면만 봅니다. &quot;목록을 가져오지 못했어요&quot;라는 안내도, 다시 시도하는 버튼도 이 코드에는 없습니다. 이것은 보관된 코드를 읽고 따라간 순서이며, 인터넷을 끊어 직접 재현한 결과는 아닙니다.</p>
+<p>지금 다시 만든다면 실패했을 때는 다른 신호를 보내고, 계산대에서 그 신호를 받아 안내와 다시 시도 버튼을 보여 주겠습니다. 새 도구에는 실패를 따로 받는 자리가 이미 있습니다. 당시에 이렇게 만들었다는 뜻이 아니라, 지금 돌아보며 덧붙이는 생각입니다.</p>
+<h2 id="section-06">작업 처리 방식을 바꾼 결과</h2>
+<p>확인한 결과는 <strong>자주 묻는 질문 화면의 서버 요청이 새 방식으로 바뀌고, 꺼져 있던 오류 기록이 켜진 코드</strong>입니다. 2023년 10월 27일의 변경이며, 11월 20일에는 축제 매장 상세 화면에도 새 방식을 더했습니다.</p>
+<p><strong>아직 남은 것</strong></p>
+<ul>
+<li>앱 전체를 바꾼 것은 아닙니다. 축제 지도 인증 등에는 예전 방식이 남아 있습니다.</li>
+<li>주문서는 음식을 내준 뒤에 정리합니다. 손님이 먼저 나가 버린 경우, 곧 화면을 먼저 닫은 경우에 바로 정리하는 코드는 이 화면에 없습니다. 그래서 메모리 누수가 모두 해소됐는지는 말할 수 없습니다.</li>
+<li>이력서에는 앱이 갑자기 꺼지는 일이 줄었다고 적혀 있습니다. 하지만 문서마다 80%·80~90%·완전 제거로 다르고 측정 기간과 기준이 없어, 확정된 수치로 쓰지 않습니다.</li>
+<li>제가 이 일을 맡았다는 것은 이력서의 자기 서술입니다. 팀과의 분담, 당시 시험과 배포, 다른 도구와 비교했는지는 추가 확인이 필요합니다.</li>
+</ul>
+<h2 id="section-07">작업 처리 방식을 바꾸며 배운 것</h2>
 <ol>
-<li>서버에 질문·답 목록을 요청하고, 응답의 글자를 앱이 쓸 목록 데이터로 해석합니다.</li>
-<li>이 작업은 <code>Schedulers.io()</code>라는 별도의 작업 흐름에서 실행합니다. 화면 표시를 맡는 흐름과 나누는 부분입니다.</li>
-<li>결과를 받으면 <code>mainThread()</code>로 연결해 목록을 만들고 화면에 적용합니다. 이곳이 화면 스레드입니다.</li>
-<li>결과를 전달받던 연결인 구독은 목록 처리 콜백의 끝에서 정리합니다.</li>
+<li><strong>적어 두는 것과 알리는 것은 다르다.</strong> 기록은 개발자를 위한 것이고, 안내는 이용자를 위한 것입니다. 둘 다 있어야 합니다.</li>
+<li><strong>실패는 성공과 다른 신호로 보내자.</strong> 같은 신호를 보내면 다음 사람은 잘된 줄 압니다.</li>
+<li><strong>새 도구가 문제를 대신 풀어 주지는 않는다.</strong> 실패를 받는 자리가 있어도, 그 자리로 보내지 않으면 비어 있습니다.</li>
 </ol>
-<p>코드의 <code>fromCallable</code>은 요청·응답 해석을 하나의 작업으로 감싸고, <code>subscribeOn</code>과 <code>observeOn</code>은 각각 작업 실행과 결과 표시를 맡는 곳을 지정합니다. 기술명 자체보다 <strong>통신을 기다린 뒤 화면을 갱신하는 순서를 코드에서 구분한 것</strong>이 이 사례의 변화입니다. <span class="record-ref">FAQ 변경 커밋</span> · <span class="record-ref">작업·화면 반영 코드</span></p>
-<h2 id="section-03">구조를 바꿨다는 것과 모든 오류를 해결했다는 것은 다르다</h2>
-<p>이력서가 설명한 선택 이유는 작업 흐름을 단순화하고 오류 처리 위치를 정리해 운영 안정성을 높이는 것입니다. 코드에서도 통신 예외를 잡아 기록하는 부분을 읽을 수 있습니다. 그러나 이 화면의 모든 실패를 사용자에게 같은 방식으로 안내하거나 자동 재시도하는 완성된 공통 오류 처리로 확대하지 않습니다. 기존 HTTP 요청을 RxJava 작업 안에 감싼 변화와 별도 기능의 도입은 구분합니다.</p>
-<p>구독 정리도 결과 처리가 끝나는 곳에서 합니다. 화면을 닫는 순간 요청을 취소하거나 통신 자체를 중단하는지, 이 변경으로 메모리 누수가 모두 해소됐는지는 이 코드만으로 확정할 수 없습니다. 새 구조에서도 작업을 언제 시작하고 끝낼지 관리하는 부담은 남습니다. 당시 실제 검토한 다른 기술과 배제 이유는 확보된 기록에 추가하지 않았습니다.</p>
-<p>2023-11-20 축제 매장 상세에도 RxJava 처리를 더한 변경이 있습니다. 따라서 확인한 전환은 FAQ에만 한정되지 않지만, 앱 전체 전환 완료율을 확인한 것은 아닙니다. 기존 근거표에는 축제 지도 인증 등에 AsyncTask 클래스가 남아 있는 조회 결과도 있습니다. 일부 전환 코드를 앱 전체의 기존 구조 제거로 설명하지 않습니다. <span class="record-ref">축제 상세 변경</span> · <span class="record-ref">전환 범위와 남은 구조</span></p>
-<h2 id="section-04">확인한 결과와 성과 수치의 범위</h2>
-<p>2026-10-22에는 재직 중 보관 버전의 FAQ·축제 상세 2파일과 전환 커밋 2개를 다시 읽었습니다. 확인한 결과는 <strong>일부 서버 요청이 RxJava 작업으로 바뀌고, 요청·응답 해석과 화면 갱신이 구분된 구현</strong>입니다. 앱 빌드·실기기·서버를 이번에 실행한 결과는 아닙니다.</p>
-<p>크래시가 줄고 이벤트 유입 증가에도 안정적으로 운영했다는 설명은 이력서 기록입니다. 크래시 80%·80~90% 감소와 완전 제거라는 서로 다른 기재는 기간·분모·실패 정의·전후 로그가 미확정이므로 하나의 확정 개선율로 합치지 않습니다. 다운로드 증가와 회사 축제 방문 횟수도 이 구조 변경의 직접 효과로 바꾸지 않습니다. <span class="record-ref">수치 차이와 근거 수준</span></p>
-<p>학습할 때는 ‘서버를 기다리는 곳’, ‘화면을 갱신하는 곳’, ‘결과를 받는 연결의 정리 시점’을 위 흐름에서 찾아 설명하면 됩니다. 개인 수행·측정·배포의 추가 확인을 코드의 존재로 대신하지 않습니다.</p>
+<h2 id="section-08">작업 처리 방식을 개발 용어로 다시 보기</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="설명 표"><table>
+<thead>
+<tr>
+  <th>이야기 속 표현</th>
+  <th>개발 용어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>계산대 직원</td>
+  <td>메인 스레드</td>
+</tr>
+<tr>
+  <td>주방 직원</td>
+  <td>작업 스레드(<code>Schedulers.io()</code>)</td>
+</tr>
+<tr>
+  <td>기다리는 일을 맡기고 다른 일을 계속하기</td>
+  <td>비동기 처리</td>
+</tr>
+<tr>
+  <td>예전의 쪽지 여러 장</td>
+  <td>AsyncTask</td>
+</tr>
+<tr>
+  <td>한 장의 주문서</td>
+  <td>RxJava 2</td>
+</tr>
+<tr>
+  <td>할 일 / 누가 / 누구에게</td>
+  <td><code>fromCallable</code> / <code>subscribeOn</code> / <code>observeOn</code></td>
+</tr>
+<tr>
+  <td>성공 때와 똑같은 신호</td>
+  <td>두 경우 모두 <code>false</code>를 반환</td>
+</tr>
+<tr>
+  <td>실패를 따로 받는 자리</td>
+  <td><code>onError</code></td>
+</tr>
+<tr>
+  <td>주문서 정리</td>
+  <td>구독 해제(<code>dispose</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-09">작업 처리 방식 변경의 근거</h2>
+<ul>
+<li>당시 문제와 개인 역할: <span class="record-ref">이력서의 기재 범위</span> · <span class="record-ref">수치 차이</span></li>
+<li>자주 묻는 질문 화면: <span class="record-ref">FAQ 변경 커밋</span> · <span class="record-ref">작업·화면 반영 코드</span></li>
+<li>다른 화면과 남은 예전 방식: <span class="record-ref">축제 상세 변경</span> · <span class="record-ref">전환 범위와 남은 구조</span></li>
+</ul>
+<p>2026-12-20에 FAQ 화면의 보관 코드와 변경 커밋을 다시 읽었습니다. 축제 상세와 남은 예전 방식은 기존 대조 기록을 따랐습니다. 앱 빌드·실기기·서버를 이번에 실행한 결과는 아닙니다.</p>
 
   <div class="reading-footer"><p>이 글은 당시 코드와 기록을 바탕으로 정리한 해설입니다. 원문에 기재된 시험·배포 결과와 본인의 사용 확인을 현재 앱의 재시험 결과로 해석하지 않습니다.</p></div>
   <nav class="article-pagination" aria-label="이전 다음 해설"><a href="/career-explained/disaster-safety/emergency-ready-accessibility/"><span>← 이전 해설</span><strong>탭의 이름·선택·동작을 접근성 안내로 연결하기</strong></a><a href="/career-explained/pointtour/ios-handover/"><span>다음 해설 →</span><strong>iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</strong></a></nav>
-</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">포인트투어에서 방문과 매장 이용을 연결하는 과정</a></li><li><a href="#section-01">사용자가 목록을 기다리는 동안 앱은 무엇을 해야 하나</a></li><li><a href="#section-02">요청을 보내는 곳과 받은 목록을 보여 주는 곳을 나눈다</a></li><li><a href="#section-03">구조를 바꿨다는 것과 모든 오류를 해결했다는 것은 다르다</a></li><li><a href="#section-04">확인한 결과와 성과 수치의 범위</a></li></ol></nav></div>
+</div><nav class="toc" aria-label="이 글의 목차"><h2>이 글에서 읽을 내용</h2><ol><li><a href="#context">포인트투어에서 방문과 매장 이용을 연결하는 과정</a></li><li><a href="#section-01">빈 화면만 보이고, 이유는 아무도 모른다</a></li><li><a href="#section-02">먼저 알아 둘 것: 계산대 직원은 주방에 들어가지 않는다</a></li><li><a href="#section-03">바꾼 것 1: 흩어진 쪽지를 한 장의 주문서로</a></li><li><a href="#section-04">바꾼 것 2: 꺼져 있던 기록을 켰다</a></li><li><a href="#section-05">그런데 손님에게는 아직 말하지 않았다</a></li><li><a href="#section-06">작업 처리 방식을 바꾼 결과</a></li><li><a href="#section-07">작업 처리 방식을 바꾸며 배운 것</a></li><li><a href="#section-08">작업 처리 방식을 개발 용어로 다시 보기</a></li><li><a href="#section-09">작업 처리 방식 변경의 근거</a></li></ol></nav></div>
     </div>
   </div>
   </main>
-  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:01 KST</span></footer>
+  <footer class="site-footer"><span>KAY / 개발 경험을 쉬운 말로</span><span>해설 기준 2026-10-20 · 최신 업데이트 일시 2026-12-20 16:44 KST</span></footer>
 </body>
 </html>
