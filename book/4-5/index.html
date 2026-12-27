@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="게임이 열리지 않았는데 도전권은 줄었습니다. 판 예약과 실제 시작을 나누고 같은 요청의 중복 차감을 막은 과정을 설명합니다.">
+<title>동전은 나중에 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/4-4/">
+<link rel="next" href="/career-explained/book/4-6/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section id="chapter" data-head="제4권 제5장 · 동전은 나중에">
+<h1><small>제4권 제5장</small>동전은 나중에</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>게임 그림이 오지 않아 판이 열리지 않았는데, 한 판을 시작할 수 있는 도전권은 7에서 6으로 줄었다.</dd></div>
+  <div><dt>한 일</dt><dd>그림을 준비하는 단계와 실제 시작을 나누고, 준비된 뒤에 도전권을 차감하는 방식을 승인했다. 예약의 제한 기준도 승인했다. 구현에는 AI 작업이 함께 있다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>개발용 서버에 배포했고 부분 시험은 통과했다. 전체 시험은 3,353건 중 21건이 실패로 남았고, 바꾼 뒤 손으로 해 보는 확인은 하지 못했다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/4-5.webp" width="1200" height="800" alt="창이 모두 꺼진 놀이 상자 앞에서, 놀이꾼이 동전을 손바닥에 올려놓은 채 아직 넣지 않고 기다린다. 다른 손에는 자리표를 쥐었다."></figure>
+
+<p class="drop">놀이마당에 상자가 하나 있었다. 동전을 넣으면 불이 켜지고 그림 두 장이 나타나는 놀이 상자였다. 시월의 어느 날 해가 기울 무렵, 시작 단추가 눌렸다. 일곱이던 동전이 여섯이 되었다. 그러나 불은 켜지지 않았다. 조금 뒤에 나온 것은 놀이가 아니라, 그림을 불러오지 못했다는 말이었다. 동전은 손님이 지닌 놀이패와도 이어져 있었으니, 오지 않았다는 말만 띄우고 넘어갈 일이 아니었다.</p>
+<aside class="gloss"><b>곁주</b>놀이 상자는 틀린그림찾기 웹 게임, 동전은 도전권이다. 2026년 10월 2일 오후 4시 50분 57초, 개발용 서버의 기록이다. 도전권이 7에서 6으로 줄었고 16초 뒤에 오류가 나왔다. 도전 횟수는 실물 NFC 카드와도 이어져 있어, 오류 안내만 띄우고 넘어갈 일이 아니었다.</aside>
+
+<p>까닭은 순서에 있었다. 상자는 동전부터 삼키고 나서 그림이 있는 곳을 일러 주었다. 그림을 가져오는 일은 그다음이었다. 그림이 오지 않으면 이미 삼킨 동전만 남았다. 한 번 더 가져와 보게 하는 손질은 먼저 되어 있었으나, 끝내 오지 않으면 마찬가지였다.</p>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">그러면 동전을 돌려주면 되지 않을까. 길은 세 갈래였다.</p>
+<dl class="answers">
+  <div><dt>돌려준다</dt><dd>상자는 시작할 때 답까지 함께 내주고 있었다. 답을 받아 놓고 그림이 오지 않았다고 하면, 동전까지 돌려받을 수 있다.</dd></div>
+  <div><dt>나중에 받는다</dt><dd>그림이 다 온 다음에 받으면 돌려줄 일이 생기지 않는다.</dd></div>
+  <div><dt>다시 누르게 한다</dt><dd>잃은 동전은 손으로 채워 준다. 잃어버리는 일 자체는 그대로 남는다.</dd></div>
+</dl>
+<p>돌려주는 것은 친절해 보인다. 그러나 답을 받은 이가 정말 아무것도 하지 않았는지, 막 시작한 상자는 알기 어려웠다. 그래서 케이는 가운데 길을 받아들였다. 돌려주는 대신 처음부터 늦게 받는 길이었다. 상자를 다시 짜는 일에는 길동무의 손이 함께 들었다.</p>
+<aside class="gloss" data-kind="role"><b>곁주</b>길동무는 AI 개발 도구다. 케이는 서버·관리자 웹을 중심으로 담당했고(본인 확인), 준비와 시작을 나누는 방식과 뒤에 나오는 제한 기준을 승인한 일은 당시 기록에 있다. 서버와 화면 구현에는 AI 작업이 함께 기록돼 있어, 코드 작성·병합·배포를 모두 혼자 했다고 하지 않는다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">새 상자는 이렇게 움직였다. 단추를 누르면 상자는 먼저 자리표를 끊어 주었다. 이번 판에 쓸 그림이 있는 곳만 일러 주고, 동전은 받지 않았으며 답도 내주지 않았다. 그림 두 장이 모두 준비된 뒤에야 시작하겠다는 말이 상자에 닿았다. 상자는 그때 동전을 받고, 답과 모래시계를 내놓았다. 그림이 오지 않으면 시작하겠다는 말도 가지 않으니, 동전을 받을 일도 생기지 않게 짠 것이다.</p>
+<aside class="gloss"><b>곁주</b>자리표는 예약, 모래시계는 제한시간이다. 휴대폰이 원본과 바뀐 그림을 모두 준비해 시작을 요청하면, 서버는 그때 도전권을 차감하고 정답 위치와 제한시간을 보낸다.</aside>
+
+<figure class="plate">
+  <svg viewBox="0 0 440 250" role="img" aria-label="동전을 받는 순서의 도면. 예전에는 단추를 누르면 동전을 받고 나서 그림을 가져왔다. 지금은 단추를 누르면 자리표를 끊고, 그림을 가져온 뒤에 동전을 받는다.">
+    <text class="q" x="20" y="28">예전</text>
+    <text class="q" x="20" y="151">지금</text>
+    <path class="p" d="M20 48h76v44H20ZM182 48h76v44h-76ZM344 48h76v44h-76Z"/>
+    <path class="p" d="M20 168h76v44H20ZM128 168h76v44h-76ZM236 168h76v44h-76ZM344 168h76v44h-76Z"/>
+    <path class="g" d="M182 48h76v44h-76ZM344 168h76v44h-76Z"/>
+    <path class="w" d="M100 70h76M169 65l8 5l-8 5M262 70h76M331 65l8 5l-8 5"/>
+    <path class="w" d="M100 190h22M115 185l8 5l-8 5M208 190h22M223 185l8 5l-8 5M316 190h22M331 185l8 5l-8 5"/>
+    <text x="58" y="75" text-anchor="middle">단추</text><text x="220" y="75" text-anchor="middle">동전</text><text x="382" y="75" text-anchor="middle">그림</text>
+    <text x="58" y="195" text-anchor="middle">단추</text><text x="166" y="195" text-anchor="middle">자리표</text><text x="274" y="195" text-anchor="middle">그림</text><text x="382" y="195" text-anchor="middle">동전</text>
+    <path class="w f" d="M20 123h400"/>
+    <text x="420" y="112" text-anchor="end">오지 않아도 동전은 이미 줄었다</text>
+    <text x="274" y="236" text-anchor="middle">오지 않으면 여기서 멈춘다</text>
+  </svg>
+  <figcaption>동전을 받는 순서. 붉은 칸이 동전을 받는 때다. 예전에는 그림이 오지 않아도 동전이 이미 줄어 있었다.</figcaption>
+</figure>
+
+<p>자리표가 공짜라면 마음에 드는 그림이 나올 때까지 자꾸 끊을 수도 있다. 그래서 자리표에 기한을 두고, 한 사람이 하나만 지니게 하고, 끊는 잦기에도 끝을 두었다.</p>
+<aside class="gloss"><b>곁주</b>예약은 120초 동안만 유효하고, 한 사람이 한 개만 가질 수 있으며, 1분에 10번까지만 요청할 수 있다.</aside>
+
+<p>시작하겠다는 말은 닿았는데 돌아오는 대답이 사라질 수도 있다. 상자는 동전을 받았건만 놀이꾼은 모르고 다시 누른다. 그래서 같은 자리표로 다시 말하면, 상자는 동전을 또 받지 않고 이미 만든 판을 그대로 내주었다. 동전을 받는 일과 판을 만드는 일과 시작했다고 적는 일은 한 매듭으로 묶었다. 셋이 다 되거나, 셋이 다 안 되거나였다.</p>
+<aside class="gloss"><b>곁주</b>같은 요청을 여러 번 보내도 한 번만 처리하는 것을 멱등성, 셋을 한 묶음으로 저장하는 것을 트랜잭션이라 한다. 도전권만 줄고 판은 없는 상태가 남지 않게 하려는 것이다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">그날 저녁, 새 상자가 시험하는 마당에 놓였다. 누구인지 밝히지 않은 이의 말은 상자가 물리쳤다. 그러나 놀이패를 대고 들어가 손으로 눌러 보는 일은 하지 못했다. 그림을 막아 놓고 동전이 그대로인지 보는 일은 계획에만 적혀 있었다. 나누어 해 본 시험은 맞았으나, 통째로 해 본 시험에는 어긋난 것이 남아 있었다. 확인하지 못한 길은 못 했다고 적어 두어야 다음에 채울 수 있다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>요청 경로 시험 54/54, 저장소 시험 163/163, 화면 관련 시험 110/110이 통과한 기록이 있다. 그러나 전체 시험은 3,353건 중 21건이 실패로 함께 적혀 있으므로 전체 통과라고 하지 않는다. 인계 기록에는 NFC 로그인이 필요해 손검증을 하지 못했다고 적혀 있다. 같은 날 정오에 확인한 정상 한 판은 이 변경 전의 일이라 이 빈칸을 채우지 못한다.</aside>
+
+<p>새 상자가 모든 것을 막는 것도 아니다. 판이 열린 뒤에 자리를 뜨면 동전은 줄어든 채로 남는다. 예전에 잃은 동전이 저절로 돌아오지도 않았다. 답을 감추어도 그림 두 장을 견주면 짐작할 수는 있다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>실패 안내는 팝업으로 나오며, 화면 안에 다시 시도 버튼을 두는 계획은 시안 검수가 필요해 보류했다. 옛 화면과 맞추기 위해 예전 시작 경로도 남아 있다. 그림이 오지 않은 네트워크 원인과, 손실이 얼마나 줄었는지는 확정하지 못했다.</aside>
+
+<div class="closing">
+<p>이 상자에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>돌려줄 길을 찾기 전에, 늦게 받을 길을 찾으라.</li>
+  <li>같은 부탁을 두 번 받아도 결과는 한 번이어야 한다.</li>
+  <li>만들었다는 것과 손으로 확인했다는 것은 다르다.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/hidden-catch/reserve-before-charge/">이 이야기의 실제 기록</a><small>경력 해설집, 게임 그림을 준비한 뒤 도전권을 차감하도록 순서 바꾸기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/4-4/#end"><small>앞</small>심판의 자리</a><a class="on" href="/career-explained/book/4-6/"><small>다음</small>한 판을 끝까지 걷다</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>

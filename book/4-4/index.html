@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="로그인·게임 정산·카드 발급에는 서로 다른 기준이 필요했습니다. 서버의 확인과 상품 기본값, 이미 발급한 카드의 보존을 설명합니다.">
+<title>심판의 자리 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/4-3/">
+<link rel="next" href="/career-explained/book/4-5/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section id="chapter" data-head="제4권 제4장 · 심판의 자리">
+<h1><small>제4권 제4장</small>심판의 자리</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>게임의 점수와 포인트를 휴대폰 브라우저가 계산해 보냈고, 서버는 그 숫자를 받았다. 별점과 다음 판을 열 수 있는지도 휴대폰 안에만 있었다.</dd></div>
+  <div><dt>한 일</dt><dd>서버·관리자 웹을 중심으로 담당했다. 결과는 서버가 계산하고, 이미 발급한 카드의 횟수는 나중에 바뀌지 않게 했다. 협업자의 화면과 AI의 구현이 함께 있다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>휴대폰 한 대에서 판을 시작하고, 강제로 실패시킨 뒤에도 로그인이 유지된 기록이 있다. 서버 시계가 늦을 때와 72시간 유지는 확인하지 않았다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/4-4.webp" width="1200" height="800" alt="높은 단에 앉아 주판으로 셈하는 심판에게 선수가 산가지 묶음을 올려 바친다. 점수판은 바닥에 내려놓았고, 허리에는 놀이패가 매달려 있다."></figure>
+
+<p class="drop">그림 짓는 도시에는 놀이마당도 있었다. 두 그림을 놓고 다른 곳을 찾는 놀이였고, 결과에 따라 상을 받았다. 그런데 이 마당에서는 선수가 제 점수를 스스로 적어 냈다. 심판은 그 숫자를 받아 적었다. 대부분 바르게 적는다 해도, 그 점수를 믿고 상을 주기는 어려웠다. 별을 얼마나 땄는지, 다음 판을 열 수 있는지도 선수의 주머니 속에만 적혀 있었다.</p>
+<aside class="gloss"><b>곁주</b>놀이마당은 틀린그림찾기 웹 게임, 선수는 휴대폰 브라우저, 심판은 서버, 상은 포인트다. 별점과 다음 판을 열 수 있는지도 휴대폰 안에만 적혀 있어, 기기를 바꾸거나 저장 정보를 지우면 진행 상황을 잃을 수 있었다.</aside>
+
+<p>케이가 맡은 것은 심판의 자리와 마당의 살림이었다. 그 일에는 다른 이들이 지은 것과 길동무가 지은 것이 함께 섞여 있었다.</p>
+<aside class="gloss" data-kind="role"><b>곁주</b>길동무는 AI 개발 도구다. 케이는 서버·관리자 웹을 중심으로 담당했다(본인 확인). 협업자가 만든 회원·인증 기능과 화면, AI의 구현·시험·배포 기록이 함께 있으므로 개별 코드 작성과 검증을 모두 혼자 했다고 하지 않는다. 8월부터 10월까지의 여러 작업을 묶은 이야기이며 한 번에 배포한 것도 아니다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">심판은 먼저 누가 왔는지를 확인했다. 온 이의 말만 듣지 않고, 신분패를 내준 곳에 직접 물었다. 셈도 심판이 맡았다. 선수는 점수 대신 셈에 쓸 기록을 건넸고, 심판은 제 시계와 정답 자리를 놓고 승패와 별과 상을 매겼다. 점수를 매기는 규칙은 그대로 두었다. 셈하는 자리가 바뀌었다고 받는 상까지 달라져서는 안 되었기 때문이다. 걸어온 자취도 이제 선수의 주머니가 아니라 온 이의 이름을 따라다녔다.</p>
+<aside class="gloss"><b>곁주</b>카카오 로그인에서는 서버가 카카오와 직접 통신해 이용자를 확인한다. 서버는 그 판의 주인이 맞는지 확인하고, 서버의 시계·정답 위치·클릭 기록으로 결과를 계산한다. 별점과 다음 판을 열 조건도 서버에서 확인해 진행 상황이 계정을 따라간다.</aside>
+
+<p>마당에 드는 이는 놀이패를 지녔고, 패마다 놀 수 있는 횟수가 있었다. 열 번 놀 수 있는 패를 이미 건넸는데 나중에 다섯 번으로 규칙을 바꾸었다고 하자. 먼저 받은 이의 패까지 다섯 번이 되어서는 안 된다. 그래서 횟수를 패마다 따로 새겨 두었다. 패를 내줄 때마다 손으로 적어 넣던 횟수도, 무슨 패인지만 고르면 미리 정한 값이 나오게 했다. 내주기 직전에는 횟수를 다시 읽어, 내주는 이가 본 값과 다르면 손을 멈추게 했다.</p>
+<aside class="gloss"><b>곁주</b>놀이패는 NFC 카드다. 열 번과 다섯 번은 이해를 돕는 예시다. 상품마다 기본 횟수를 등록해 두고 발급할 때 상품만 고르게 했으며, 같은 상품으로 카드를 다시 저장해도 이미 발급한 카드의 횟수는 덮어쓰지 않는다. 카드 주소의 코드도 짐작하기 어려운 무작위 값으로 바꾸었다. 발급 직전의 비교가 모든 동시 변경을 막는다는 보장은 없다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">시월에는 이상한 일이 있었다. 방금 든 이가 기한이 지났다며 쫓겨날 수 있었다. 까닭은 시계였다. 들어온 때를 적는 시계와 그것을 살피는 시계가 서로 달랐다. 심판의 시계가 조금 늦으면, 방금 적힌 때가 아직 오지 않은 때로 보였다. 심판은 앞날에서 온 이를 들이지 않았다. 그래서 오 분 안쪽으로 앞선 때는 받아 주게 했다.</p>
+<aside class="gloss"><b>곁주</b>로그인 시각은 인증 서비스의 시계로 찍히고, 확인은 게임 서버의 시계로 한다. 5분 이내로 앞선 시각은 받아 주되, 로그인한 뒤 72시간 동안 유지된다는 팀의 약속은 그대로 두었다.</aside>
+
+<p>시월의 어느 날, 시험 삼아 손님을 들여 판을 시작하고 일부러 지게 했다. 판을 잃은 뒤에도 손님은 쫓겨나지 않았다. 그러나 그때 손님의 시계와 심판의 시계는 맞아 있었다. 심판의 시계가 늦은 날에도 그러한지는 확인하지 못했다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>10월 14일 Fold5 휴대폰에서 심의용 게스트로 로그인해 확인한 기록이며, 그때 휴대폰과 서버 시계는 맞아 있었다. 서버 시계가 늦은 상황, 72시간이 실제로 지난 경우, 로그인 4종 전체는 확인하지 않았다. 그날 앞선 작업은 시험 하나를 고친 뒤 전체 시험을 다시 돌리지 않았고, 일부 푸시 보류와 아이폰 점검 제외는 본인이 정했다. 같은 날 관리자 발행 오류도 제보했으나, 제보했다는 기록은 해결됐다는 근거가 아니다. 잘못 발급한 카드가 얼마나 줄었는지는 재지 않았고, 전체 보안을 입증한 것도 아니다. 관련 코드는 개발 작업 브랜치에 있는 것으로 조회됐으며, 지금 운영 중인지와는 구분한다.</aside>
+
+<div class="closing">
+<p>이 마당에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>상이 걸린 셈은 상을 받을 이에게 맡기지 말라.</li>
+  <li>규칙은 앞날의 것이고, 이미 건넨 것은 약속이다.</li>
+  <li>시계는 서로 다르다고 생각하라.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/hidden-catch/server-decisions/">이 이야기의 실제 기록</a><small>경력 해설집, 이용자와 보상을 서버에서 확인하고 발급 카드 값 지키기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/4-3/#end"><small>앞</small>사라진 마침표</a><a class="on" href="/career-explained/book/4-5/"><small>다음</small>동전은 나중에</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>
