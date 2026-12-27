@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="1차 심사의 다섯 과락 항목을 출발점으로 공통 색상·화살표 설명·페이지 안내의 구현과 시험 범위를 살펴봅니다.">
+<title>흐린 글자와 이름 없는 화살표 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/2-1/">
+<link rel="next" href="/career-explained/book/2-3/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section id="chapter" data-head="제2권 제2장 · 흐린 글자와 이름 없는 화살표">
+<h1><small>제2권 제2장</small>흐린 글자와 이름 없는 화살표</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>재난 안전 앱이 접근성 심사에서 Android 94.72%, iOS 93.89%를 받고도 부적합이었다. 다섯 항목이 기준인 95%에 못 미쳤다.</dd></div>
+  <div><dt>한 일</dt><dd>글자색을 진하게 하고, 화살표에 이름과 쓰는 법을 붙이고, 몇 번째 문자인지 알려 주게 한 변화가 보관 코드에 남아 있다. 접근성 대응은 이력서에 본인 경험으로 적혀 있다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>바뀐 코드와 이를 살피는 시험 코드를 확인했다. 시험은 실행하지 않았고, 다섯 항목이 모두 풀렸는지와 재심사 결과는 확인하지 못했다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/2-2.webp" width="1200" height="800" fetchpriority="low" alt="안개 낀 산길에서 봇짐을 진 나그네가 높은 길표지를 올려다본다. 길표지에는 이름 없이 화살표만 그려져 있다."></figure>
+
+<p class="drop">재난을 알리는 봉화 아래에는 길표지가 늘어서 있었다. 무슨 일이 닥쳤는지, 어떻게 몸을 지켜야 하는지를 알려 주는 길표지였다. 그런데 어떤 글자는 바탕과 빛깔이 비슷해 잘 보이지 않는 이들이 있었다. 길표지를 눈으로 볼 수 없어, 읽어 주는 이의 목소리로 길을 아는 이들도 있었다. 화살표가 무엇을 넘기는지 일러 줄 말이 없다면, 화살표는 거기 있어도 그들에게는 없는 것과 다르지 않았다.</p>
+<aside class="gloss"><b>곁주</b>안전디딤돌의 화면 이야기다. 읽어 주는 이는 화면을 소리로 읽어 주는 스크린 리더다. 보는 방법과 조작하는 방법이 달라도 쓸 수 있게 하는 조건을 접근성이라고 한다.</aside>
+
+<p>여름에 이 길표지들이 심사를 받았다. 점수는 아흔넷 안팎이었다. 그러나 낙방이었다. 과목 하나라도 아흔다섯에 못 미치면 온 점수가 얼마든 떨어지는 법이었는데, 다섯 과목이 그러했다.</p>
+<dl class="answers">
+  <div><dt>그림의 뜻을 소리로 알 수 있는가</dt><dd>스무 곳 가운데 열두 곳에서만 그러했다.</dd></div>
+  <div><dt>빛깔을 가리지 못해도 알 수 있는가</dt><dd>열여덟 곳에서 그러했다.</dd></div>
+  <div><dt>글자가 바탕에서 잘 보이는가</dt><dd>열여덟 곳에서 그러했다.</dd></div>
+  <div><dt>읽어 주는 자리가 제대로 옮겨 가는가</dt><dd>한쪽 심사에서는 열여덟 곳, 다른 쪽 심사에서는 열다섯 곳이었다.</dd></div>
+  <div><dt>무엇을 적어 넣을지 알 수 있는가</dt><dd>열여섯 곳에서 그러했다.</dd></div>
+</dl>
+<aside class="gloss"><b>곁주</b>2025년 8월 4일부터 6일까지 Android와 iOS에서 각각 20개 화면을 심사받았다. 과목은 차례로 대체 텍스트, 색에 무관한 인식, 명도 대비, 초점, 입력 도움이다. 초점은 Android가 18개, iOS가 15개 화면이었다. 모두 고치기 전의 값이다.</aside>
+<aside class="gloss" data-kind="role"><b>곁주</b>접근성 대응은 이력서에 본인 경험으로 적혀 있고, 두 앱의 Flutter 전환을 단독으로 수행한 것은 본인이 확인했다. 어떤 문제를 직접 분석하고 고치고 시험했는지, AI와 어떻게 나누었는지는 아직 확인하지 못했다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">남아 있는 길표지에는 바뀐 자국이 있다. 먼저 흐린 글자다. 여러 길표지가 함께 쓰는 연한 잿빛이 더 진해졌다. 빛깔을 한곳에서 정해 두었으므로, 그 빛깔을 쓰는 길표지가 함께 바뀌었다. 그다음은 화살표다. 화살표는 제가 어디로 데려가는지와 어떻게 눌러야 하는지를 일러 줄 말을 얻었다. 맨 앞자리에서는 여기가 처음이라고 알리고, 눌리지도 않게 했다. 눈으로 훑어 아는 것을 소리로 듣는 이에게도 전하려는 것이었다.</p>
+<aside class="gloss"><b>곁주</b>연한 글자색이 #999999에서 #757575로 바뀌어, 흰 배경에서 계산한 대비가 약 2.85:1에서 약 4.61:1이 되었다. 1:1이면 똑같은 색이고 숫자가 클수록 잘 보인다. 화살표에는 “이전 행동요령 카테고리로 이동”이라는 이름과 두 번 탭하라는 안내, 지금 쓸 수 있는지를 붙였다.</aside>
+
+<p>마지막은 차례였다. 재난 문자가 셋 있을 때 두 번째로 넘기면, 아래에 찍힌 점도 읽어 주는 말도 두 번째라고 해야 한다. 서로 다른 말을 하면 듣는 이는 길을 잃는다. 그래서 바뀐 자리를 한 번 적어 두고, 점과 말이 모두 그것을 보게 이어 놓았다.</p>
+<aside class="gloss"><b>곁주</b>코드에서 확인한 연결이며, 실제 휴대폰에서 읽어 준 결과는 아니다. 페이지 시험은 “현재 2번째, 총 3개”라는 안내가 만들어지는지 보도록 작성돼 있다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">그러나 고친 곳과 짚인 곳을 나란히 놓으면 어긋난 데가 있다. 심사에서 흐리다고 짚은 것은 주황빛 제목과 폭염을 알리는 표시였다. 진해진 것은 잿빛 글자였다. 잿빛이 잘 보이게 되었다고 주황빛까지 풀렸다고 말할 수는 없다. 화살표가 말을 얻었다고 해서, 읽어 주는 이가 그것을 누르는 것으로 알아보고 누를 수 있는지도 아직 알지 못한다. 그것은 손에 쥔 휴대폰에서 들어 보아야 한다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>주황색 제목은 2.7:1, 폭염 표시는 2.6:1로 지적받았다. 시험은 이번에 실행하지 않았고, 이름에 ‘모든 색상’이라고 적힌 시험도 코드에 나열한 조합만 본다. 행동요령 요소에는 button: false가 지정돼 있어 휴대폰에서 확인해야 한다. 다섯 과락 항목이 모두 해결됐는지, 재심사를 통과했는지는 확인하지 못했다. 보관 코드의 날짜만으로는 실제로 고치거나 배포한 날을 알 수 없고, 저장소의 접근성 문서도 완료 보고가 아니라 수정 계획이다.</aside>
+
+<div class="closing">
+<p>이 길에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>평균은 막힌 이를 숨긴다.</li>
+  <li>눈으로 아는 것은 소리로도 알리라.</li>
+  <li>고친 곳과 짚인 곳이 같은지 보라.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/disaster-safety/safekorea-accessibility/">이 이야기의 실제 기록</a><small>경력 해설집, 재난 정보를 읽고 조작하는 접근성 보완하기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/2-1/#end"><small>앞</small>두 말을 하나로 적다</a><a class="on" href="/career-explained/book/2-3/"><small>다음</small>아흔다섯 점의 낙방</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="분류가 있는데도 선택 창은 비어 보였습니다. 불러오는 중·실패·빈 목록을 구분하고 선택한 값을 저장까지 연결했습니다.">
+<title>비어 보이는 서랍 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/5-1/">
+<link rel="next" href="/career-explained/book/5-3/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section id="chapter" data-head="제5권 제2장 · 비어 보이는 서랍">
+<h1><small>제5권 제2장</small>비어 보이는 서랍</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>개인 프로젝트인 링크 저장 앱에서, 분류를 만들어 두었는데도 분류를 고르는 창에는 ‘없음’ 하나만 보였다. 분류 탭에 들렀다 오면 제대로 나왔다.</dd></div>
+  <div><dt>한 일</dt><dd>창이 열린 뒤에도 목록을 계속 지켜보게 하고, 받는 중·실패·정말 없음을 나누어 보여 주었다. 링크를 저장하는 화면에서도 같은 창을 쓰게 했다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>내부 테스트 버전을 직접 쓰면서 선택 창이 잘 동작하는 것을 확인했다. 한 번에 20개씩 받는 첫 묶음 밖의 분류는 창 안에서 더 찾을 수 없다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/5-2.webp" width="1200" height="800" fetchpriority="low" alt="작은 서랍이 빼곡한 서랍장 앞에서 누군가 허리를 굽혀 반쯤 열린 서랍 속을 들여다본다. 서랍 속은 어두워 보이지 않는다."></figure>
+
+<p class="drop">숲가의 집에는 적어 둔 것을 나누어 넣는 서랍이 있었다. 배울 것은 배울 것끼리, 떠날 곳은 떠날 곳끼리 넣었다. 어느 날 케이는 적어 둔 것을 다른 서랍으로 옮기려고 서랍장을 열었다. 서랍을 분명히 만들어 두었는데, 보이는 것은 ‘없음’이라는 이름표 하나뿐이었다. 더 이상한 일이 있었다. 서랍들을 모아 둔 방에 들렀다 나와 다시 열면, 그때는 서랍이 제대로 보였다. 케이는 까닭을 찾아 나섰다. 고치는 일에는 이번에도 길동무가 함께했다.</p>
+<aside class="gloss" data-kind="role"><b>곁주</b>길동무는 AI 개발 도구 Claude다. 분석·설계·구현·테스트·실기기 확인은 본인이 담당했고(본인 확인), 코드 작성에는 Claude가 함께 참여했다. 어떤 코드와 시험을 AI가 썼는지는 따로 확인하지 않았다.</aside>
+<aside class="gloss"><b>곁주</b>앞 장과 같은 앱 LinkNote의 이야기다. 서랍은 링크를 묶는 분류(컬렉션), 서랍장은 분류를 고르는 선택 창이다. 2026년 7월 29일에 발견했다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">서랍은 먼 창고에서 실려 왔다. 실려 오는 동안에도 집은 멈추지 않았으므로, 서랍장이 서랍보다 먼저 열릴 수 있었다. 그런데 서랍장은 열리는 순간 한 번만 들여다보았다. 그때 서랍이 와 있으면 제대로 보였다. 아직 오는 중이면 아무것도 없다고 여겼고, 잠시 뒤 서랍이 닿아도 다시 보지 않았다. 실어 오다 탈이 나도 비어 있는 것처럼 보였다. 아직 오지 않은 것과 본래 없는 것을 가리지 못한 것이다.</p>
+<aside class="gloss"><b>곁주</b>분류 목록은 서버에서 받아 온다. 분류 탭을 먼저 보고 오면 목록을 미리 받아 둔 뒤라 정상으로 보였다. 서버의 분류가 지워진 것은 아니다.</aside>
+
+<p>고칠 길은 셋이었다. 서랍이 다 올 때까지 기다렸다가 여는 길은, 기다리는 동안 열어 달라고 해도 서랍장이 아무 대답을 하지 않는다. 온 서랍을 치우지 않고 늘 두는 길은, 탈이 난 것과 본래 빈 것을 여전히 가리지 못한다. 케이는 바로 열되, 연 뒤에도 계속 지켜보는 길을 골랐다. 이제 서랍장은 때에 따라 다른 말을 했다.</p>
+<dl class="answers">
+  <div><dt>오는 중이다</dt><dd>기다리는 표시를 보이다가, 서랍이 닿으면 바로 내보인다.</dd></div>
+  <div><dt>가져오지 못했다</dt><dd>못했다고 말하고, 다시 해 볼 길을 준다.</dd></div>
+  <div><dt>정말 없다</dt><dd>제대로 다녀왔는데 서랍이 하나도 없을 때에만 그렇게 말한다.</dd></div>
+</dl>
+<aside class="gloss"><b>곁주</b>세 방법의 비교는 7월 29일 계획서에 남아 있다. 고른 방법은 창 안에서 상태마다 다른 화면과 [다시 시도]를 직접 다뤄야 하는 대가가 있었다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">서랍장을 고치고 나니 다른 불편이 보였다. 주소를 처음 적는 방에는 서랍장이 없었다. 일단 적어 두고 나와서 다시 옮겨야 했다. 이튿날 그 방에도 서랍장을 놓았다. 그러자 생각할 것이 생겼다. 서랍장을 열고 ‘없음’을 고르는 이가 있고, 아무것도 고르지 않고 닫는 이가 있다. 겉으로는 둘 다 고른 서랍이 없다. 그러나 앞사람은 서랍에서 빼 달라는 것이고, 뒷사람은 그대로 두라는 것이다. 그래서 대답을 봉투에 담게 했다. 봉투가 없으면 그냥 닫은 것이고, 봉투가 있는데 속이 비었으면 ‘없음’을 고른 것이다.</p>
+<aside class="gloss"><b>곁주</b>7월 30일에 링크 추가·편집 화면에서도 같은 선택 창을 쓰게 했다. 저장 기능은 이미 분류를 함께 저장할 수 있었고, 고르는 화면과의 연결이 빠져 있었다. 편집 중인 분류를 받은 목록에서 찾지 못해도 지우지 않고 그대로 둔다. 창 안에서 새 분류를 만드는 기능은 이번 범위에서 뺐다.</aside>
+
+<p>서랍장은 이제 늦게 온 서랍도 알아서 내보인다. 그러나 한 번에 실어 오는 서랍은 스무 개다. 그 밖의 서랍을 더 찾아 나서는 길은 서랍장 안에 없다. 옮기는 수고가 얼마나 줄었는지도 재어 보지 않았다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>7월 30일 기록에는 자동 시험 714개 통과(새로 추가한 시험 13개 포함)가 남아 있다. 2026년 10월 8일에는 내부 테스트 버전을 직접 쓰면서 선택 창이 잘 동작하는 것을 확인했다. 본인이 써 본 결과이며, 지금 설치된 버전과 모든 점검 항목을 다시 시험한 결과는 아니다. 계획에 적은 손으로 하는 점검 8개 항목은 하나씩 체크해 두지 않았다.</aside>
+
+<div class="closing">
+<p>이 서랍장에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>아직 모른다는 말과 없다는 말은 다르다.</li>
+  <li>고르지 않은 것과 없음을 고른 것은 다르다.</li>
+  <li>바뀔 수 있는 것은 계속 지켜보라.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/linknote/collection-picker/">이 이야기의 실제 기록</a><small>경력 해설집, 있는데도 비어 보이는 목록 바로잡기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/5-1/#end"><small>앞</small>문 앞에서 버려진 쪽지</a><a class="on" href="/career-explained/book/5-3/"><small>다음</small>쓰다 만 일기</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>

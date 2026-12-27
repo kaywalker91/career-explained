@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="두 운영체제의 화면을 공통 코드로 옮기면서, 조회 중·성공·실패 상태와 데이터 전달의 역할을 정리한 구조를 설명합니다.">
+<title>두 말을 하나로 적다 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/1-2/">
+<link rel="next" href="/career-explained/book/2-2/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section class="part" data-side="left" data-head=""><svg class="device large" viewBox="-104 -104 208 208" aria-hidden="true"><path class="frame" d="M0 -101L101 0L0 101L-101 0Z"/><path class="frame thin" d="M0 -93L93 0L0 93L-93 0Z"/><circle class="frame thin" r="64"/><g transform="rotate(0.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><g transform="rotate(120.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><g transform="rotate(240.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><circle class="dot" r="2.6" cx="67.5" cy="-39.0"/><circle class="dot" r="2.6" cx="0.0" cy="78.0"/><circle class="dot" r="2.6" cx="-67.5" cy="-39.0"/><circle class="core" r="7"/></svg><p class="part-name"><small>제2권</small>봉화의 산줄기</p><figure class="part-art"><img src="/career-explained/book/assets/art/part-2.webp" width="1200" height="800" fetchpriority="low" alt="산줄기 위의 봉화대에서 불꽃이 타오르고, 먼 산등성이의 봉화대에서는 연기가 오른다."></figure><p>시선아이티에서 겪은 세 가지 일</p></section>
+<section id="chapter" data-head="제2권 제1장 · 두 말을 하나로 적다">
+<h1><small>제1장</small>두 말을 하나로 적다</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>Android와 iOS에 같은 화면을 따로 만들던 재난 안전 앱을 하나의 코드로 옮겨야 했다. 옮기는 동안 기존 데이터를 맞춰 갱신하는 문제가 자주 생겼다고 당시 이력서에 적혀 있다.</dd></div>
+  <div><dt>한 일</dt><dd>두 앱의 Flutter 앱 부분 전환을 혼자 수행했다. 최신 상태를 한곳에 모아 보여 주는 역할과 정보를 가져오는 역할을 나누었다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>화면이 위치와 조회 상태를 따라 바뀌도록 이어진 것을 보관된 코드에서 확인했다. 화면이 어긋나던 문제가 얼마나 줄었는지는 확인하지 못했다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/2-1.webp" width="1200" height="800" fetchpriority="low" alt="산 위의 봉화대가 보이는 마당에서 서기가 커다란 게시판에 종이를 붙인다. 양옆의 책상에는 낡은 서판이 놓여 있다."></figure>
+
+<p class="drop">산줄기 위에 봉화 둘이 있었다. 하나는 재난의 소식과 날씨와 몸을 피할 곳을 알리는 봉화였고, 다른 하나는 먼 나라 말을 쓰는 이들에게 안전한 길을 일러 주는 봉화였다. 그런데 봉화에 거는 글은 두 말로 적혀 있었다. 뜻은 같은데 말이 달라, 같은 글을 두 번 써야 했다. 케이는 두 봉화의 글을 한 말로 옮기는 일을 홀로 맡았다.</p>
+<aside class="gloss"><b>곁주</b>봉화 둘은 재난 문자·기상 정보·행동요령·대피시설을 확인하는 앱 안전디딤돌과, 한국에서 외국어를 쓰는 사람에게 안전 정보를 안내하는 별도의 앱 이머전시레디다. 두 말은 Android용과 iOS용으로 따로 만든 코드이고, 한 말은 Flutter다.</aside>
+<aside class="gloss" data-kind="role"><b>곁주</b>케이는 두 앱의 Flutter 앱 부분 전환을 단독으로 수행했다(본인 확인). 개별 시험·배포와 AI 활용 여부, 서버 등 앱 밖의 일을 누가 했는지는 아직 확인하지 못했다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">말을 하나로 합친다고 소식까지 저절로 따라오지는 않았다. 길손이 봉화 아래에 서서 제 동네의 날씨를 묻는다고 하자. 먼저 길손이 어디에 섰는지를 알아야 하고, 그다음에 그 동네의 날씨를 받아 와야 한다. 어느 쪽이나 시간이 걸린다. 그동안 길손은 무엇을 보고 있어야 하는가. 날씨가 도착했는데도 걸린 글이 그대로라면 어찌 되는가.</p>
+<aside class="gloss"><b>곁주</b>이해를 돕기 위한 예시다. 당시 이력서에는 따로 만든 앱을 하나의 코드로 옮기는 동안 기존 데이터를 맞춰 갱신하는 문제가 자주 생겼다고 적혀 있다.</aside>
+
+<p>그래서 일을 나누었다. 게시판을 세우고 심부름꾼을 두었다. 가장 새로운 소식은 게시판에 붙이고, 소식이 필요한 자리는 판을 바라보다가 글이 바뀌면 스스로 제 글을 고쳐 적었다. 날씨를 알아 오라는 부탁은 심부름꾼이 받았다. 먼 곳에 물어볼지 곳간에 적어 둔 것을 쓸지도 심부름꾼이 골랐다. 부탁한 쪽은 그 소식이 어디서 왔는지 몰라도 되었다.</p>
+<p>게시판에는 소식만 붙지 않았다. 지금 찾는 중인지, 전에 적어 둔 것이 있는지, 얻지 못했는지도 함께 알아야 했다. 그 사정을 알아야 길손에게 알맞은 글을 보여 줄 수 있기 때문이다.</p>
+<aside class="gloss"><b>곁주</b>게시판은 Riverpod의 Provider, 심부름꾼은 Repository다. 찾는 중인지 실패했는지 같은 사정은 ‘상태’라고 부른다. 부탁하면 게시판이 바뀌고 그에 따라 화면이 다시 그려지는 한 방향의 흐름이다. 대신 누가 무엇을 구독하는지, 저장해 둔 정보를 언제 새것으로 바꿀지를 관리해야 한다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">케이가 그 산줄기에서 일하던 때의 판이 지금도 남아 있다. 길손이 선 곳을 알면 그곳을 적는다. 모르면 전에 적어 둔 곳을 적는다. 둘 다 없고 아직 찾는 중이면, 찾는 중이라고 적는다. 그것도 아니면 미리 정해 둔 고을의 이름을 적는다. 벌써 찾으러 나선 이가 있는데 또 부탁이 들어오면, 새로 사람을 보내지 않고 같은 답을 함께 기다린다. 그러니 판에 고을 이름이 보인다고 해서 길손이 선 곳을 방금 알아냈다는 뜻은 아니었다.</p>
+<aside class="gloss"><b>곁주</b>재직 중이던 2025년 8월 4일 보관본의 날씨 화면이다. 지금 위치, 저장한 위치, “위치 확인 중...”, 기본값인 서울특별시 중구의 차례로 고른다. 강제로 새로 고칠 때는 함께 기다리지 않는다.</aside>
+
+<p>케이가 산줄기를 떠난 뒤에 보관된 판은 더 또렷하다. 부탁을 받으면 찾는 중이라고 먼저 붙이고, 답이 오면 얻었다거나 얻지 못했다고 바꾸어 붙인다. 그러나 그것은 떠난 뒤의 모습이다. 머물던 때에 다 이루어 놓았다고 적지 않는다. 틈도 남아 있었다. 재난 문자를 얻지 못했거나 알릴 문자가 없으면 그 자리를 통째로 가렸다. 얻지 못했다는 사실은 길손에게 전해지지 않았다. 새로 고침을 눌러도 먼 곳에서 답이 없으면, 심부름꾼은 마지막에 적어 둔 소식이라도 가져왔다. 새것을 달라고 했다고 꼭 새것이 오는 것은 아니었다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>뒤의 판은 2026년 1월 11일 보관본으로 퇴사한 뒤의 코드다. 구체적인 코드는 안전디딤돌에서 확인했으며, 이머전시레디도 똑같다고 합치지 않는다. 하나의 코드로 합치고 상태 흐름을 단순하게 만들었다는 내용은 이력서 기록이다. 화면이 어긋나던 문제가 얼마나 줄었는지, 어느 버전을 언제 출시했는지는 확인하지 못했다. 이력서의 효율·버그·개발 속도 수치는 비교 기간과 측정 자료가 없어 옮기지 않았다. 이 글은 앱을 다시 빌드하거나 시험하지 않고 코드와 기록을 대조해 썼다.</aside>
+
+<div class="closing">
+<p>이 봉화에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>말을 합치는 일과 소식을 잇는 일은 다르다.</li>
+  <li>소식만 적지 말고 사정도 함께 적으라.</li>
+  <li>눈앞의 소식이 언제 것인지 물으라.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/disaster-safety/flutter-state/">이 이야기의 실제 기록</a><small>경력 해설집, 앱 화면 전환과 데이터 갱신을 함께 정리하기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/1-2/#end"><small>앞</small>다음에 올 이를 위한 지도</a><a class="on" href="/career-explained/book/2-2/"><small>다음</small>흐린 글자와 이름 없는 화살표</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>

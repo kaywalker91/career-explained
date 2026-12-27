@@ -76,10 +76,10 @@ button { font: inherit; color: inherit; }
 .brief dt { flex: 0 0 6em; font: 400 1.07em/1.55 var(--title); color: var(--red); }
 .brief dd { flex: 1 1 13em; min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* 장 삽화: 바탕이 투명한 그림 하나를 밤에는 뒤집어 쓴다. 색상을 되돌려 붉은색은 붉게 남긴다 */
-.art-plate { margin-bottom: var(--s4); break-inside: avoid; }
-.art-plate img { display: block; width: 100%; height: auto; object-fit: contain; }
-.night .art-plate img { filter: invert(.88) hue-rotate(180deg) saturate(1.3); }
+/* 장 삽화와 권 표제 그림: 바탕이 투명한 그림 하나를 밤에는 뒤집어 쓴다. 색상을 되돌려 붉은색은 붉게 남긴다 */
+.art-plate, .part-art { margin-bottom: var(--s4); break-inside: avoid; }
+:is(.art-plate, .part-art) img { display: block; width: 100%; height: auto; object-fit: contain; }
+.night :is(.art-plate, .part-art) img { filter: invert(.88) hue-rotate(180deg) saturate(1.3); }
 
 .device { display: block; }
 .device .frame { fill: none; stroke: var(--green); stroke-width: 2; }
@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; }
 .device .vein { fill: var(--red); }
 .device.alt .leaf { fill: var(--red); } .device.alt .vein { fill: var(--green); }
 .device .dot, .device .core { fill: var(--red); }
-.device.large { width: min(64%, 260px); margin: 0 auto var(--s5); }
+.device.large { width: 72px; margin: 0 auto var(--s3); }
 
 /* 지도 */
 .lands { display: grid; gap: var(--s3); margin-top: var(--s4); }
@@ -120,15 +120,14 @@ button { font: inherit; color: inherit; }
 .toc-book li a b { color: var(--red); text-decoration: underline; text-underline-offset: .25em; }
 .toc-book li a:hover b { color: var(--ink); }
 
-/* 권 표제: 양면에서는 왼쪽 한 면, 그 밖에는 장 제목 위의 머리로 */
+/* 권 표제: 책장에서는 한 쪽을 따로 쓰고(양면이면 왼쪽), 스크롤에서는 장 제목 위의 머리로 */
 .part { text-align: center; }
-.part-name { font-size: 2.6rem; margin-bottom: var(--s3); }
+.part-name { font-size: 2.6rem; margin-bottom: var(--s4); }
 .flow .part p { text-indent: 0; text-align: center; word-break: keep-all; }
 .flow .part .part-name { font-family: var(--title); font-size: 2.6rem; }
-html:not(.two) .flow .part { padding-block: var(--s4) 0; }
-html:not(.two) .part .device { width: 72px; margin-bottom: var(--s2); }
-html:not(.two) .flow .part .part-name { font-size: 1.5rem; margin-bottom: 0; }
-html:not(.two) .flow .part + section { padding-top: var(--s4); border-top: 0; }
+html:not(.paged) .flow .part { padding-block: var(--s4) 0; }
+html:not(.paged) .flow .part .part-name { font-size: 1.5rem; margin-bottom: var(--s3); }
+html:not(.paged) .flow .part + section { padding-top: var(--s4); border-top: 0; }
 
 /* 네 가지 대답, 세 마디 */
 .answers { margin: var(--s3) 0; }
@@ -195,10 +194,8 @@ html:not(.js) .bar, html:not(.paged) :is(.hd, .ft, .edge, .turn) { display: none
 .paged .win { position: absolute; left: 0; top: var(--pt); width: 100%; height: var(--ch); overflow: clip; }
 .paged .flow { position: absolute; left: var(--pad); top: 0; width: var(--cw); height: var(--ch); columns: var(--cw) auto; column-gap: calc(var(--pad) * 2); column-fill: auto; }
 .paged .flow section { padding: 0; break-before: column; }
-.paged:not(.two) .flow .part { padding-block: 0 var(--s4); }
-.paged:not(.two) .flow .part + section { padding-top: 0; break-before: auto; }
-.paged .flow :is(.poem, .atlas), .paged.two .flow .part { height: var(--ch); }
-.paged.two .flow .part { display: flex; flex-direction: column; justify-content: center; }
+.paged .flow :is(.poem, .atlas, .part) { height: var(--ch); }
+.paged .flow .part { display: flex; flex-direction: column; justify-content: center; }
 .paged .atlas { display: flex; }
 .paged .map { max-height: var(--ch); }
 .paged .blank { break-before: column; height: var(--ch); }
@@ -259,5 +256,5 @@ html:not(.paged) :is(#prev, #next, .where) { display: none; }
   .cover, .paged .cover { position: relative !important; transform: none !important; visibility: visible !important; min-height: 0; height: 245mm; break-after: page; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .cover nav { display: none; }
   .map { max-height: 230mm !important; }
-  .art-plate img { filter: none !important; max-height: none !important; }
+  :is(.art-plate, .part-art) img { filter: none !important; max-height: none !important; }
 }

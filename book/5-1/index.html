@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="앱은 열렸는데 저장할 주소가 보이지 않았습니다. 주소를 지우는 시점과 화면 이동 순서를 바로잡은 과정을 살펴봅니다.">
+<title>문 앞에서 버려진 쪽지 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/4-9/">
+<link rel="next" href="/career-explained/book/5-2/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section class="part" data-side="left" data-head=""><svg class="device alt large" viewBox="-104 -104 208 208" aria-hidden="true"><path class="frame" d="M0 -101L101 0L0 101L-101 0Z"/><path class="frame thin" d="M0 -93L93 0L0 93L-93 0Z"/><circle class="frame thin" r="64"/><g transform="rotate(0.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><g transform="rotate(120.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><g transform="rotate(240.0)"><path class="leaf" d="M0 -9C15 -24 15 -46 0 -66C-15 -46 -15 -24 0 -9Z"/><path class="vein" d="M0 -9C15 -24 15 -46 0 -66Z"/></g><circle class="dot" r="2.6" cx="67.5" cy="-39.0"/><circle class="dot" r="2.6" cx="0.0" cy="78.0"/><circle class="dot" r="2.6" cx="-67.5" cy="-39.0"/><circle class="core" r="7"/></svg><p class="part-name"><small>제5권</small>숲가의 집</p><figure class="part-art"><img src="/career-explained/book/assets/art/part-5.webp" width="1200" height="800" fetchpriority="low" alt="숲 가장자리의 초가집 굴뚝에서 연기가 오른다. 앞마당에는 톱과 널빤지와 작은 의자가 놓여 있다."></figure><p>개인 프로젝트 두 앱에서 겪은 세 가지 일</p></section>
+<section id="chapter" data-head="제5권 제1장 · 문 앞에서 버려진 쪽지">
+<h1><small>제1장</small>문 앞에서 버려진 쪽지</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>개인 프로젝트인 링크 저장 앱에서, 다른 앱의 주소를 공유하면 앱만 열리고 저장할 입력 화면이 나오지 않았다. 주소도 보이지 않았다.</dd></div>
+  <div><dt>한 일</dt><dd>단계마다 값을 보여 주는 진단용 버전으로 주소를 잃는 곳을 찾았다. 주소를 버리는 때를 ‘갈 곳을 정했을 때’에서 ‘입력 화면이 받았을 때’로 옮겼다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>Android 내부 테스트 버전에서 YouTube 공유로 입력 화면이 열리고 저장된 기록이 있다. 다른 앱과 iOS, 모든 조합을 확인한 것은 아니다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/5-1.webp" width="1200" height="800" fetchpriority="low" alt="문간의 안내인이 갈 곳을 가리키면서 손에 든 쪽지를 버린다. 봇짐을 멘 손님은 문 앞에 서 있다."></figure>
+
+<p class="drop">숲가에 케이의 집이 있었다. 밖에서 만난 것의 주소를 적어 두었다가 나중에 다시 찾아보는 집이었다. 손님이 주소를 적은 쪽지를 들고 오면, 문간의 안내인이 적는 방으로 보내 주었다. 그런데 여름의 어느 날, 손님은 집 안에 들어섰으나 적는 방에는 닿지 못했다. 들고 온 쪽지는 어디에도 보이지 않았다. 케이는 쪽지가 사라진 자리를 찾아 나섰다. 고치는 일에는 길동무가 함께했다.</p>
+<aside class="gloss" data-kind="role"><b>곁주</b>길동무는 AI 개발 도구 Claude다. 원인 판단·구현·실기기 확인은 본인이 담당했고(본인 확인), 병합 기록에는 Claude 공동 작성이 표기돼 있다. 어떤 코드와 시험을 AI가 썼는지는 따로 확인하지 않았다.</aside>
+<aside class="gloss"><b>곁주</b>LinkNote는 다른 앱에서 발견한 링크를 저장하는 북마크 앱이다. 2026년 7월 22일 기록에는 로그인된 상태로 YouTube에서 공유했는데도 앱만 열리고 입력 화면이 나오지 않았다고 적혀 있다. 공유 기능은 전에 만들어 둔 것이었고, 이 일은 끊긴 곳을 찾아 잇는 복구였다.</aside>
+
+<p>케이는 먼저 쪽지가 낯선 모양으로 접혀 왔으리라 의심했다. 그래서 다르게 접힌 쪽지도 펴 볼 수 있게 했다. 그러나 손님은 여전히 방에 닿지 못했다. 이 일에 딸린 시험은 마흔다섯이 모두 붙어 있었는데도 그러했다. 추측을 더 쌓는 대신, 쪽지가 지나는 길목마다 그때 손에 쥔 것을 내보이게 했다. 그러자 뜻밖의 것이 보였다. 쪽지는 제대로 들어와 있었다. 들어온 뒤에 잃어버린 것이었다.</p>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">쪽지를 버린 이는 안내인이었다. 손님이 들어오면 먼저 누구인지 살펴야 했으므로, 그동안 쪽지는 문간에 맡겨 두었다. 안내인은 쪽지를 보고 적는 방으로 가라고 이르면서, 그 자리에서 쪽지를 버렸다. 그런데 손님을 살피는 동안 안내인에게는 같은 물음이 거듭 왔다. 손님이 방에 닿기도 전에 다시 물으면, 쪽지는 이미 없었다. 안내인은 전할 것이 없다며 앞마당으로 보냈다. 먼저 한 안내가 나중 안내에 덮인 것이다.</p>
+<aside class="gloss"><b>곁주</b>안내인은 다음 화면을 정하는 코드(GoRouter의 redirect)다. 로그인 상태가 바뀔 때마다 같은 판단이 여러 번 일어나는데, 첫 판단에서 주소를 지워 버려 다음 판단이 홈으로 보낼 수 있었다. 앱이 이미 켜져 있고 로그인도 끝났다면 주소를 맡겨 두지 않고 입력 화면을 바로 연다.</aside>
+
+<p>그래서 버리는 때를 옮겼다. 안내인은 쪽지를 읽기만 하고, 버리는 일은 쪽지를 받아 든 방이 맡았다. 이제 거듭 물어도 같은 대답이 나왔다. 그렇다고 아예 버리지 않을 수도 없었다. 그러면 뒷날 다시 들어온 손님 앞에 옛 쪽지가 불쑥 펼쳐질 수 있었다.</p>
+<p>방에 닿은 뒤에도 챙길 것이 있었다. 주소가 가리키는 곳의 이름과 그림을 알아 와 빈칸을 채우되, 손님이 벌써 적은 것은 건드리지 않았다. 다른 것을 적던 중이면 새 쪽지를 함부로 펴지 않고, 열어 볼지를 물었다. 적어 두는 일은 끝까지 손님이 정했다.</p>
+<aside class="gloss"><b>곁주</b>웹페이지의 제목·설명·이미지는 빈칸에만 채운다. 작성 중에 공유가 오면 안내와 [열기] 버튼을 보여 준다. 공유하자마자 자동으로 저장하는 방식은 처음부터 요구사항에서 뺐다. 처음에 추가한 다른 읽기 방법도 남겨 두었으나, 이 문제를 해결한 것은 버리는 때를 옮긴 일이다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">고친 뒤에는 손님이 쪽지를 들고 적는 방에 닿았고, 주소를 적어 둘 수 있었다고 그때의 글에 남아 있다. 그러나 살펴본 것은 움직이는 그림을 모아 둔 장터에서 온 손님뿐이었다. 다른 장터에서 온 손님까지 살핀 것은 아니다. 그때 고친 집에서도 문간에 맡아 두는 쪽지는 한 장이어서, 새 쪽지가 오면 앞의 것을 바꾼다. 여럿에게 열어 둔 서가로 가는 길에서는 안내인이 여전히 갈 곳을 이르면서 쪽지를 버린다. 같은 일이 다시 생길 수 있는 자리다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>확인한 것은 Android 내부 테스트 버전의 YouTube 공유다. Chrome·X 같은 다른 앱, 로그인과 앱 실행 상태의 모든 조합, iOS는 확인하지 않았다. 당시 자동 시험 674개가 통과했지만, 실제 공유 메뉴에서 시작하는 전체 과정을 재현하는 시험은 아니다. 아직 위험이 남은 길은 공개 컬렉션 경로다. 주소를 잃는 비율이나 저장 성공률은 재지 않았다.</aside>
+
+<div class="closing">
+<p>이 문간에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>받았다는 것을 알기 전에는 버리지 말라.</li>
+  <li>거듭 물을 수 있는 것에는 대답만 하라.</li>
+  <li>시험에 붙은 것과 손님이 닿은 것은 다르다.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/linknote/share-recovery/">이 이야기의 실제 기록</a><small>경력 해설집, 공유한 링크를 저장 화면까지 이어 주기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/4-9/#end"><small>앞</small>스무아흐레 자리의 스물</a><a class="on" href="/career-explained/book/5-2/"><small>다음</small>비어 보이는 서랍</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>

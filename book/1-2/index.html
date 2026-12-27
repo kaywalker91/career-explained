@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="화면 구조와 Apple 로그인 요청부터 기기 보관·서버 전달까지 남긴 분석 자료를 읽고, 담당 역할과 실제 인증·배포 결과를 구분합니다.">
+<title>다음에 올 이를 위한 지도 | 김대각(kaywalker) - 걷는 이의 책</title>
+<link rel="preload" href="/career-explained/book/assets/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/story.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/career-explained/book/assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/career-explained/book/assets/book.css">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/career-explained/assets/favicon.ico">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/career-explained/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/career-explained/assets/apple-touch-icon.png">
+<link rel="prev" href="/career-explained/book/1-1/">
+<link rel="next" href="/career-explained/book/2-1/">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('book-light')==='night')document.documentElement.classList.add('night')}catch{}</script>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<div class="scroll-paper">
+<div class="hd left" aria-hidden="true"></div><div class="hd right" aria-hidden="true"></div>
+<div class="win">
+<div class="flow" id="flow">
+<section id="chapter" data-head="제1권 제2장 · 다음에 올 이를 위한 지도">
+<h1><small>제1권 제2장</small>다음에 올 이를 위한 지도</h1>
+<dl class="brief">
+  <div><dt>문제</dt><dd>iPhone용 앱을 이어받는 사람은 화면이 어느 파일에 있는지, Apple 로그인으로 받은 정보가 어디로 가는지부터 알아야 했다.</dd></div>
+  <div><dt>한 일</dt><dd>재직 중 iOS 앱을 담당하며, 화면 구조를 정리한 문서와 로그인 흐름을 분석한 문서를 본인 이름으로 남겼다.</dd></div>
+  <div><dt>확인된 결과</dt><dd>다음 담당자가 찾아볼 수 있는 분석·인수인계 자료를 남겼다. 후임이 실제로 활용했는지, 시간이나 오류가 줄었는지는 확인하지 못했다.</dd></div>
+</dl>
+<figure class="art-plate"><img src="/career-explained/book/assets/art/1-2.webp" width="1200" height="800" fetchpriority="low" alt="길목의 나무 기둥 사이에 지도가 나란히 걸려 있다. 왼쪽 지도에는 집들의 자리가, 오른쪽 지도에는 굽이치는 길이 그려져 있다. 봇짐을 진 이가 고을 밖으로 멀어져 간다."></figure>
+
+<p class="drop">낯선 집에 처음 든 이가 우물을 찾는다고 하자. 앞서 살던 이가 우물은 뒤뜰 나무 아래에 있다고 적어 두었다면 금방 찾는다. 아무 말도 남기지 않았다면 뜰을 구석구석 뒤져야 한다. 집을 이어받는 일이 그러하다. 케이는 이정표 고을에서 다른 틀로 지은 집도 맡아 돌보았다. 그리고 다음에 올 이를 위해 지도를 그려 제 이름으로 남겼다.</p>
+<aside class="gloss" data-kind="role"><b>곁주</b>다른 틀로 지은 집은 포인트투어의 iPhone용 앱이다. 케이는 재직 중 iOS 앱도 담당했고 Xcode·SwiftUI로 작업했다(본인 확인). 본인 이름으로 남긴 자료는 화면 구조 정리와 로그인 흐름 분석 문서 2건이다. 전체 iOS 앱을 처음 개발했거나 각 로그인 파일을 처음 만들었다는 뜻으로 넓히지 않는다.</aside>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">한 지도에는 방의 자리를 적었다. 처음 드는 방, 잔치를 알리는 방, 무늬를 비추는 방, 줄을 서는 방, 물음에 답하는 방, 다녀온 길을 적는 방, 나그네를 알아보는 방이 어디에 있는지를 갈래대로 적었다. 줄을 서는 방을 고쳐 달라는 말을 들으면, 어디부터 열어 보아야 하는지를 알려 주는 지도였다.</p>
+<aside class="gloss"><b>곁주</b>홈·축제·QR·줄서기·설문·트래블로그·사용자 정보처럼 기능별로 화면을 정리한 문서다.</aside>
+
+<p>다른 지도에는 방이 아니라 길을 그렸다. 들어오는 문만 보아서는 그 뒤의 길이 보이지 않는다. 나그네가 문지기의 확인을 받고 들어오면, 그가 알려 준 이름은 어디로 가는가. 지도는 이름이 지나는 길목을 차례로 따라갔다. 지금 그 길을 다시 짚어 보면, 길목마다 착각하기 쉬운 것이 있다.</p>
+<dl class="answers">
+  <div><dt>부탁했다</dt><dd>나그네를 확인해 달라고 문지기에게 청한 것이다. 아직 들어온 것이 아니다.</dd></div>
+  <div><dt>답을 받았다</dt><dd>받아들였는지, 아는 것이 없는지, 거두었는지, 옮겨 갔는지를 나누어 듣는다. 모든 탈을 되돌릴 수 있다는 뜻은 아니다.</dd></div>
+  <div><dt>품에 적어 두었다</dt><dd>받은 이름을 품에 적어 두고 다시 꺼내 읽는다. 고을이 지금도 그를 받아 준다고 확인한 것은 아니다.</dd></div>
+  <div><dt>고을에 알렸다</dt><dd>이름과 소식 받을 번호를 적어 보낸다. 고을에 이름이 올랐거나 소식이 닿았다는 뜻은 아니다.</dd></div>
+</dl>
+<aside class="gloss"><b>곁주</b>Apple 로그인 정보가 지나는 길이다. 로그인을 요청하고, 승인·정보 없음·철회·이전 상태로 나누어 답을 처리하고, 받은 정보를 기기 안에 저장하고, 사용자 정보와 알림용 번호를 로그인 서버 요청에 담는다. 착각하기 쉬운 점은 이 책의 바탕이 된 해설에서 정리한 것이다.</aside>
+
+<p>그중 품에 적어 둔 이름이 특히 헷갈리기 쉽다. 품에 이름이 남아 있다고 해서 지금 들어와 있는 것은 아니다. 적어 둔 것과 살아 있는 것은 다르다.</p>
+
+<div class="break" role="separator"><svg viewBox="0 0 46 12"><path d="M23 0l6 6l-6 6l-6 -6ZM5 3l3 3l-3 3l-3 -3ZM41 3l3 3l-3 3l-3 -3Z"/></svg></div>
+
+<p class="flat">이 이야기가 아는 것은 지도를 그려 남겼다는 데까지다. 다음에 온 이가 그것을 펴 보고 길을 찾았는지, 그 덕에 덜 헤맸는지는 알지 못한다. 그때의 종이도 대부분 사라졌다. 이 장은 남은 것을 앞서 맞춰 본 기록에 기대어 적었다.</p>
+<aside class="gloss" data-kind="limit"><b>곁주</b>후임이 문서를 보고 따라 해 봤는지, 일하는 시간이나 오류가 줄었는지는 확인하지 못했다. Apple 로그인·서버 등록·스토어 배포가 실제로 성공했는지도 이 자료만으로 알 수 없다. 2026년 10월 12일의 대조 기록과 본인 확인을 바탕으로 썼으며, 원본 파일을 다시 열어 본 것은 아니다.</aside>
+
+<div class="closing">
+<p>이 지도에서 얻은 말은 셋이었다.</p>
+<ol class="sayings">
+  <li>아는 것과 찾게 해 주는 것은 다르다.</li>
+  <li>어디에 있는지와 어디로 가는지는 따로 그리라.</li>
+  <li>길목마다 무엇이 확인되었는지 적으라.</li>
+</ol>
+<svg class="vignette plate-ink" viewBox="0 0 300 132" aria-hidden="true"><circle cx="150" cy="58" r="34" fill="var(--red)"/><path fill="var(--paper)" d="M66 112L112 66L124 78L150 32L226 112Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" d="M66 112L96 82L112 66L128 82M118 90L150 32L188 74L226 112M150 32l3 18l-6 14l7 16M176 62L204 44L262 112"/><path fill="none" stroke="var(--ink)" stroke-width=".8" stroke-linecap="round" d="M159 43l-5 13M168 53l-5 14M177 62l-5 15M186 72l-5 16M195 81l-5 17M204 90l-5 18M213 100l-5 19"/><path fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" d="M14 113H140M156 113H168M200 113H286M30 121h52M226 121h44"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M144 113C138 119 118 122 108 131M152 113C153 120 144 125 140 131"/><path fill="var(--ink)" d="M176 126c0 -8 -3 -13 1 -18c0 -5 6 -6 8 -2c2 4 1 13 4 20Z"/><path fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round" d="M192 104l1 22"/><circle cx="194" cy="106" r="2.6" fill="var(--red)"/></svg>
+</div>
+</section>
+<div class="finish" id="end"><p class="record"><a href="/career-explained/pointtour/ios-handover/">이 이야기의 실제 기록</a><small>경력 해설집, iOS 화면과 로그인 흐름을 후속 담당자에게 남기기</small></p>
+<nav class="onward" aria-label="앞뒤 쪽"><a class="back" href="/career-explained/book/1-1/#end"><small>앞</small>말 없는 화면</a><a class="on" href="/career-explained/book/2-1/"><small>다음</small>두 말을 하나로 적다</a></nav></div>
+</div></div>
+<div class="ft left" aria-hidden="true"></div><div class="ft right" aria-hidden="true"></div>
+</div>
+<div class="turn" id="turn" aria-hidden="true"></div>
+<button class="edge prev" tabindex="-1" aria-hidden="true"></button><button class="edge next" tabindex="-1" aria-hidden="true"></button>
+</main>
+<nav class="bar" id="bar" aria-label="책 읽기 도구">
+<a href="/career-explained/book/#cover">표지</a><a class="wide" href="/career-explained/book/#map">지도</a><a href="/career-explained/book/#contents">차례</a>
+<button id="prev" type="button">앞장</button><span class="where" id="where"></span><button id="next" type="button">뒷장</button>
+<button id="mode" type="button">스크롤로</button><button id="light" type="button">어둡게</button>
+</nav>
+<p class="sr" id="live" aria-live="polite"></p>
+<span class="probe" id="probe" aria-hidden="true">가</span>
+<script src="/career-explained/book/assets/book.js"></script>
+</body>
+</html>
